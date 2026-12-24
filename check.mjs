@@ -2,7 +2,8 @@
 //
 //   node check.mjs [name-the-fix] [phone-wire] [pelican]
 //
-// Nothing here is allowed to be close enough: one digit off and it fails.
+// Every number has to come out the same. Phone-wire gets 0.02 of slack: its pixels are drawn by
+// software 3D, and Intel and ARM don't round alike. The gaps we report there are 0.69 and up.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { isDeepStrictEqual as same } from 'node:util';
@@ -45,6 +46,7 @@ const CHECKS = {
       name: (r) => r.file,
       want: ({ error, flicker, elsewhere, fail }) => (fail ? { fail } : { error, flicker, elsewhere }),
       get: (b, r) => score(b, path.join(HERE, 'phone-wire', r.file)),
+      slack: 0.02,
     };
   },
   async pelican() {
@@ -62,6 +64,16 @@ const CHECKS = {
   },
 };
 
+/** The same, or within `slack` for numbers. */
+function agree(a, b, slack = 0) {
+  if (typeof a === 'number' && typeof b === 'number') return Math.abs(a - b) <= slack + 1e-9;
+  if (slack && a && b && typeof a === 'object') {
+    const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
+    return [...keys].every((k) => agree(a[k], b[k], slack));
+  }
+  return same(a, b);
+}
+
 const asked = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(CHECKS);
 let wrong = 0;
 for (const which of asked) {
@@ -69,7 +81,7 @@ for (const which of asked) {
     console.error(`no such test: ${which}. There is ${Object.keys(CHECKS).join(', ')}`);
     process.exit(1);
   }
-  const { launch, rows, name, want, get } = await CHECKS[which]();
+  const { launch, rows, name, want, get, slack } = await CHECKS[which]();
   const browser = await launch();
   const todo = [...rows];
   let ok = 0;
@@ -79,7 +91,7 @@ for (const which of asked) {
       const now = await get(browser, r).catch((e) => ({ fail: String(e).slice(0, 200) }));
       // Through JSON, as results.json was: a wood without trees scores NaN, which becomes null.
       const got = JSON.parse(JSON.stringify(now));
-      if (same(got, want(r))) ok++;
+      if (agree(got, want(r), slack)) ok++;
       else {
         wrong++;
         console.log(`${name(r)}\n  published ${JSON.stringify(want(r))}\n  now       ${JSON.stringify(got)}`);

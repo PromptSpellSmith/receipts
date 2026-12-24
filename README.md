@@ -2,7 +2,7 @@
 
 Every test we've published about prompts, with what you need to prove us wrong: the rules we wrote first, the prompts as sent, what each agent left behind, and the code that scored it.
 
-**124 agents so far. CI scores all 124 files again, and one digit off fails the build.**
+**124 agents so far. CI scores all 124 files again and fails if a number moves.**
 
 [![check](https://github.com/PromptSpellSmith/receipts/actions/workflows/check.yml/badge.svg)](https://github.com/PromptSpellSmith/receipts/actions/workflows/check.yml)
 
@@ -58,6 +58,7 @@ Your agent runs with whatever permissions you give it. A container is a good ide
 - Two models, both from Anthropic. Small files, and every agent could look at its work in a browser.
 - This repository is newer than the tests, so git can't prove that these three `RULES.md` came first. You have our word for them. From the next test on, the commits will show it.
 - We hadn't saved the nine phone-wire files. We rebuilt them by replaying the commands in the agents' logs, and all nine score exactly what we had published.
+- Phone-wire is allowed to move by 0.02. Its pixels are drawn by software 3D, and Intel and ARM don't round alike. The first run of our own CI failed on that. The gaps we report there are 0.69 and up.
 - The scripts can't check everything. Six voters and our own eyes are in the pelican results too, and marked as such.
 
 If you think a measure is unfair, [say so](https://github.com/PromptSpellSmith/receipts/issues/new/choose). An issue with a number in it goes to the top.
