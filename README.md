@@ -1,6 +1,6 @@
 # receipts
 
-Every test we've published about prompts, with what you need to prove us wrong: the rules we wrote first, the prompts as sent, what each agent left behind, and the code that scored it.
+Our tests of prompts, with what you need to prove us wrong: the rules we wrote first, the prompts as sent, what each agent left behind, and the code that scored it.
 
 **124 agents so far. CI scores all 124 files again and fails if a number moves.**
 
@@ -68,5 +68,7 @@ If you think a measure is unfair, [say so](https://github.com/PromptSpellSmith/r
 - [Say how it should look](https://promptspellsmith.com/picks/say-how-it-should-look): the rabbit, the ball and the wood, playable
 - [What "blow everyone away" buys](https://promptspellsmith.com/picks/blow-everyone-away): all 30 pelicans
 - [Phone-wire AA](https://promptspellsmith.com/words/phone-wire-aa): a road to drive along
+
+There are [more on the site](https://promptspellsmith.com/picks). They come here when a script can score them.
 
 MIT, except `pelican/prompts/reddit.txt` and the parts of it in the other pelican prompts. Those are by u/Ok-Cauliflower-7568, quoted [from Reddit](https://www.reddit.com/r/ClaudeAI/comments/1yqywcw/).
