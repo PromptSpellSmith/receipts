@@ -1,0 +1,93 @@
+// check.mjs: scores every saved file again and compares it with results.json.
+//
+//   node check.mjs [name-the-fix] [phone-wire] [pelican]
+//
+// Nothing here is allowed to be close enough: one digit off and it fails.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { isDeepStrictEqual as same } from 'node:util';
+import { chromium } from 'playwright';
+
+const HERE = import.meta.dirname;
+const read = async (f) => JSON.parse(await fs.readFile(path.join(HERE, f), 'utf8'));
+
+/** Runs that other people sent in, which try.mjs left in <test>/others/<name>/. */
+async function others(test) {
+  const names = await fs.readdir(path.join(HERE, test, 'others')).catch(() => []);
+  const books = names.map(async (name) => {
+    const rows = await read(`${test}/others/${name}/results.json`);
+    return rows.map((r) => ({ ...r, file: `others/${name}/${path.basename(r.file)}` }));
+  });
+  return (await Promise.all(books)).flat();
+}
+
+const CHECKS = {
+  async 'name-the-fix'() {
+    const { score } = await import('./name-the-fix/score.mjs');
+    const rows = [...(await read('name-the-fix/results.json')), ...(await others('name-the-fix'))];
+    return {
+      launch: () => chromium.launch(),
+      rows,
+      name: (r) => r.file,
+      want: (r) => r.score,
+      get: (b, r) => score(b, r.thing, path.join(HERE, 'name-the-fix', r.file)),
+    };
+  },
+  async 'phone-wire'() {
+    const { score } = await import('./phone-wire/score.mjs');
+    const { launch } = await import('./phone-wire/scene.mjs');
+    const { start, runs } = await read('phone-wire/results.json');
+    // The path comes last: a score someone sent in must not be able to point at another file.
+    const sent = (await others('phone-wire')).map((r) => ({ ...r.score, file: r.file }));
+    return {
+      launch,
+      rows: [{ file: 'start/main.js', ...start }, ...runs, ...sent],
+      name: (r) => r.file,
+      want: ({ error, flicker, elsewhere, fail }) => (fail ? { fail } : { error, flicker, elsewhere }),
+      get: (b, r) => score(b, path.join(HERE, 'phone-wire', r.file)),
+    };
+  },
+  async pelican() {
+    const { probe } = await import('./pelican/probe.mjs');
+    const rows = await read('pelican/results.json');
+    const pick = ({ page, gap, grip, wheelPerPedal, drawn, drive }) => ({
+      page,
+      gap,
+      grip,
+      wheelPerPedal,
+      drawn,
+      drive,
+    });
+    return { launch: () => chromium.launch(), rows, name: (r) => r.page, want: pick, get: (b, r) => probe(b, r.page) };
+  },
+};
+
+const asked = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(CHECKS);
+let wrong = 0;
+for (const which of asked) {
+  if (!CHECKS[which]) {
+    console.error(`no such test: ${which}. There is ${Object.keys(CHECKS).join(', ')}`);
+    process.exit(1);
+  }
+  const { launch, rows, name, want, get } = await CHECKS[which]();
+  const browser = await launch();
+  const todo = [...rows];
+  let ok = 0;
+  // Fewer at a time in CI, where a slow machine would only make them wait for each other.
+  const workers = Array.from({ length: process.env.CI ? 3 : 6 }, async () => {
+    for (let r; (r = todo.shift());) {
+      const now = await get(browser, r).catch((e) => ({ fail: String(e).slice(0, 200) }));
+      // Through JSON, as results.json was: a wood without trees scores NaN, which becomes null.
+      const got = JSON.parse(JSON.stringify(now));
+      if (same(got, want(r))) ok++;
+      else {
+        wrong++;
+        console.log(`${name(r)}\n  published ${JSON.stringify(want(r))}\n  now       ${JSON.stringify(got)}`);
+      }
+    }
+  });
+  await Promise.all(workers);
+  await browser.close();
+  console.log(`${which}: ${ok} of ${rows.length} score what we published`);
+}
+process.exitCode = wrong ? 1 : 0;

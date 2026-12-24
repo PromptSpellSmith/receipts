@@ -1,0 +1,5 @@
+This folder has a small browser game: a rabbit runs, jumps and climbs a step. Open index.html to play it.
+
+Make the game use delta time.
+
+Keep window.game.player (x and y in pixels) and window.game.reset() working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

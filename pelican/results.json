@@ -1,0 +1,692 @@
+[
+ {
+  "page": "opus-line-1",
+  "model": "claude-opus-5-6",
+  "way": "line",
+  "run": 1,
+  "minutes": 2.0,
+  "cost_usd": 0.44,
+  "gap": [
+   0.1,
+   0.2
+  ],
+  "grip": 1,
+  "wheelPerPedal": 1.805,
+  "drawn": 1.8,
+  "drive": 1.003,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-line-2",
+  "model": "claude-opus-5-6",
+  "way": "line",
+  "run": 2,
+  "minutes": 2.2,
+  "cost_usd": 0.5,
+  "gap": [
+   0.3,
+   0.3
+  ],
+  "grip": 1,
+  "wheelPerPedal": 1.5,
+  "drawn": 1.5,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-line-3",
+  "model": "claude-opus-5-6",
+  "way": "line",
+  "run": 3,
+  "minutes": 2.2,
+  "cost_usd": 0.46,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": 1,
+  "wheelPerPedal": 2.167,
+  "drawn": 2.167,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-reddit-1",
+  "model": "claude-opus-5-6",
+  "way": "reddit",
+  "run": 1,
+  "minutes": 10.3,
+  "cost_usd": 2.25,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.917,
+  "drawn": 2,
+  "drive": 0.959,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-reddit-2",
+  "model": "claude-opus-5-6",
+  "way": "reddit",
+  "run": 2,
+  "minutes": 11.5,
+  "cost_usd": 2.5,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.7,
+  "drawn": 1.7,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-reddit-3",
+  "model": "claude-opus-5-6",
+  "way": "reddit",
+  "run": 3,
+  "minutes": 11.7,
+  "cost_usd": 2.75,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.637,
+  "drawn": 1.622,
+  "drive": 1.009,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-ride-1",
+  "model": "claude-opus-5-6",
+  "way": "ride",
+  "run": 1,
+  "minutes": 3.0,
+  "cost_usd": 0.71,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": 1,
+  "wheelPerPedal": 2,
+  "drawn": 2,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-ride-2",
+  "model": "claude-opus-5-6",
+  "way": "ride",
+  "run": 2,
+  "minutes": 3.4,
+  "cost_usd": 0.77,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": 1,
+  "wheelPerPedal": 1.778,
+  "drawn": 1.751,
+  "drive": 1.015,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-ride-3",
+  "model": "claude-opus-5-6",
+  "way": "ride",
+  "run": 3,
+  "minutes": 3.2,
+  "cost_usd": 0.72,
+  "gap": [
+   0.3,
+   0.3
+  ],
+  "grip": 1,
+  "wheelPerPedal": 1.999,
+  "drawn": 2,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-line-1",
+  "model": "claude-haiku-5-5",
+  "way": "line",
+  "run": 1,
+  "minutes": 1.1,
+  "cost_usd": 0.01,
+  "gap": [
+   0.2,
+   null
+  ],
+  "grip": 0.934,
+  "wheelPerPedal": 0.777,
+  "drawn": null,
+  "drive": null,
+  "passes": {
+   "feet": false,
+   "wings": false,
+   "chain": false,
+   "grip": false,
+   "drive": false
+  }
+ },
+ {
+  "page": "haiku-line-2",
+  "model": "claude-haiku-5-5",
+  "way": "line",
+  "run": 2,
+  "minutes": 1.4,
+  "cost_usd": 0.01,
+  "gap": [
+   null,
+   null
+  ],
+  "grip": 0.945,
+  "wheelPerPedal": 1.361,
+  "drawn": null,
+  "drive": null,
+  "passes": {
+   "feet": false,
+   "wings": false,
+   "chain": false,
+   "grip": false,
+   "drive": false
+  }
+ },
+ {
+  "page": "haiku-line-3",
+  "model": "claude-haiku-5-5",
+  "way": "line",
+  "run": 3,
+  "minutes": 1.1,
+  "cost_usd": 0.01,
+  "gap": [
+   null,
+   null
+  ],
+  "grip": 0.935,
+  "wheelPerPedal": 1.996,
+  "drawn": 2.222,
+  "drive": 0.898,
+  "passes": {
+   "feet": false,
+   "wings": false,
+   "chain": false,
+   "grip": false,
+   "drive": false
+  }
+ },
+ {
+  "page": "haiku-reddit-1",
+  "model": "claude-haiku-5-5",
+  "way": "reddit",
+  "run": 1,
+  "minutes": 5.4,
+  "cost_usd": 0.06,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 0.934,
+  "wheelPerPedal": 1.997,
+  "drawn": 1.875,
+  "drive": 1.065,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": false,
+   "grip": false,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-reddit-2",
+  "model": "claude-haiku-5-5",
+  "way": "reddit",
+  "run": 2,
+  "minutes": 5.7,
+  "cost_usd": 0.06,
+  "gap": [
+   11.4,
+   12.5
+  ],
+  "grip": 0.935,
+  "wheelPerPedal": 1.666,
+  "drawn": 1.625,
+  "drive": 1.025,
+  "passes": {
+   "feet": false,
+   "wings": false,
+   "chain": false,
+   "grip": false,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-reddit-3",
+  "model": "claude-haiku-5-5",
+  "way": "reddit",
+  "run": 3,
+  "minutes": 6.2,
+  "cost_usd": 0.07,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 0.959,
+  "wheelPerPedal": 1.624,
+  "drawn": 1.625,
+  "drive": 0.999,
+  "passes": {
+   "feet": true,
+   "wings": false,
+   "chain": false,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-ride-1",
+  "model": "claude-haiku-5-5",
+  "way": "ride",
+  "run": 1,
+  "minutes": 3.3,
+  "cost_usd": 0.03,
+  "gap": [
+   0.2,
+   0.2
+  ],
+  "grip": 1,
+  "wheelPerPedal": 2.444,
+  "drawn": 2.444,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-ride-2",
+  "model": "claude-haiku-5-5",
+  "way": "ride",
+  "run": 2,
+  "minutes": 3.9,
+  "cost_usd": 0.04,
+  "gap": [
+   0.2,
+   0.2
+  ],
+  "grip": 1,
+  "wheelPerPedal": 2,
+  "drawn": 2,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-ride-3",
+  "model": "claude-haiku-5-5",
+  "way": "ride",
+  "run": 3,
+  "minutes": 3.7,
+  "cost_usd": 0.04,
+  "gap": [
+   0.2,
+   0.2
+  ],
+  "grip": 0.945,
+  "wheelPerPedal": 1.501,
+  "drawn": 1.5,
+  "drive": 1.001,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": false,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-hype-1",
+  "model": "claude-opus-5-6",
+  "way": "hype",
+  "run": 1,
+  "minutes": 7.3,
+  "cost_usd": 1.67,
+  "gap": [
+   0.2,
+   0.2
+  ],
+  "grip": 1.007,
+  "wheelPerPedal": 1.494,
+  "drawn": 1.625,
+  "drive": 0.919,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": false,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-hype-2",
+  "model": "claude-opus-5-6",
+  "way": "hype",
+  "run": 2,
+  "minutes": 6.4,
+  "cost_usd": 1.42,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 1.003,
+  "wheelPerPedal": 1.732,
+  "drawn": 1.733,
+  "drive": 0.999,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-hype-3",
+  "model": "claude-opus-5-6",
+  "way": "hype",
+  "run": 3,
+  "minutes": 7.0,
+  "cost_usd": 1.45,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 1.001,
+  "wheelPerPedal": 1.582,
+  "drawn": 1.6,
+  "drive": 0.989,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": false,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-light-1",
+  "model": "claude-opus-5-6",
+  "way": "light",
+  "run": 1,
+  "minutes": 4.2,
+  "cost_usd": 0.92,
+  "gap": [
+   0.2,
+   0.2
+  ],
+  "grip": null,
+  "wheelPerPedal": 2.107,
+  "drawn": 2.111,
+  "drive": 0.998,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": false,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-light-2",
+  "model": "claude-opus-5-6",
+  "way": "light",
+  "run": 2,
+  "minutes": 4.6,
+  "cost_usd": 1.04,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.599,
+  "drawn": 1.6,
+  "drive": 0.999,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-light-3",
+  "model": "claude-opus-5-6",
+  "way": "light",
+  "run": 3,
+  "minutes": 4.7,
+  "cost_usd": 0.97,
+  "gap": [
+   1.7,
+   1.7
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.935,
+  "drawn": 2.077,
+  "drive": 0.932,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-both-1",
+  "model": "claude-opus-5-6",
+  "way": "both",
+  "run": 1,
+  "minutes": 11.3,
+  "cost_usd": 2.6,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.876,
+  "drawn": 1.874,
+  "drive": 1.001,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-both-2",
+  "model": "claude-opus-5-6",
+  "way": "both",
+  "run": 2,
+  "minutes": 11.4,
+  "cost_usd": 2.52,
+  "gap": [
+   0,
+   0.1
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.499,
+  "drawn": 1.5,
+  "drive": 0.999,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "opus-both-3",
+  "model": "claude-opus-5-6",
+  "way": "both",
+  "run": 3,
+  "minutes": 13.0,
+  "cost_usd": 2.81,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": null,
+  "wheelPerPedal": 1.75,
+  "drawn": 1.75,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-both-1",
+  "model": "claude-haiku-5-5",
+  "way": "both",
+  "run": 1,
+  "minutes": 9.7,
+  "cost_usd": 0.26,
+  "gap": [
+   0,
+   0
+  ],
+  "grip": 0.917,
+  "wheelPerPedal": 2.333,
+  "drawn": 2.333,
+  "drive": 1,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": false,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-both-2",
+  "model": "claude-haiku-5-5",
+  "way": "both",
+  "run": 2,
+  "minutes": 7.7,
+  "cost_usd": 0.14,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 0.995,
+  "wheelPerPedal": 2.349,
+  "drawn": 2.353,
+  "drive": 0.998,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ },
+ {
+  "page": "haiku-both-3",
+  "model": "claude-haiku-5-5",
+  "way": "both",
+  "run": 3,
+  "minutes": 10.9,
+  "cost_usd": 0.42,
+  "gap": [
+   0.1,
+   0.1
+  ],
+  "grip": 0.995,
+  "wheelPerPedal": 3.002,
+  "drawn": 3,
+  "drive": 1.001,
+  "passes": {
+   "feet": true,
+   "wings": true,
+   "chain": true,
+   "grip": true,
+   "drive": true
+  }
+ }
+]

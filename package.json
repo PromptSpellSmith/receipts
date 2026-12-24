@@ -1,0 +1,13 @@
+{
+  "name": "receipts",
+  "private": true,
+  "type": "module",
+  "description": "Every test we've published about prompts: the rules we wrote first, the prompts as sent, what the agents left, and the code that scored it.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node check.mjs",
+    "try": "node try.mjs"
+  },
+  "dependencies": { "playwright": "1.66.1", "three": "0.170.0" }
+}

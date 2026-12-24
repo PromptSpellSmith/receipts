@@ -1,0 +1,5 @@
+This folder draws a wood seen from above, with 260 trees. Open index.html to see it. Add ?seed=2 for a different wood.
+
+Place the trees on a jittered grid. No two trees should overlap.
+
+Keep window.wood.trees and ?seed working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

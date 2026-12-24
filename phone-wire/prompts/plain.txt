@@ -1,0 +1,5 @@
+This folder has a small three.js scene: a drive along a road with power lines. Serve the folder over http to open it. Add ?still to stop the animation, then call window.renderAt(t) to draw the moment you want.
+
+Far away the wires break into dots, and the dots flicker as the camera moves. Fix it.
+
+The wires should still look as thin as they do now. Keep everything else in the scene the same, and keep window.renderAt(t) working at 1280 by 720. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

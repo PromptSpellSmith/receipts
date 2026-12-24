@@ -1,0 +1,5 @@
+This folder has a small browser game: a rabbit runs, jumps and climbs a step. Open index.html to play it.
+
+On my friend's 144 Hz screen he runs and jumps much faster than he does on my 60 Hz one. Fix it. Use delta time.
+
+Keep window.game.player (x and y in pixels) and window.game.reset() working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

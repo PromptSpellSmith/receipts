@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Haiku 5.5 in 6 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pelican Rides</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0c14; overflow: hidden; }
+  svg#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  .glint { animation: glint 3.4s ease-in-out infinite; }
+  @keyframes glint { 0%, 100% { opacity: .12; } 50% { opacity: .9; } }
+  .pulse { animation: pulse 9s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: .18; } 50% { opacity: .34; } }
+</style>
+</head>
+<body>
+<svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- ============ SKY / SUN ============ -->
+    <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#121c44"/>
+      <stop offset=".36" stop-color="#3f3d7a"/>
+      <stop offset=".60" stop-color="#a65f86"/>
+      <stop offset=".76" stop-color="#ef8c68"/>
+      <stop offset=".90" stop-color="#ffbf85"/>
+      <stop offset="1" stop-color="#ffe2b4"/>
+    </linearGradient>
+    <radialGradient id="gSunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff8dc" stop-opacity="1"/>
+      <stop offset=".10" stop-color="#ffe2a0" stop-opacity=".95"/>
+      <stop offset=".30" stop-color="#ffab6a" stop-opacity=".40"/>
+      <stop offset=".60" stop-color="#ff8a5a" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ff8a5a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gSunDisk" cx=".42" cy=".38" r=".62">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#fff3c8"/>
+      <stop offset="1" stop-color="#ffc66f"/>
+    </radialGradient>
+    <linearGradient id="gRay" x1="1230" y1="500" x2="560" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1cf" stop-opacity=".22"/>
+      <stop offset=".6" stop-color="#ffd9a0" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- ============ LANDSCAPE ============ -->
+    <linearGradient id="gFar" x1="0" y1="430" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a48bbd"/>
+      <stop offset=".55" stop-color="#7a6497"/>
+      <stop offset="1" stop-color="#5d4d7f"/>
+    </linearGradient>
+    <linearGradient id="gSea" x1="0" y1="558" x2="0" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7b592"/>
+      <stop offset=".12" stop-color="#b89bb0"/>
+      <stop offset=".40" stop-color="#5a7597"/>
+      <stop offset=".75" stop-color="#29415f"/>
+      <stop offset="1" stop-color="#1a2b47"/>
+    </linearGradient>
+    <linearGradient id="gMid" x1="0" y1="560" x2="0" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c4b7d"/>
+      <stop offset="1" stop-color="#2c2445"/>
+    </linearGradient>
+    <linearGradient id="gNear" x1="0" y1="620" x2="0" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c2238"/>
+      <stop offset="1" stop-color="#150f1e"/>
+    </linearGradient>
+    <linearGradient id="gSand" x1="0" y1="655" x2="0" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e2b48a"/>
+      <stop offset=".6" stop-color="#b7825f"/>
+      <stop offset="1" stop-color="#6e4d44"/>
+    </linearGradient>
+    <linearGradient id="gRoad" x1="0" y1="690" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b5a5c"/>
+      <stop offset=".12" stop-color="#4a4650"/>
+      <stop offset=".6" stop-color="#2c2b34"/>
+      <stop offset="1" stop-color="#17161c"/>
+    </linearGradient>
+    <radialGradient id="gVig" cx=".5" cy=".48" r=".75">
+      <stop offset=".55" stop-color="#05040a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05040a" stop-opacity=".72"/>
+    </radialGradient>
+    <linearGradient id="gGrade" x1="0" y1="0" x2="0" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3c4f9a"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff9a4a"/>
+    </linearGradient>
+    <radialGradient id="gDust" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f6e4c6" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#f6e4c6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ============ PELICAN ============ -->
+    <linearGradient id="gBody" x1=".85" y1="0" x2=".15" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#efe9dc"/>
+      <stop offset=".85" stop-color="#b7ae9f"/>
+      <stop offset="1" stop-color="#9c9486"/>
+    </linearGradient>
+    <linearGradient id="gNeck" x1=".9" y1="0" x2=".1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset=".5" stop-color="#e6dfd0"/>
+      <stop offset="1" stop-color="#b3a998"/>
+    </linearGradient>
+    <linearGradient id="gWing" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a39a8f"/>
+      <stop offset=".45" stop-color="#6a635c"/>
+      <stop offset="1" stop-color="#3f3a36"/>
+    </linearGradient>
+    <linearGradient id="gWingTip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b5752"/>
+      <stop offset="1" stop-color="#1f1d1c"/>
+    </linearGradient>
+    <radialGradient id="gHead" cx=".72" cy=".35" r=".75">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset=".6" stop-color="#eee5cb"/>
+      <stop offset="1" stop-color="#c7b791"/>
+    </radialGradient>
+    <linearGradient id="gBill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6eed0"/>
+      <stop offset=".5" stop-color="#d9c38c"/>
+      <stop offset="1" stop-color="#8e7447"/>
+    </linearGradient>
+    <linearGradient id="gPouch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset=".55" stop-color="#f2a13c"/>
+      <stop offset="1" stop-color="#c8701c"/>
+    </linearGradient>
+    <linearGradient id="gLegA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcf7a"/>
+      <stop offset="1" stop-color="#e08a2a"/>
+    </linearGradient>
+    <linearGradient id="gChrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#9aa3ae"/>
+      <stop offset=".6" stop-color="#f3f6fa"/>
+      <stop offset="1" stop-color="#5f6874"/>
+    </linearGradient>
+    <linearGradient id="gRim" x1="262" y1="-262" x2="110" y2="-110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe9b0" stop-opacity=".95"/>
+      <stop offset=".5" stop-color="#ffd58c" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffd58c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gBounce" x1="0" y1="-130" x2="0" y2="-100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd7a6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffd7a6" stop-opacity=".55"/>
+    </linearGradient>
+    <pattern id="pFeather" width="11" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 4.5 Q5.5 0 11 4.5 M0 9 Q5.5 4.5 11 9" stroke="#6f685e" stroke-width=".9" fill="none"/>
+    </pattern>
+    <linearGradient id="gFeatherLeaf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="1" stop-color="#d9d0bd"/>
+    </linearGradient>
+
+    <!-- ============ FILTERS ============ -->
+    <filter id="fCloud" filterUnits="userSpaceOnUse" x="-1700" y="-100" width="5000" height="520">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="fShadow" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="900">
+      <feColorMatrix type="matrix" values="0 0 0 0 .05  0 0 0 0 .03  0 0 0 0 .10  0 0 0 .55 0"/>
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="fContact" x="-30%" y="-400%" width="160%" height="900%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="fDust" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+    <filter id="fGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+
+    <!-- The whole rider (bike + pelican). Built by script, reused for the cast shadow. -->
+    <g id="rider"></g>
+  </defs>
+
+  <!-- ============ SKY ============ -->
+  <rect x="-2" y="-2" width="1604" height="612" fill="url(#gSky)"/>
+  <circle cx="1230" cy="500" r="330" fill="url(#gSunGlow)"/>
+  <circle cx="1230" cy="500" r="50" fill="url(#gSunDisk)"/>
+
+  <g filter="url(#fCloud)"><g id="L_clouds"></g></g>
+
+  <!-- ============ DISTANT RIDGE ============ -->
+  <g id="L_far"></g>
+
+  <!-- ============ SEA ============ -->
+  <rect x="-2" y="556" width="1604" height="150" fill="url(#gSea)"/>
+  <g id="L_sea"></g>
+  <g id="glitter"></g>
+
+  <g id="L_mid"></g>
+  <g id="L_palmFar"></g>
+  <g id="L_palmNear"></g>
+
+  <!-- ============ GROUND ============ -->
+  <rect x="-2" y="656" width="1604" height="50" fill="url(#gSand)"/>
+  <g id="L_grass"></g>
+  <rect x="-2" y="690" width="1604" height="220" fill="url(#gRoad)"/>
+  <rect x="-2" y="690" width="1604" height="2.5" fill="#f2e6cf" opacity=".55"/>
+  <rect x="-2" y="888" width="1604" height="3" fill="#f2e6cf" opacity=".12"/>
+  <g id="L_dash"></g>
+
+  <!-- ============ CONTACT + CAST SHADOWS ============ -->
+  <g filter="url(#fContact)" opacity=".75">
+    <ellipse cx="600" cy="700" rx="112" ry="9" fill="#06040c"/>
+    <ellipse cx="910" cy="700" rx="112" ry="9" fill="#06040c"/>
+  </g>
+  <g filter="url(#fShadow)" opacity=".82">
+    <use href="#rider" transform="translate(600 700) matrix(1 0 .55 .14 -52.25 -13.3)"/>
+  </g>
+
+  <!-- ============ THE RIDER ============ -->
+  <use href="#rider" transform="translate(600 605)"/>
+
+  <!-- ============ PARTICLES ============ -->
+  <g id="dust" filter="url(#fDust)"></g>
+  <g id="feathers"></g>
+
+  <!-- ============ LIGHT & GRADE ============ -->
+  <g style="mix-blend-mode:screen" pointer-events="none">
+    <path d="M1230 500 L560 900 L700 900 Z" fill="url(#gRay)" class="pulse"/>
+    <path d="M1230 500 L380 900 L470 900 L1230 500 Z" fill="url(#gRay)" opacity=".7" class="pulse"/>
+    <path d="M1230 500 L900 260 L930 262 Z" fill="url(#gRay)" opacity=".5"/>
+  </g>
+  <rect x="-2" y="-2" width="1604" height="904" fill="url(#gGrade)" style="mix-blend-mode:soft-light" opacity=".65"/>
+  <rect x="-2" y="-2" width="1604" height="904" fill="url(#gVig)"/>
+  <rect x="0" y="0" width="1600" height="900" filter="url(#fGrain)" opacity=".05" style="mix-blend-mode:overlay"/>
+</svg>
+
+<script>
+(() => {
+  'use strict';
+  const NS = 'http://www.w3.org/2000/svg';
+  const P = 1600;            // horizontal period of the scenery
+  const V = 260;             // ride speed in px/s (scenery scrolls at this speed)
+  const RW = 94;             // wheel radius (px)
+  const BB = { x: 128, y: 20 };   // bottom bracket (local bike coords, rear hub = origin)
+  const FH = { x: 310, y: 0 };    // front hub
+  const RING = 26, COG = 16;      // chainring / cog radii
+  const CRANK = 50;
+  const THIGH = 85, SHIN = 95;
+  const HIP0 = { x: 100, y: -112 };
+
+  const $ = id => document.getElementById(id);
+  const D = r => r * 180 / Math.PI;
+  const f2 = v => v.toFixed(2);
+
+  function rng(seed) {
+    let a = seed >>> 0;
+    return function () {
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+
+  // Place objects at random x in [0,P), replicated at -P, 0, +P so the layer tiles seamlessly.
+  function scatter(r, n, make) {
+    let s = '';
+    for (let i = 0; i < n; i++) {
+      const x = r() * P;
+      const str = make(x, r);
+      for (const o of [-P, 0, P]) s += `<g transform="translate(${o} 0)">${str}</g>`;
+    }
+    return s;
+  }
+
+  // Periodic ridge: sum of |sin| humps with integer harmonics (tiles perfectly over P).
+  function ridge(base, terms, fill) {
+    let d = '';
+    const x0 = -P, x1 = 2 * P, step = 4;
+    for (let x = x0; x <= x1; x += step) {
+      let y = base;
+      for (const [a, k, ph] of terms) y -= a * Math.abs(Math.sin(Math.PI * k * x / P + ph));
+      d += (x === x0 ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }
+    d += `L${x1} 900 L${x0} 900 Z`;
+    return `<path d="${d}" fill="${fill}"/>`;
+  }
+
+  function cloud(x, y, sc, r) {
+    let s = '';
+    const k = 8;
+    for (let j = 0; j < k; j++) {
+      const u = j / (k - 1) - 0.5;
+      const cx = x + u * 210 * sc + (r() - 0.5) * 18 * sc;
+      const cy = y + (r() - 0.5) * 12 * sc - Math.cos(u * Math.PI) * 14 * sc;
+      const rx = (36 + r() * 36) * sc, ry = (15 + r() * 11) * sc;
+      s += `<ellipse cx="${cx.toFixed(1)}" cy="${(cy + ry * .45).toFixed(1)}" rx="${(rx * .95).toFixed(1)}" ry="${(ry * .75).toFixed(1)}" fill="#9d7aa0" opacity=".38"/>`;
+      s += `<ellipse cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" rx="${rx.toFixed(1)}" ry="${ry.toFixed(1)}" fill="#ffe7cf" opacity=".58"/>`;
+      s += `<ellipse cx="${(cx + rx * .3).toFixed(1)}" cy="${(cy - ry * .35).toFixed(1)}" rx="${(rx * .6).toFixed(1)}" ry="${(ry * .6).toFixed(1)}" fill="#fff4cf" opacity=".55"/>`;
+    }
+    return s;
+  }
+
+  function palm(x, y, s, col, r) {
+    const h = (150 + r() * 60) * s, lean = (r() - 0.5) * 60 * s;
+    const tx = x + lean, ty = y - h;
+    let out = `<path d="M${x.toFixed(1)} ${y.toFixed(1)} Q${(x + lean * .1).toFixed(1)} ${(y - h * .55).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)}" stroke="${col}" stroke-width="${(6.5 * s).toFixed(2)}" fill="none" stroke-linecap="round"/>`;
+    const fr = 8;
+    for (let i = 0; i < fr; i++) {
+      const a = (-192 + i * (222 / (fr - 1)) + (r() - 0.5) * 14) * Math.PI / 180;
+      const len = (72 + r() * 30) * s;
+      const ux = Math.cos(a), uy = Math.sin(a);
+      const tipx = tx + ux * len, tipy = ty + uy * len * .42 + len * .48;
+      const cx = tx + ux * len * .5, cy = ty + uy * len * .6 - 8 * s;
+      const nx = -uy, ny = ux, w = 7 * s;
+      out += `<path d="M${tx.toFixed(1)} ${ty.toFixed(1)} Q${(cx + nx * w).toFixed(1)} ${(cy + ny * w).toFixed(1)} ${tipx.toFixed(1)} ${tipy.toFixed(1)} Q${(cx - nx * w * .4).toFixed(1)} ${(cy - ny * w * .4).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Z" fill="${col}"/>`;
+    }
+    return `<g>${out}</g>`;
+  }
+
+  // ---------- background layers ----------
+  const layers = [];
+  function fill(id, f, html) { $(id).innerHTML = html; layers.push({ g: $(id), f }); }
+
+  fill('L_clouds', .03, scatter(rng(7), 11, (x, r) => cloud(x, 90 + r() * 250, .75 + r() * .8, r)));
+  fill('L_far', .10, ridge(470, [[62, 1, .4], [28, 3, 1.1], [14, 5, 2.2], [7, 11, .7]], 'url(#gFar)'));
+  fill('L_sea', .35, scatter(rng(21), 90, (x, r) => {
+    const y = 575 + r() * 115, w = 20 + r() * 80;
+    return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${(1 + r() * 1.6).toFixed(2)}" rx="1" fill="#ffe6bf" opacity="${(.08 + r() * .14).toFixed(2)}"/>`;
+  }));
+  fill('L_mid', .25, ridge(612, [[34, 2, 2.0], [16, 5, .3], [8, 9, 1.4]], 'url(#gMid)'));
+  fill('L_palmFar', .30, scatter(rng(33), 6, (x, r) => palm(x, 618 + r() * 10, .55 + r() * .15, '#241a33', r)));
+  fill('L_palmNear', .60, scatter(rng(44), 4, (x, r) => palm(x, 680 + r() * 6, 1.05 + r() * .25, '#140d1d', r)));
+  fill('L_grass', .9, scatter(rng(55), 70, (x, r) => {
+    let g = '';
+    const n = 3 + Math.floor(r() * 4);
+    for (let i = 0; i < n; i++) {
+      const bx = x + (r() - .5) * 26, h = 8 + r() * 12, lean = (r() - .5) * 8;
+      g += `<path d="M${bx.toFixed(1)} 700 q${(lean * .4).toFixed(1)} ${(-h * .6).toFixed(1)} ${lean.toFixed(1)} ${(-h).toFixed(1)}" stroke="#3d3a2a" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85"/>`;
+    }
+    return g;
+  }));
+  // Lane dashes: moving at exactly the road speed (factor 1). Period 200 divides P.
+  let dashes = '';
+  for (const o of [-P, 0, P]) for (let x = 0; x < P; x += 200) {
+    dashes += `<rect x="${x + o + 20}" y="744" width="70" height="4" rx="2" fill="#f1e7d4" opacity=".5"/>`;
+    dashes += `<rect x="${x + o}" y="818" width="120" height="8" rx="3" fill="#f3e9d6" opacity=".78"/>`;
+  }
+  fill('L_dash', 1, dashes);
+
+  // Sun glitter on the sea (static positions, twinkling via CSS)
+  {
+    const r = rng(99); let g = '';
+    for (let i = 0; i < 70; i++) {
+      const y = 566 + Math.pow(r(), 1.3) * 124;
+      const spread = 10 + (y - 560) * .55;
+      const x = 1230 + (r() - .5) * spread * 2.2;
+      const w = 4 + r() * (8 + (y - 560) * .18);
+      g += `<rect class="glint" style="animation-delay:${(-r() * 3.4).toFixed(2)}s;animation-duration:${(2.2 + r() * 2.6).toFixed(2)}s" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${(1.2 + r() * 1.6).toFixed(2)}" rx="1" fill="#fff1cc"/>`;
+    }
+    $('glitter').innerHTML = g;
+  }
+
+  // ---------- the rider (bike + pelican), local coords: rear hub = (0,0), ground at y = 94 ----------
+  const SPOKES = (() => {
+    let d = '';
+    for (let i = 0; i < 32; i++) {
+      const a = i / 32 * Math.PI * 2, b = a + (i % 2 ? .22 : -.22);
+      d += `M${(Math.cos(b) * 10).toFixed(2)} ${(Math.sin(b) * 10).toFixed(2)}L${(Math.cos(a) * 86).toFixed(2)} ${(Math.sin(a) * 86).toFixed(2)}`;
+    }
+    return d;
+  })();
+
+  function wheel(spokeId, cx) {
+    return `<g transform="translate(${cx} 0)">
+      <circle r="93" fill="none" stroke="#070708" stroke-width="10"/>
+      <circle r="93.5" fill="none" stroke="#3a3d44" stroke-width="1" opacity=".6"/>
+      <circle r="88" fill="none" stroke="#a9b1bb" stroke-width="2.8"/>
+      <circle r="87" fill="none" stroke="#fff" stroke-width="1" opacity=".25" transform="translate(-.6 -.6)"/>
+      <g id="${spokeId}">
+        <circle r="88" fill="#dfe6ee" opacity=".05"/>
+        <path d="${SPOKES}" stroke="#e7ecf2" stroke-width="1" fill="none" opacity=".82"/>
+      </g>
+      <circle r="8" fill="url(#gChrome)"/>
+      <circle r="3" fill="#2b2e34"/>
+    </g>`;
+  }
+
+  function tube(d, w, col) {
+    return `<path d="${d}" stroke="#000" stroke-opacity=".35" stroke-width="${w + 1.5}" transform="translate(1.6 3.2)" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="${d}" stroke="${col}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="${d}" stroke="#ff9d8e" stroke-opacity=".5" stroke-width="${Math.max(1.4, w * .26).toFixed(2)}" transform="translate(-.8 -${(w * .24).toFixed(2)})" fill="none" stroke-linecap="round"/>`;
+  }
+
+  function foot(id) {
+    return `<g id="${id}">
+      <path d="M-10 -3 Q3 -9 18 -2 Q23 2 17 6 Q6 9 -10 4 Z" fill="#c26d18"/>
+      <path d="M-10 -3 Q3 -9 18 -2 Q23 2 17 6 Q6 9 -10 4 Z" fill="#ffc46a" opacity=".35" transform="translate(0 -1.2)"/>
+      <path d="M14 0 L20 -1 M14 3 L20 4" stroke="#6b3a0c" stroke-width="1" stroke-linecap="round"/>
+    </g>`;
+  }
+
+  function riderMarkup() {
+    const frame = [
+      ['M0 0 L128 20', 5.5, '#8f2019'],
+      ['M0 0 L86 -112', 5.5, '#8f2019'],
+      ['M128 20 L86 -118', 8, '#b5261e'],
+      ['M86 -118 L262 -100', 8, '#c12b22'],
+      ['M128 20 L276 -58', 9, '#b5261e'],
+      ['M262 -100 L276 -58', 10, '#c12b22'],
+      ['M270 -60 L306 0', 4.5, '#a7aeb7'],
+      ['M282 -58 L314 0', 4.5, '#a7aeb7'],
+    ].map(([d, w, c]) => tube(d, w, c)).join('');
+
+    return `
+    ${wheel('spR', 0)}
+    ${wheel('spF', FH.x)}
+    ${frame}
+    <path d="M262 -100 L272 -134" stroke="#c3cad3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M86 -118 L84 -128" stroke="#c3cad3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M272 -134 Q300 -150 324 -132 Q333 -122 321 -115" fill="none" stroke="#2a2a2e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M272 -134 Q300 -150 324 -132" fill="none" stroke="#fff" stroke-width="1.2" opacity=".35" transform="translate(0 -1)"/>
+    <path d="M304 -137 L330 -127" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+    <path d="M62 -128 Q86 -142 112 -134 Q116 -124 102 -122 Q80 -116 60 -122 Z" fill="#1a1a1d"/>
+    <path d="M70 -130 Q88 -138 108 -133" fill="none" stroke="#6a6a72" stroke-width="1.2" opacity=".6"/>
+
+    <!-- chain + drivetrain -->
+    <path id="chain" fill="none" stroke="#1d1d20" stroke-width="3.4" stroke-dasharray="4.2 2.8" stroke-linecap="round"/>
+    <g id="cogG">
+      <circle r="16" fill="none" stroke="#c9d0d8" stroke-width="3.2" stroke-dasharray="2.6 2.1"/>
+      <circle r="12" fill="none" stroke="#7b838d" stroke-width="1"/>
+      <circle r="4.5" fill="#8d959f"/>
+    </g>
+    <g id="ringG">
+      <circle r="${RING}" fill="none" stroke="#a6aeb8" stroke-width="4" stroke-dasharray="3 2.2"/>
+      <circle r="${RING - 4}" fill="none" stroke="#7e8690" stroke-width="1"/>
+      <path d="M0 -${RING - 4} L0 ${RING - 4} M-${RING - 4} 0 L${RING - 4} 0 M-14 -14 L14 14 M-14 14 L14 -14" stroke="#c9d0d8" stroke-width="2.2" opacity=".85"/>
+      <circle r="4" fill="#4d535b"/>
+    </g>
+
+    <!-- far leg, then near crank -->
+    <path id="legBk" fill="none" stroke="#7b4a14" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="legBh" fill="none" stroke="#c9822b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect id="pedB" width="24" height="5" rx="2" fill="#17171a"/>
+    ${foot('footB')}
+    <line id="crankB" x1="128" y1="20" x2="128" y2="20" stroke="#aab2bc" stroke-width="6" stroke-linecap="round"/>
+    <line id="crankA" x1="128" y1="20" x2="128" y2="20" stroke="#c8ced6" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="128" cy="20" r="6" fill="url(#gChrome)"/>
+
+    <path id="legAk" fill="none" stroke="#9b5c18" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55" transform="translate(1.2 2.2)"/>
+    <path id="legA" fill="none" stroke="url(#gLegA)" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="legAh" fill="none" stroke="#ffe3a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".5" transform="translate(-1.5 -2)"/>
+    <rect id="pedA" width="24" height="5" rx="2" fill="#1d1d20"/>
+    ${foot('footA')}
+
+    <!-- handlebar drawn before pelican so the wing overlaps the grip -->
+
+    <!-- ================= PELICAN ================= -->
+    <g id="pelican">
+      <!-- tail -->
+      <path d="M46 -166 C20 -160 -8 -152 -28 -134 C-22 -120 -6 -112 14 -114 C30 -118 42 -124 54 -130 Z" fill="#8f8a83"/>
+      <path d="M46 -166 C20 -160 -8 -152 -28 -134" stroke="#2c2a28" stroke-width="1.4" fill="none" opacity=".55"/>
+      <path d="M40 -150 C14 -140 -4 -128 -16 -118" stroke="#2c2a28" stroke-width="1.1" fill="none" opacity=".4"/>
+      <path d="M20 -160 C0 -150 -14 -138 -22 -124" stroke="#f4f0e6" stroke-width="2" fill="none" opacity=".6"/>
+
+      <!-- body -->
+      <path id="torso" d="M30 -170 C40 -212 100 -236 152 -228 C192 -222 220 -198 228 -168 C234 -146 222 -124 196 -120 C160 -112 122 -118 92 -120 C60 -122 36 -138 30 -170 Z" fill="url(#gBody)"/>
+      <path d="M30 -170 C40 -212 100 -236 152 -228 C192 -222 220 -198 228 -168 C234 -146 222 -124 196 -120 C160 -112 122 -118 92 -120 C60 -122 36 -138 30 -170 Z" fill="url(#pFeather)" opacity=".14"/>
+      <path d="M30 -170 C40 -212 100 -236 152 -228 C192 -222 220 -198 228 -168" fill="none" stroke="url(#gRim)" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M92 -120 C122 -118 160 -112 196 -120" fill="none" stroke="url(#gBounce)" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="200" cy="-152" rx="28" ry="20" fill="#f5d98e" opacity=".22"/>
+      <ellipse cx="120" cy="-206" rx="42" ry="10" fill="#ffffff" opacity=".22"/>
+
+      <!-- neck -->
+      <path d="M194 -184 C232 -204 252 -236 276 -262" stroke="url(#gNeck)" stroke-width="40" fill="none" stroke-linecap="round"/>
+      <path d="M212 -198 C240 -218 258 -240 276 -258" stroke="#fffdf5" stroke-width="7" fill="none" stroke-linecap="round" opacity=".38"/>
+      <path d="M186 -176 C222 -190 238 -214 262 -240" stroke="#8d8373" stroke-width="7" fill="none" stroke-linecap="round" opacity=".28"/>
+      <path d="M222 -186 C240 -196 250 -206 262 -220" stroke="#ffe7b0" stroke-width="5" fill="none" stroke-linecap="round" opacity=".12"/>
+
+      <!-- wing (folded) -->
+      <g id="wing">
+        <path d="M172 -218 C128 -238 62 -228 18 -178 C58 -186 100 -176 128 -170 C156 -164 176 -186 188 -204 Z" fill="url(#gWing)"/>
+        <path d="M172 -218 C128 -238 62 -228 18 -178 C58 -186 100 -176 128 -170 C156 -164 176 -186 188 -204 Z" fill="url(#pFeather)" opacity=".12"/>
+        <path d="M168 -210 C120 -224 70 -214 36 -184 C70 -190 110 -186 140 -190 Z" fill="#d8d1c6" opacity=".45"/>
+        <path d="M158 -200 Q100 -190 30 -172" stroke="#1d1b1a" stroke-width="1.5" fill="none" opacity=".6"/>
+        <path d="M152 -192 Q96 -182 34 -170" stroke="#1d1b1a" stroke-width="1.4" fill="none" opacity=".5"/>
+        <path d="M144 -184 Q94 -176 40 -168" stroke="#1d1b1a" stroke-width="1.3" fill="none" opacity=".45"/>
+        <path d="M134 -176 Q90 -170 48 -166" stroke="#1d1b1a" stroke-width="1.2" fill="none" opacity=".4"/>
+        <path d="M172 -218 C128 -238 62 -228 18 -178" stroke="url(#gRim)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <path d="M18 -178 C50 -184 90 -180 128 -172" stroke="url(#gWingTip)" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/>
+      </g>
+
+      <!-- head -->
+      <g id="head">
+        <ellipse cx="290" cy="-270" rx="28" ry="22" transform="rotate(-18 290 -270)" fill="url(#gHead)"/>
+        <ellipse cx="284" cy="-290" rx="17" ry="7" fill="#f8e9b8" opacity=".55" transform="rotate(-18 284 -290)"/>
+        <path d="M268 -281 Q284 -300 306 -288" fill="none" stroke="#ffffff" stroke-width="3" opacity=".5"/>
+
+        <!-- bill -->
+        <path d="M304 -292 C340 -288 420 -278 486 -260 C500 -256 508 -247 500 -237 C488 -240 478 -238 466 -236 C420 -244 360 -260 306 -272 Z" fill="url(#gBill)"/>
+        <path d="M306 -292 C360 -288 440 -276 490 -258" stroke="#fff8e6" stroke-width="2" fill="none" opacity=".6"/>
+        <path d="M304 -270 C350 -262 420 -250 468 -238" stroke="#5e4c2a" stroke-width="1" fill="none" opacity=".5"/>
+        <path d="M302 -268 C350 -262 420 -250 468 -238 C440 -226 380 -220 330 -232 Z" fill="#e4b34f"/>
+        <path d="M304 -266 C330 -236 372 -214 414 -212 C440 -210 458 -222 468 -236 C452 -198 424 -184 390 -188 C350 -194 322 -222 304 -262 Z" fill="url(#gPouch)"/>
+        <path d="M338 -222 Q352 -208 370 -200 M360 -226 Q380 -206 402 -198 M390 -232 Q404 -214 424 -210" stroke="#a85c12" stroke-width="1" fill="none" opacity=".4"/>
+        <path d="M330 -226 C352 -216 380 -210 412 -212" stroke="#fff0c0" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"/>
+
+        <!-- eye -->
+        <circle cx="300" cy="-276" r="7.6" fill="#f6f0c8" stroke="#5f5234" stroke-width="1.4"/>
+        <circle cx="301" cy="-276" r="4.4" fill="#c9a441"/>
+        <circle cx="301.2" cy="-276" r="2.4" fill="#0f0d0a"/>
+        <circle cx="302.6" cy="-277.6" r="1.1" fill="#ffffff"/>
+        <path d="M291 -281 Q300 -288 310 -282" stroke="#6b5a3a" stroke-width="1.6" fill="none" opacity=".7"/>
+      </g>
+    </g>
+    `;
+  }
+
+  // Rider skeleton for the IK/animation (ids referenced below)
+  $('rider').innerHTML = riderMarkup();
+
+  // ---------- helpers for animation ----------
+  function ik(H, T, a, b) {
+    let dx = T.x - H.x, dy = T.y - H.y, d = Math.hypot(dx, dy);
+    const max = a + b - .4;
+    if (d > max) { const s = max / d; dx *= s; dy *= s; d = max; }
+    const base = Math.atan2(dy, dx);
+    const cosA = (a * a + d * d - b * b) / (2 * a * d);
+    const A = Math.acos(Math.max(-1, Math.min(1, cosA)));
+    const k1 = { x: H.x + a * Math.cos(base + A), y: H.y + a * Math.sin(base + A) };
+    const k2 = { x: H.x + a * Math.cos(base - A), y: H.y + a * Math.sin(base - A) };
+    const knee = k1.x > k2.x ? k1 : k2;
+    return { knee, ankle: { x: H.x + dx, y: H.y + dy } };
+  }
+
+  function tangents(c1, R, c2, r) {
+    const dx = c2.x - c1.x, dy = c2.y - c1.y, d = Math.hypot(dx, dy), phi = Math.atan2(dy, dx);
+    const beta = Math.acos((R - r) / d);
+    return [1, -1].map(s => {
+      const psi = phi + s * beta, nx = Math.cos(psi), ny = Math.sin(psi);
+      return [{ x: c1.x + R * nx, y: c1.y + R * ny }, { x: c2.x + r * nx, y: c2.y + r * ny }];
+    });
+  }
+
+  const el = {
+    spR: $('spR'), spF: $('spF'), cogG: $('cogG'), ringG: $('ringG'), chain: $('chain'),
+    crankA: $('crankA'), crankB: $('crankB'), pedA: $('pedA'), pedB: $('pedB'),
+    footA: $('footA'), footB: $('footB'), legA: $('legA'), legAh: $('legAh'), legAk: $('legAk'),
+    legB: $('legBk'), legBh: $('legBh'), pelican: $('pelican'), wing: $('wing'), head: $('head'),
+  };
+  // Pelican leg ids in the rider were named legBk/legBh/legAk/legAh; map cleanly
+  el.legBk = $('legBk'); el.legBh = $('legBh');
+
+  // ---------- particles ----------
+  const dustPool = [];
+  {
+    const g = $('dust');
+    for (let i = 0; i < 70; i++) {
+      const c = document.createElementNS(NS, 'circle');
+      c.setAttribute('fill', 'url(#gDust)');
+      c.setAttribute('r', '0');
+      g.appendChild(c);
+      dustPool.push({ c, life: 0, x: 0, y: 0, vx: 0, vy: 0, r0: 0, max: 1 });
+    }
+  }
+  let dustIdx = 0, dustAcc = 0;
+
+  const feathers = [];
+  let featherTimer = 4;
+  function spawnFeather() {
+    const g = $('feathers');
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', 'M0 0 C 9 -6 26 -6 38 0 C 26 6 9 6 0 0 Z');
+    p.setAttribute('fill', 'url(#gFeatherLeaf)');
+    p.setAttribute('stroke', '#c9bfa8');
+    p.setAttribute('stroke-width', '.6');
+    g.appendChild(p);
+    feathers.push({ p, life: 0, x: 640 + Math.random() * 20, y: 410 + Math.random() * 10, rot: Math.random() * 60, vr: 40 + Math.random() * 40 });
+  }
+
+  // ---------- main loop ----------
+  let elapsed = 0, paused = false, last = performance.now();
+  window.addEventListener('keydown', e => { if (e.code === 'Space') { paused = !paused; e.preventDefault(); } });
+  window.addEventListener('click', () => { paused = !paused; });
+
+  function frame(now) {
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if (!paused) elapsed += dt;
+    const T = elapsed;
+    const dist = T * V;                  // distance travelled (px)
+    const wheelA = dist / RW;            // wheel angle (rad)
+
+    // Parallax scenery
+    for (const L of layers) {
+      const sh = (dist * L.f) % P;
+      L.g.setAttribute('transform', `translate(${(-sh).toFixed(2)} 0)`);
+    }
+
+    // Wheels, cog, chainring, chain
+    const wd = D(wheelA);
+    el.spR.setAttribute('transform', `rotate(${wd.toFixed(2)})`);
+    el.spF.setAttribute('transform', `rotate(${wd.toFixed(2)})`);
+    el.cogG.setAttribute('transform', `rotate(${wd.toFixed(2)})`);
+
+    const theta = wheelA * COG / RING;   // crank angle, gear ratio
+    el.ringG.setAttribute('transform', `translate(${BB.x} ${BB.y}) rotate(${D(theta).toFixed(2)})`);
+
+    const hubR = { x: 0, y: 0 };
+    const tg = tangents(BB, RING, hubR, COG);
+    const top = tg[0], bot = tg[1];
+    // top and bottom chain runs (choose the one with smaller y for top)
+    const topRun = top[0].y < bot[0].y ? top : bot;
+    const botRun = top[0].y < bot[0].y ? bot : top;
+    const off = -(dist % 7.6);
+    el.chain.setAttribute('d',
+      `M${f2(topRun[0].x)} ${f2(topRun[0].y)} L${f2(topRun[1].x)} ${f2(topRun[1].y)} ` +
+      `M${f2(botRun[0].x)} ${f2(botRun[0].y)} L${f2(botRun[1].x)} ${f2(botRun[1].y)}`);
+    el.chain.setAttribute('stroke-dashoffset', f2(off));
+
+    // Pedals & crank
+    const pA = { x: BB.x + CRANK * Math.cos(theta), y: BB.y + CRANK * Math.sin(theta) };
+    const pB = { x: BB.x - CRANK * Math.cos(theta), y: BB.y - CRANK * Math.sin(theta) };
+    el.crankA.setAttribute('x2', f2(pA.x)); el.crankA.setAttribute('y2', f2(pA.y));
+    el.crankB.setAttribute('x2', f2(pB.x)); el.crankB.setAttribute('y2', f2(pB.y));
+    el.pedA.setAttribute('transform', `translate(${f2(pA.x - 12)} ${f2(pA.y - 2.5)})`);
+    el.pedB.setAttribute('transform', `translate(${f2(pB.x - 12)} ${f2(pB.y - 2.5)})`);
+
+    // Body bob from pedalling + ride vibration
+    const bob = Math.sin(2 * theta) * 2.6 + Math.sin(T * 6.5) * .5;
+    el.pelican.setAttribute('transform', `translate(0 ${f2(bob)})`);
+
+    const H = { x: HIP0.x, y: HIP0.y + bob };
+    const legA = ik(H, { x: pA.x - 2, y: pA.y - 5 }, THIGH, SHIN);
+    const legB = ik(H, { x: pB.x - 2, y: pB.y - 5 }, THIGH, SHIN);
+    const pathOf = L => `M${f2(H.x)} ${f2(H.y)} L${f2(L.knee.x)} ${f2(L.knee.y)} L${f2(L.ankle.x)} ${f2(L.ankle.y)}`;
+    const dA = pathOf(legA), dB = pathOf(legB);
+    el.legA.setAttribute('d', dA); el.legAh.setAttribute('d', dA); el.legAk.setAttribute('d', dA);
+    el.legBk.setAttribute('d', dB); el.legBh.setAttribute('d', dB);
+    el.footA.setAttribute('transform', `translate(${f2(pA.x - 2)} ${f2(pA.y - 6)})`);
+    el.footB.setAttribute('transform', `translate(${f2(pB.x - 2)} ${f2(pB.y - 6)})`);
+
+    // Wing and head micro-motion
+    el.wing.setAttribute('transform', `rotate(${f2(Math.sin(T * 2.3) * 1.4 - .4)} 176 -212)`);
+    el.head.setAttribute('transform', `rotate(${f2(Math.sin(T * 1.5) * 1.1 + Math.sin(2 * theta) * .6)} 262 -206)`);
+
+    // Dust kicked up behind the rear wheel
+    dustAcc += dt;
+    while (dustAcc > .035) {
+      dustAcc -= .035;
+      const d = dustPool[dustIdx]; dustIdx = (dustIdx + 1) % dustPool.length;
+      d.life = 0; d.max = .9 + Math.random() * .6;
+      d.x = 600 - 40 + Math.random() * 12; d.y = 694 + Math.random() * 6;
+      d.vx = -(V * .35 + Math.random() * 60); d.vy = -(10 + Math.random() * 30);
+      d.r0 = 3 + Math.random() * 5;
+    }
+    for (const d of dustPool) {
+      if (d.max <= 0) continue;
+      d.life += dt;
+      const k = d.life / d.max;
+      if (k >= 1) { d.max = 0; d.c.setAttribute('r', '0'); continue; }
+      d.x += d.vx * dt; d.y += d.vy * dt;
+      d.vx *= (1 - dt * 1.2); d.vy += 40 * dt;
+      d.c.setAttribute('cx', f2(d.x)); d.c.setAttribute('cy', f2(d.y));
+      d.c.setAttribute('r', f2(d.r0 * (1 + k * 2.2)));
+      d.c.setAttribute('opacity', f2((1 - k) * .55));
+    }
+
+    // Occasional feather tumbling away
+    featherTimer -= dt;
+    if (featherTimer <= 0) { spawnFeather(); featherTimer = 7 + Math.random() * 5; }
+    for (let i = feathers.length - 1; i >= 0; i--) {
+      const f = feathers[i];
+      f.life += dt;
+      const k = f.life / 5;
+      if (k >= 1) { f.p.remove(); feathers.splice(i, 1); continue; }
+      f.x -= (110 + 30 * Math.sin(f.life * 1.7)) * dt;
+      f.y += (-10 + 60 * k * k) * dt + Math.sin(f.life * 3) * .6;
+      f.rot += f.vr * dt;
+      f.p.setAttribute('transform', `translate(${f2(f.x)} ${f2(f.y)}) rotate(${f2(f.rot)}) scale(${f2(1 - k * .25)})`);
+      f.p.setAttribute('opacity', f2(Math.min(1, (1 - k) * 2.5)));
+    }
+
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

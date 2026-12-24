@@ -1,0 +1,17 @@
+name: You're wrong about something
+description: A measure that isn't fair, a number that doesn't come out, a conclusion that doesn't follow
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: What we said
+      placeholder: Quote it, or link to the line
+    validations:
+      required: true
+  - type: textarea
+    id: number
+    attributes:
+      label: What you got
+      description: A number, a file or a command we can run is worth more than an argument.
+    validations:
+      required: true

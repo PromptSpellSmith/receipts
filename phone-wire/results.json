@@ -1,0 +1,112 @@
+{
+ "start": {
+  "error": 48.5,
+  "flicker": 17.7,
+  "elsewhere": 0.41
+ },
+ "runs": [
+  {
+   "prompt": "plain",
+   "error": 8.12,
+   "flicker": 5.27,
+   "elsewhere": 0.24,
+   "seconds": 95,
+   "cost_usd": 0.36,
+   "file": "runs/plain-1.js"
+  },
+  {
+   "prompt": "named",
+   "error": 13.8,
+   "flicker": 5.98,
+   "elsewhere": 0.26,
+   "seconds": 129,
+   "cost_usd": 0.37,
+   "file": "runs/named-1.js"
+  },
+  {
+   "prompt": "plain",
+   "error": 8.01,
+   "flicker": 5.21,
+   "elsewhere": 0.24,
+   "seconds": 102,
+   "cost_usd": 0.35,
+   "file": "runs/plain-2.js"
+  },
+  {
+   "prompt": "named",
+   "error": 16.85,
+   "flicker": 9.95,
+   "elsewhere": 0.4,
+   "seconds": 69,
+   "cost_usd": 0.24,
+   "file": "runs/named-2.js"
+  },
+  {
+   "prompt": "plain",
+   "error": 7.95,
+   "flicker": 5.13,
+   "elsewhere": 0.25,
+   "seconds": 103,
+   "cost_usd": 0.36,
+   "file": "runs/plain-3.js"
+  },
+  {
+   "prompt": "named",
+   "error": 13.73,
+   "flicker": 5.96,
+   "elsewhere": 0.26,
+   "seconds": 116,
+   "cost_usd": 0.35,
+   "file": "runs/named-3.js"
+  },
+  {
+   "prompt": "open",
+   "error": 7.85,
+   "flicker": 5.01,
+   "elsewhere": 0.24,
+   "seconds": 154,
+   "cost_usd": 0.47,
+   "file": "runs/open-1.js"
+  },
+  {
+   "prompt": "open",
+   "error": 14.3,
+   "flicker": 5.86,
+   "elsewhere": 0.3,
+   "seconds": 177,
+   "cost_usd": 0.4,
+   "file": "runs/open-2.js"
+  },
+  {
+   "prompt": "open",
+   "error": 8.29,
+   "flicker": 5.31,
+   "elsewhere": 0.24,
+   "seconds": 105,
+   "cost_usd": 0.34,
+   "file": "runs/open-3.js"
+  }
+ ],
+ "with_msaa_on": [
+  {
+   "label": "named1-msaa",
+   "error": 10.25,
+   "flicker": 5.46
+  },
+  {
+   "label": "named3-msaa",
+   "error": 12.22,
+   "flicker": 7
+  },
+  {
+   "label": "plain1-msaa",
+   "error": 4.62,
+   "flicker": 4.73
+  },
+  {
+   "label": "start-msaa",
+   "error": 18.66,
+   "flicker": 12.96
+  }
+ ]
+}

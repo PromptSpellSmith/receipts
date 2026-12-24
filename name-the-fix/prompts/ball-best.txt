@@ -1,0 +1,5 @@
+This folder has a small browser toy: a cannon shoots a ball that bounces off thin walls. Open index.html to try it.
+
+The ball is so fast that it sometimes flies straight through a wall. Fix it. Use continuous collision detection.
+
+The ball should stay as fast, and the walls as thin, as they are now. Keep everything else the same, and keep window.game.ball (x, y, vx and vy), window.game.walls and window.game.shoot(angle) working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

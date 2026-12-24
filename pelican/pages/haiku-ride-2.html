@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Haiku 5.5 in 4 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A pelican riding a bicycle</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #7cc8f0; }
+  body { display: flex; align-items: center; justify-content: center; }
+  svg { display: block; width: 100vw; height: auto; max-height: 100vh; }
+</style>
+</head>
+<body>
+<svg id="scene" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A pelican riding a bicycle along a road">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc8f0"/>
+      <stop offset="1" stop-color="#e6f6ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- scenery (static) -->
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="700" cy="70" r="34" fill="#ffe27a"/>
+  <path d="M0 330 Q120 270 240 320 T480 310 T800 300 V440 H0 Z" fill="#a6d990"/>
+  <path d="M0 384 Q200 344 400 374 T800 362 V440 H0 Z" fill="#7fbd6c"/>
+
+  <!-- road: its markings move at exactly the bike's speed -->
+  <rect y="432" width="800" height="68" fill="#5b5d64"/>
+  <rect y="430" width="800" height="4" fill="#e9e6dc"/>
+  <g id="dashes" fill="#f2efe4"></g>
+
+  <!-- rear wheel (tyre is static, spokes turn) -->
+  <circle cx="230" cy="360" r="68" fill="none" stroke="#1d1d1d" stroke-width="8"/>
+  <circle cx="230" cy="360" r="64" fill="none" stroke="#9aa0a8" stroke-width="2"/>
+  <g id="rearSpokes"></g>
+
+  <!-- front wheel -->
+  <circle cx="560" cy="360" r="68" fill="none" stroke="#1d1d1d" stroke-width="8"/>
+  <circle cx="560" cy="360" r="64" fill="none" stroke="#9aa0a8" stroke-width="2"/>
+  <g id="frontSpokes"></g>
+
+  <!-- rear sprocket (turns with the rear wheel) and chain -->
+  <g id="cog"></g>
+  <path id="chainBase" fill="none" stroke="#2c2c2c" stroke-width="4" stroke-linejoin="round"/>
+  <g id="links"></g>
+
+  <!-- frame -->
+  <g fill="none" stroke="#c8442c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 360 L340 360"/>          <!-- chainstay -->
+    <path d="M230 360 L316 258"/>          <!-- seat stay -->
+    <path d="M340 360 L316 258"/>          <!-- seat tube -->
+    <path d="M316 258 L508 250"/>          <!-- top tube -->
+    <path d="M340 360 L512 292"/>          <!-- down tube -->
+    <path d="M512 292 L560 360"/>          <!-- fork -->
+    <path d="M316 258 L310 242"/>          <!-- seat post -->
+  </g>
+  <path d="M506 246 L516 294" stroke="#c8442c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M498 198 Q530 188 566 196 Q580 206 568 218" fill="none" stroke="#3a3a3a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M512 252 L516 204" stroke="#3a3a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M282 240 Q312 228 342 236 Q340 248 310 248 Q286 249 282 240 Z" fill="#222"/>
+
+  <!-- chainring (turns with the cranks) -->
+  <circle cx="340" cy="360" r="36" fill="none" stroke="#6a6f77" stroke-width="3"/>
+  <g id="ring"></g>
+
+  <!-- far leg (behind the body) -->
+  <line id="farCrank" stroke="#2a2a2a" stroke-width="6" stroke-linecap="round"/>
+  <rect id="farPedal" width="22" height="5" rx="2" fill="#2a2a2a"/>
+  <path id="farLegEdge" fill="none" stroke="#3b2a14" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="farLeg" fill="none" stroke="#b5651d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon id="farFoot" fill="#b5651d" stroke="#3b2a14" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- near leg -->
+  <line id="nearCrank" stroke="#2a2a2a" stroke-width="6" stroke-linecap="round"/>
+  <rect id="nearPedal" width="22" height="5" rx="2" fill="#2a2a2a"/>
+  <path id="nearLegEdge" fill="none" stroke="#3b2a14" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="nearLeg" fill="none" stroke="#e8862a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon id="nearFoot" fill="#e8862a" stroke="#3b2a14" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- tail -->
+  <path d="M266 200 L204 188 L208 204 L199 214 L216 226 L264 224 Z" fill="#d9d2c2" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <path d="M262 214 C250 180 275 160 310 162 C340 164 362 176 372 196 C380 212 362 236 330 240 C300 244 275 244 262 214 Z"
+        fill="#f8f6f0" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- neck: dark edge, then white fill -->
+  <path d="M352 186 C372 150 336 124 400 102" fill="none" stroke="#2f2f2f" stroke-width="32" stroke-linecap="round"/>
+  <path d="M352 186 C372 150 336 124 400 102" fill="none" stroke="#f8f6f0" stroke-width="27" stroke-linecap="round"/>
+
+  <!-- head and bill -->
+  <circle cx="402" cy="98" r="19" fill="#f8f6f0" stroke="#2f2f2f" stroke-width="2.5"/>
+  <path d="M410 90 C450 92 492 102 532 116 C494 118 456 114 416 104 Z" fill="#f5cf4a" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M416 104 C426 132 446 166 468 176 Q490 180 496 160 C504 148 516 132 530 118 C500 128 462 116 416 104 Z" fill="#f7b466" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="409" cy="92" r="4" fill="#222"/>
+  <circle cx="410" cy="91" r="1.2" fill="#fff"/>
+
+  <!-- wing: holds the handlebar at its tip -->
+  <path d="M322 186 C380 150 455 150 512 186 C530 198 528 214 512 216 Q492 228 472 220 Q452 234 430 226 Q410 240 390 232 Q372 242 352 236 C332 236 318 224 316 210 Z"
+        fill="#d2c9b5" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M372 200 Q410 186 446 198 M392 218 Q430 204 470 212 M440 200 Q470 194 500 200"
+        fill="none" stroke="#6e6453" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+  <!-- wing tip hooked over the handlebar -->
+  <path d="M494 194 Q510 180 534 190 Q542 200 530 208 Q512 206 496 210 Q486 202 494 194 Z"
+        fill="#d2c9b5" stroke="#2f2f2f" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const $ = id => document.getElementById(id);
+  const el = (tag, attrs, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const deg = r => r * 180 / Math.PI;
+
+  // ---------- physical setup (pixels; y points down, clockwise = +angle) ----------
+  const V = 300;                       // bike speed = road marking speed = tyre rim speed
+  const RW = 72;                       // rolling radius (hub to road)
+  const REAR = {x: 230, y: 360};
+  const FRONT = {x: 560, y: 360};
+  const BB = {x: 340, y: 360};         // bottom bracket = crank axle = chainring centre
+  const RING = 36;                     // chainring radius
+  const COG = 18;                      // rear sprocket radius
+  const CRANK = 42;                    // crank length (axle to pedal spindle)
+  const HIP = {x: 305, y: 226};        // bird's hip, on the saddle
+  const THIGH = 90, SHIN = 95;         // leg bone lengths
+  const PITCH = 12;                    // chain link pitch (approx.)
+
+  // ---------- static parts that rotate ----------
+  function spokeWheel(g, c) {
+    for (let i = 0; i < 16; i++) {
+      const a = i * Math.PI / 8;
+      el('line', {x1: c.x, y1: c.y, x2: c.x + 64 * Math.cos(a), y2: c.y + 64 * Math.sin(a),
+                  stroke: '#d0d4da', 'stroke-width': 1.2}, g);
+    }
+    el('rect', {x: c.x + 56, y: c.y - 2, width: 9, height: 4, fill: '#ffcc33'}, g); // valve
+    el('circle', {cx: c.x, cy: c.y, r: 6, fill: '#6b6f76'}, g);
+  }
+  function spider(g, c, r, arms) {
+    for (let i = 0; i < arms; i++) {
+      const a = i * 2 * Math.PI / arms;
+      el('line', {x1: c.x, y1: c.y, x2: c.x + (r - 5) * Math.cos(a), y2: c.y + (r - 5) * Math.sin(a),
+                  stroke: '#9aa1ab', 'stroke-width': 4, 'stroke-linecap': 'round'}, g);
+    }
+    el('circle', {cx: c.x, cy: c.y, r: 4, fill: '#5d636c'}, g);
+  }
+  const rearSpokes = $('rearSpokes'); spokeWheel(rearSpokes, REAR);
+  const frontSpokes = $('frontSpokes'); spokeWheel(frontSpokes, FRONT);
+  const cog = $('cog'); spider(cog, REAR, COG, 4);
+  const ring = $('ring'); spider(ring, BB, RING, 5);
+
+  // ---------- road markings ----------
+  const dashG = $('dashes');
+  const dashEls = [];
+  for (let i = 0; i < 10; i++) dashEls.push(el('rect', {y: 452, width: 56, height: 6, rx: 2}, dashG));
+
+  // ---------- chain: closed loop around chainring and cog ----------
+  // External tangent between the two rings: normal n satisfies n·u = (R1-R2)/d.
+  const dv = {x: REAR.x - BB.x, y: REAR.y - BB.y};
+  const dLen = Math.hypot(dv.x, dv.y);
+  const u = {x: dv.x / dLen, y: dv.y / dLen};
+  const k = (RING - COG) / dLen, m = Math.sqrt(1 - k * k);
+  let p = {x: -u.y, y: u.x};
+  if (p.y > 0) p = {x: -p.x, y: -p.y};             // p points up (negative y)
+  const nTop = {x: k * u.x + m * p.x, y: k * u.y + m * p.y};
+  const nBot = {x: k * u.x - m * p.x, y: k * u.y - m * p.y};
+  const aTop = Math.atan2(nTop.y, nTop.x);
+  const aBot = Math.atan2(nBot.y, nBot.x);
+
+  const chainPts = [];
+  const arc = (c, r, a0, a1, n) => {
+    for (let i = 0; i <= n; i++) {
+      const a = a0 + (a1 - a0) * i / n;
+      chainPts.push({x: c.x + r * Math.cos(a), y: c.y + r * Math.sin(a)});
+    }
+  };
+  // travel direction: top run runs forward (+x), then round the front ring, back along bottom, round the cog
+  chainPts.push({x: REAR.x + COG * nTop.x, y: REAR.y + COG * nTop.y});
+  arc(BB, RING, aTop, aBot, 60);
+  chainPts.push({x: REAR.x + COG * nBot.x, y: REAR.y + COG * nBot.y});
+  arc(REAR, COG, aBot, aTop + 2 * Math.PI, 40);
+
+  const cum = [0];
+  for (let i = 1; i < chainPts.length; i++) {
+    const a = chainPts[i - 1], b = chainPts[i];
+    cum.push(cum[i - 1] + Math.hypot(b.x - a.x, b.y - a.y));
+  }
+  const CHAIN_LEN = cum[cum.length - 1];
+  const N_LINKS = Math.round(CHAIN_LEN / PITCH);
+  const LINK_PITCH = CHAIN_LEN / N_LINKS;
+
+  $('chainBase').setAttribute('d',
+    'M' + chainPts.map(q => q.x.toFixed(2) + ' ' + q.y.toFixed(2)).join('L') + 'Z');
+
+  const linkG = $('links');
+  const linkEls = [];
+  for (let i = 0; i < N_LINKS; i++) {
+    linkEls.push(el('ellipse', {rx: 6.5, ry: 3.4, fill: i % 2 ? '#b9bec6' : '#e4e7eb',
+                                stroke: '#222', 'stroke-width': 1.4}, linkG));
+  }
+
+  function chainAt(dist) {
+    let lo = 0, hi = cum.length - 2;
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1;
+      if (cum[mid] <= dist) lo = mid; else hi = mid - 1;
+    }
+    const a = chainPts[lo], b = chainPts[lo + 1];
+    const f = (dist - cum[lo]) / (cum[lo + 1] - cum[lo]);
+    return {x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f,
+            ang: Math.atan2(b.y - a.y, b.x - a.x)};
+  }
+
+  // ---------- legs: two-bone IK, knee bends forward ----------
+  function ik(H, T, a, b) {
+    const dx = T.x - H.x, dy = T.y - H.y;
+    const d = Math.min(Math.max(Math.hypot(dx, dy), Math.abs(a - b) + 1e-6), a + b - 1e-6);
+    const ang = Math.atan2(dy, dx);
+    const cosA = (a * a + d * d - b * b) / (2 * a * d);
+    const A = Math.acos(Math.min(1, Math.max(-1, cosA)));
+    const k1 = {x: H.x + a * Math.cos(ang + A), y: H.y + a * Math.sin(ang + A)};
+    const k2 = {x: H.x + a * Math.cos(ang - A), y: H.y + a * Math.sin(ang - A)};
+    return k1.x > k2.x ? k1 : k2;      // the knee that points forward
+  }
+
+  const LEGS = {
+    far:  {crank: $('farCrank'),  pedal: $('farPedal'),  edge: $('farLegEdge'),  leg: $('farLeg'),  foot: $('farFoot'),  offset: Math.PI},
+    near: {crank: $('nearCrank'), pedal: $('nearPedal'), edge: $('nearLegEdge'), leg: $('nearLeg'), foot: $('nearFoot'), offset: 0}
+  };
+
+  // ---------- one frame, computed purely from time ----------
+  function render(t) {
+    const s = V * t;                     // distance rolled
+    const phi = s / RW;                  // wheel angle: rolling without slip
+    const theta = phi * COG / RING;      // crank angle: chain couples cog and ring
+
+    rearSpokes.setAttribute('transform', `rotate(${deg(phi)} ${REAR.x} ${REAR.y})`);
+    frontSpokes.setAttribute('transform', `rotate(${deg(phi)} ${FRONT.x} ${FRONT.y})`);
+    cog.setAttribute('transform', `rotate(${deg(phi)} ${REAR.x} ${REAR.y})`);
+    ring.setAttribute('transform', `rotate(${deg(theta)} ${BB.x} ${BB.y})`);
+
+    dashEls.forEach((d, i) => d.setAttribute('x', (i - 1) * 110 - (s % 110)));
+
+    // chain: links ride the loop at the rim speed of the cog
+    const chainOff = phi * COG;
+    for (let i = 0; i < N_LINKS; i++) {
+      const q = chainAt((chainOff + i * LINK_PITCH) % CHAIN_LEN);
+      const e = linkEls[i];
+      e.setAttribute('cx', q.x.toFixed(2));
+      e.setAttribute('cy', q.y.toFixed(2));
+      e.setAttribute('transform', `rotate(${deg(q.ang)} ${q.x.toFixed(2)} ${q.y.toFixed(2)})`);
+    }
+
+    const info = {t, s, phi, theta, legs: {}};
+    for (const name in LEGS) {
+      const L = LEGS[name];
+      const th = theta + L.offset;
+      const sp = {x: BB.x + CRANK * Math.cos(th), y: BB.y + CRANK * Math.sin(th)};
+      const ank = {x: sp.x - 3, y: sp.y - 10};         // ankle sits above the pedal
+      const knee = ik(HIP, ank, THIGH, SHIN);
+
+      L.crank.setAttribute('x1', BB.x); L.crank.setAttribute('y1', BB.y);
+      L.crank.setAttribute('x2', sp.x.toFixed(2)); L.crank.setAttribute('y2', sp.y.toFixed(2));
+      L.pedal.setAttribute('x', (sp.x - 11).toFixed(2));
+      L.pedal.setAttribute('y', (sp.y - 2.5).toFixed(2));
+
+      const d = `M${HIP.x} ${HIP.y} L${knee.x.toFixed(2)} ${knee.y.toFixed(2)} L${ank.x.toFixed(2)} ${ank.y.toFixed(2)}`;
+      L.edge.setAttribute('d', d);
+      L.leg.setAttribute('d', d);
+
+      // webbed foot resting on the pedal, toes forward
+      const pts = [
+        [ank.x - 5, ank.y], [ank.x + 3, ank.y], [sp.x + 14, sp.y - 6],
+        [sp.x + 19, sp.y - 3], [sp.x - 10, sp.y - 1], [ank.x - 7, ank.y + 5]
+      ];
+      L.foot.setAttribute('points', pts.map(q => q[0].toFixed(2) + ',' + q[1].toFixed(2)).join(' '));
+
+      info.legs[name] = {pedal: sp, ankle: ank, knee};
+    }
+    return info;
+  }
+
+  window.pelican = {render, V, RW, CHAIN_LEN};
+
+  const fixed = new URLSearchParams(location.search).get('t');
+  if (fixed !== null) {
+    render(parseFloat(fixed));
+  } else {
+    const t0 = performance.now();
+    const loop = now => { render((now - t0) / 1000); requestAnimationFrame(loop); };
+    render(0);
+    requestAnimationFrame(loop);
+  }
+})();
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

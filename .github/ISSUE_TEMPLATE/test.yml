@@ -1,0 +1,15 @@
+name: Test this
+description: A belief about prompts that somebody should check
+body:
+  - type: input
+    id: belief
+    attributes:
+      label: What do people believe?
+      placeholder: Telling the agent to take a deep breath gives better code
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: What number would settle it?
+      description: Something a script can read off the result. If you can't think of one, say so. That's the hard part.

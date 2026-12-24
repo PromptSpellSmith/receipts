@@ -1,0 +1,326 @@
+[
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 1,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "A has the richest sunset; C leans to the bars with feet near pedals."
+ },
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 2,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "B's dusk scenery is atmospheric; C's wing reaches bars and feet track pedals."
+ },
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 3,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "A is lush and detailed; B grips the bars and pedals solidly."
+ },
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 4,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "line",
+  "why": "C has lively beach scenery; B's gripping wings and planted feet convince most."
+ },
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 5,
+  "birds": "opus",
+  "watch": "line",
+  "rides": "ride",
+  "why": "A's glowing seaside is richest; C holds the grips with feet on pedals."
+ },
+ {
+  "voter": 1,
+  "model": "opus",
+  "set": 6,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "B's sunset has depth; C's wing reaches the bars and feet meet pedals."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 1,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "C's sunset is gorgeous; B's wing grips the bar and feet stay on pedals."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 2,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "C has rich dusk scenery; B's wing reaches the bars, feet track pedals."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 3,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "B has atmospheric sunset; only C's wing reaches the handlebar while pedalling."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 4,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Painterly scene; feathered thighs, planted feet and gripping wing look natural."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 5,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "C is lushest; A grips the bars firmly with feet squarely on pedals."
+ },
+ {
+  "voter": 2,
+  "model": "opus",
+  "set": 6,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "A's sunset is prettiest; C leans forward, holding bars and pedalling."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 1,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Painterly sunset coast; feathered legs follow the pedals and wing reaches the handlebar."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 2,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "A has glowing sunset atmosphere; only C's wing actually reaches the handlebars."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 3,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "B is lush and cinematic; C grips bars firmly with feet planted on pedals."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 4,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Rich dusk scenery; seated bird, wing near bars, feet tracking pedals."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 5,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "C has moody sunset depth; A's wing holds the bar, feet meet pedals."
+ },
+ {
+  "voter": 3,
+  "model": "opus",
+  "set": 6,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Gorgeous golden light; natural seated posture, gripping wing, feet solidly on pedals."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 1,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "line",
+  "why": "Sunset scene is most atmospheric; legs reach the crank and body sits balanced over the frame."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 2,
+  "birds": "haik",
+  "watch": "ride",
+  "rides": "line",
+  "why": "Feet stay on the pedals through the stroke; chain and crank motion look connected."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 3,
+  "birds": "opus",
+  "watch": "line",
+  "rides": "reddit",
+  "why": "Legs track the crank convincingly; the rider sits centered on the frame."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 4,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "Chain drive and feet follow the pedals in sync; wings stay steady for balance."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 5,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "Feet stay planted on the pedals; body posture reads as balanced, steady riding."
+ },
+ {
+  "voter": 4,
+  "model": "haiku",
+  "set": 6,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "line",
+  "why": "Feet clearly on pedals with chain motion; rider looks settled on the seat."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 1,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "line",
+  "why": "Scarf and upright posture; legs clearly reach the pedals across frames."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 2,
+  "birds": "opus",
+  "watch": "line",
+  "rides": "ride",
+  "why": "Legs cycle convincingly through the pedal stroke with a steady, balanced seat."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 3,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "line",
+  "why": "Dramatic sunset scene; legs stay on the crank as the bird rocks forward."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 4,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "Blurred clouds and atmosphere; feet appear to stay on the pedals."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 5,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Legs track the crank smoothly and the body sits stable over the frame."
+ },
+ {
+  "voter": 5,
+  "model": "haiku",
+  "set": 6,
+  "birds": "haik",
+  "watch": "ride",
+  "rides": "line",
+  "why": "Lush scene with palms; feet stay engaged with the pedal motion."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 1,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Painted sunset scene; feet visibly reach the pedals; bird seated and balanced."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 2,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "reddit",
+  "why": "Polished painted scene; legs track the pedals; basket and scarf sit naturally."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 3,
+  "birds": "haik",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "Atmospheric dusk; in B the orange legs clearly work the pedals."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 4,
+  "birds": "haik",
+  "watch": "line",
+  "rides": "line",
+  "why": "Clear pedal contact; bird sits centered over the frame with balanced posture."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 5,
+  "birds": "opus",
+  "watch": "reddit",
+  "rides": "ride",
+  "why": "Palm-lined beach is charming; legs reach the pedals convincingly in B."
+ },
+ {
+  "voter": 6,
+  "model": "haiku",
+  "set": 6,
+  "birds": "haik",
+  "watch": "ride",
+  "rides": "reddit",
+  "why": "Basket and seaside scene are lively; legs hit the pedals in A."
+ }
+]

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Haiku 5.5 in 4 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelican on a bicycle</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #bfe3f5; overflow: hidden; }
+  svg { display: block; width: 100vw; height: 100vh; cursor: pointer; }
+</style>
+</head>
+<body>
+<!--
+  Pelican riding a bicycle, drawn in SVG. Everything is self-contained.
+
+  Drive model (all values derived from one number, `dist`, the distance rolled):
+    - Road markings scroll by `dist`.
+    - Both wheels turn by dist / WHEEL_R, so the tyre contact point has zero
+      slip relative to the road.
+    - The rear cog turns with the rear wheel. The chain moves at the cog's
+      rim speed, and the chainring (sprocket) turns at chain speed / chainring radius.
+    - Cranks follow the chainring. The two pedals are 180 degrees apart.
+    - Each foot is placed on its pedal. The knee comes from a two-bone IK solve
+      (hip -> knee -> ankle), bent so the knee points forward.
+    - The wrist of each wing is pinned to the handlebar grip. The elbow comes
+      from a two-bone IK solve.
+
+  Click the picture to pause or resume.
+-->
+<svg id="scene" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+</svg>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const TAU = Math.PI * 2;
+  const svg = document.getElementById('scene');
+
+  const el = (tag, attrs = {}, parent = svg) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    parent.appendChild(e);
+    return e;
+  };
+
+  // ---- Geometry (SVG units; ground line is y = 340) --------------------------
+  const WHEEL_R = 60;             // tyre radius
+  const COG_R = 12;               // rear sprocket radius (on rear hub)
+  const CHAINRING_R = 18;         // front chainring radius
+  const CRANK = 28;               // crank arm length
+  const REAR = { x: 200, y: 280 };
+  const FRONT = { x: 372, y: 280 };
+  const BB = { x: 275, y: 290 };  // bottom bracket (crank axle)
+  const HIP = { x: 250, y: 195 };
+  const THIGH = 66, SHIN = 66;
+  const SHOULDER = { x: 292, y: 152 };
+  const GRIP = { x: 332, y: 176 };  // handlebar grip held by the wrist
+  const UPPER_WING = 46, FOREARM = 40;
+  const SEAT = { x: 262, y: 190 };
+  const HEAD_TOP = { x: 352, y: 172 };
+  const HEAD_BOT = { x: 348, y: 202 };
+  const SPEED = 110;              // px per second: bike, road and rim speed
+
+  let dist = 0;                   // distance rolled, in px
+  let paused = false;
+
+  // Two-bone IK. Returns the joint between root `a` and end `b`. `score` picks
+  // which side the joint bends toward.
+  function ik(a, b, l1, l2, score) {
+    const dx = b.x - a.x, dy = b.y - a.y;
+    const dd = Math.hypot(dx, dy);
+    const d = Math.min(Math.max(dd, 1e-6), l1 + l2 - 1e-6);
+    const ux = dx / dd, uy = dy / dd;
+    const c = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d);
+    const s = Math.sqrt(Math.max(0, 1 - c * c));
+    const p1 = { x: -uy, y: ux }, p2 = { x: uy, y: -ux };
+    const p = score(p1) >= score(p2) ? p1 : p2;
+    return { x: a.x + l1 * (c * ux + s * p.x), y: a.y + l1 * (c * uy + s * p.y) };
+  }
+
+  // ---- Background -------------------------------------------------------------
+  const defs = el('defs');
+  const sky = el('linearGradient', { id: 'sky', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  el('stop', { offset: 0, 'stop-color': '#7fc8ef' }, sky);
+  el('stop', { offset: 1, 'stop-color': '#e9f8ff' }, sky);
+
+  el('rect', { x: 0, y: 0, width: 800, height: 400, fill: 'url(#sky)' });
+  el('circle', { cx: 92, cy: 70, r: 26, fill: '#ffe27a' });
+  el('path', { d: 'M0 300 Q120 250 260 295 T540 290 T800 285 L800 340 L0 340 Z', fill: '#9fd49a' });
+  el('rect', { x: 0, y: 340, width: 800, height: 60, fill: '#50555c' });
+  el('line', { x1: 0, y1: 340.5, x2: 800, y2: 340.5, stroke: '#e8e8e8', 'stroke-width': 2 });
+
+  // Road markings and pebbles. Both are shifted by `dist`, so they match the wheels.
+  const roadG = el('g');
+  for (let i = -1; i <= 10; i++) el('rect', { x: i * 90, y: 362, width: 44, height: 5, fill: '#f4f1e6' }, roadG);
+  const pebbleG = el('g');
+  for (let i = -1; i <= 23; i++) el('ellipse', { cx: i * 37, cy: 352, rx: 2.2, ry: 1.1, fill: '#7d8288' }, pebbleG);
+
+  // ---- Wheels ------------------------------------------------------------------
+  // Returns the group that rotates. Rotating it by `dist / WHEEL_R` gives rolling without slip.
+  function wheel(c) {
+    const outer = el('g', { transform: `translate(${c.x} ${c.y})` });
+    el('circle', { r: WHEEL_R, fill: 'none', stroke: '#1c1c1c', 'stroke-width': 7 }, outer);
+    el('circle', { r: WHEEL_R - 5, fill: 'none', stroke: '#8b96a0', 'stroke-width': 2 }, outer);
+    const spin = el('g', {}, outer);
+    for (let k = 0; k < 12; k++) {
+      const a = k * TAU / 12;
+      el('line', { x1: 0, y1: 0, x2: Math.cos(a) * (WHEEL_R - 6), y2: Math.sin(a) * (WHEEL_R - 6),
+                   stroke: '#c4ccd4', 'stroke-width': 1.2 }, spin);
+    }
+    el('circle', { r: COG_R, fill: 'none', stroke: '#555', 'stroke-width': 2 }, spin);
+    el('circle', { cx: WHEEL_R - 14, cy: 0, r: 3.5, fill: '#e5484d' }, spin); // valve marker: shows the spin
+    el('circle', { r: 4, fill: '#444' }, spin);
+    return spin;
+  }
+  const rearSpin = wheel(REAR);
+  const frontSpin = wheel(FRONT);
+
+  // ---- Frame -------------------------------------------------------------------
+  const frame = el('g', { 'stroke-linecap': 'round' });
+  const tube = (a, b, stroke, w) => el('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke, 'stroke-width': w }, frame);
+  tube(BB, REAR, '#333', 5);                 // chainstay
+  tube(SEAT, REAR, '#333', 4);               // seatstay
+  tube(BB, SEAT, '#333', 6);                 // seat tube
+  tube(SEAT, HEAD_TOP, '#c0392b', 7);        // top tube
+  tube(BB, HEAD_BOT, '#c0392b', 7);          // down tube
+  tube(HEAD_TOP, HEAD_BOT, '#444', 9);       // head tube
+  tube(HEAD_BOT, FRONT, '#333', 6);          // fork
+  tube(HEAD_TOP, { x: 358, y: 160 }, '#444', 5); // stem
+  el('path', { d: 'M236 186 Q236 183 240 183 L262 183 Q268 183 268 188 L268 190 Q268 192 262 192 L240 192 Q236 192 236 188 Z',
+               fill: '#222' }, frame); // saddle
+  el('path', { d: 'M358 160 L372 164 L332 176', fill: 'none', stroke: '#222', 'stroke-width': 4,
+               'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, frame); // handlebar, grip at 332,176
+
+  // ---- Drivetrain ----------------------------------------------------------------
+  const sprocketG = el('g');
+  el('circle', { cx: BB.x, cy: BB.y, r: CHAINRING_R, fill: '#c9ced4', stroke: '#333', 'stroke-width': 2 }, sprocketG);
+  const chainringSpin = el('g', { transform: `translate(${BB.x} ${BB.y})` }, sprocketG);
+  for (let k = 0; k < 10; k++) {
+    const a = k * TAU / 10;
+    el('line', { x1: Math.cos(a) * 10, y1: Math.sin(a) * 10, x2: Math.cos(a) * 16, y2: Math.sin(a) * 16,
+                 stroke: '#444', 'stroke-width': 2 }, chainringSpin);
+  }
+  el('circle', { cx: BB.x, cy: BB.y, r: 3, fill: '#333' }, sprocketG);
+
+  // The chain runs around the chainring (A) and rear cog (B). The outer tangent
+  // lines are computed exactly, and the arcs are sampled. Top run goes rear->front.
+  function chainPath(A, rA, B, rB) {
+    const dx = B.x - A.x, dy = B.y - A.y, d = Math.hypot(dx, dy);
+    const ux = dx / d, uy = dy / d;
+    const k = (rA - rB) / d, s = Math.sqrt(1 - k * k);
+    const px = -uy, py = ux;
+    const n1 = { x: k * ux + s * px, y: k * uy + s * py };
+    const n2 = { x: k * ux - s * px, y: k * uy - s * py };
+    const top = n1.y < n2.y ? n1 : n2;
+    const bot = top === n1 ? n2 : n1;
+    const pts = [];
+    const arc = (C, r, a0, a1, n) => {
+      for (let i = 0; i <= n; i++) {
+        const a = a0 + (a1 - a0) * i / n;
+        pts.push([C.x + r * Math.cos(a), C.y + r * Math.sin(a)]);
+      }
+    };
+    pts.push([B.x + rB * top.x, B.y + rB * top.y]);
+    let a0 = Math.atan2(top.y, top.x), a1 = Math.atan2(bot.y, bot.x);
+    if (a1 < a0) a1 += TAU;
+    arc(A, rA, a0, a1, 28);
+    a0 = Math.atan2(bot.y, bot.x); a1 = Math.atan2(top.y, top.x);
+    if (a1 < a0) a1 += TAU;
+    arc(B, rB, a0, a1, 18);
+    return 'M' + pts.map(p => p[0].toFixed(2) + ' ' + p[1].toFixed(2)).join(' L') + ' Z';
+  }
+  const chainD = chainPath(BB, CHAINRING_R, REAR, COG_R);
+  el('path', { d: chainD, fill: 'none', stroke: '#1d1d1d', 'stroke-width': 4.5, 'stroke-linejoin': 'round' }, sprocketG);
+  const chainLink = el('path', { d: chainD, fill: 'none', stroke: '#c7ced6', 'stroke-width': 2.2 }, sprocketG);
+  const chainLen = chainLink.getTotalLength();
+  const linkCount = Math.round(chainLen / 8);
+  const linkPeriod = chainLen / linkCount;          // dash pattern fits the loop exactly
+  chainLink.setAttribute('stroke-dasharray', `${linkPeriod / 2} ${linkPeriod / 2}`);
+
+  // ---- Rider ---------------------------------------------------------------------
+  // Far leg, far pedal and far foot go behind the body. The near leg goes in front.
+  function legGroup(color, shade) {
+    const g = el('g');
+    const crank = el('line', { x1: BB.x, y1: BB.y, stroke: '#2a2a2a', 'stroke-width': 5, 'stroke-linecap': 'round' }, g);
+    const lo = el('path', { fill: 'none', stroke: shade, 'stroke-width': 12, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g);
+    const lf = el('path', { fill: 'none', stroke: color, 'stroke-width': 8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g);
+    const pedal = el('rect', { x: -9, y: -2, width: 18, height: 4, rx: 1.5, fill: '#222' }, g);
+    const foot = el('path', {
+      d: 'M-10 -8 L14 -6 Q22 -3 15 1 L7 3 L9 8 L1 4 L-3 9 L-7 3 Q-12 0 -10 -8 Z',
+      fill: color, stroke: shade, 'stroke-width': 1.2, 'stroke-linejoin': 'round'
+    }, g);
+    return { crank, lo, lf, pedal, foot };
+  }
+
+  const ANKLE_OFFSET = { x: -4, y: -8 };  // ankle position relative to pedal centre
+  function placeLeg(L, pedal) {
+    const ankle = { x: pedal.x + ANKLE_OFFSET.x, y: pedal.y + ANKLE_OFFSET.y };
+    const knee = ik(HIP, ankle, THIGH, SHIN, q => q.x);   // knee bends forward
+    const d = `M${HIP.x} ${HIP.y} L${knee.x.toFixed(2)} ${knee.y.toFixed(2)} L${ankle.x.toFixed(2)} ${ankle.y.toFixed(2)}`;
+    L.lo.setAttribute('d', d);
+    L.lf.setAttribute('d', d);
+    L.crank.setAttribute('x2', pedal.x.toFixed(2));
+    L.crank.setAttribute('y2', pedal.y.toFixed(2));
+    const t = `translate(${pedal.x.toFixed(2)} ${pedal.y.toFixed(2)})`;
+    L.pedal.setAttribute('transform', t);
+    L.foot.setAttribute('transform', t);
+  }
+
+  const farLeg = legGroup('#e98a33', '#8a4215');
+
+  // Tail, body, neck, head, bill
+  el('path', { d: 'M240 184 L192 158 L188 172 L178 170 L190 190 L236 204 Z',
+               fill: '#f4f4ef', stroke: '#4a4a4a', 'stroke-width': 2, 'stroke-linejoin': 'round' });
+  el('ellipse', { cx: 272, cy: 168, rx: 58, ry: 40, transform: 'rotate(-50 272 168)',
+                  fill: '#f7f7f2', stroke: '#4a4a4a', 'stroke-width': 2.5 });
+  const NECK = 'M300 150 Q322 118 338 102';
+  el('path', { d: NECK, fill: 'none', stroke: '#4a4a4a', 'stroke-width': 24, 'stroke-linecap': 'round' });
+  el('path', { d: NECK, fill: 'none', stroke: '#f7f7f2', 'stroke-width': 20, 'stroke-linecap': 'round' });
+  el('circle', { cx: 342, cy: 100, r: 17, fill: '#f7f7f2', stroke: '#4a4a4a', 'stroke-width': 2 });
+  // Long bill with pouch hanging beneath
+  el('path', { d: 'M352 92 Q386 92 414 116 Q416 122 408 124 Q388 128 374 144 Q366 152 362 132 Q354 120 352 112 Z',
+               fill: '#f2a33a', stroke: '#7a4410', 'stroke-width': 1.8, 'stroke-linejoin': 'round' });
+  el('path', { d: 'M364 128 Q368 146 374 144', fill: 'none', stroke: '#7a4410', 'stroke-width': 1.2 });
+  el('circle', { cx: 350, cy: 96, r: 3.4, fill: '#111' });
+  el('circle', { cx: 351, cy: 95, r: 1, fill: '#fff' });
+
+  const nearLeg = legGroup('#f08a24', '#8a4215');
+
+  // Wing: shoulder -> elbow -> wrist (pinned to grip) -> trailing feathers
+  const elbow = ik(SHOULDER, GRIP, UPPER_WING, FOREARM, q => q.y);
+  const wingTip = { x: GRIP.x - 74, y: GRIP.y + 40 };
+  const wingBack = { x: elbow.x - 52, y: elbow.y + 30 };
+  const lerp = (a, b, t) => ({ x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t });
+  const f = v => v.toFixed(2);
+  el('path', {
+    d: `M${f(SHOULDER.x)} ${f(SHOULDER.y)} L${f(elbow.x)} ${f(elbow.y)} L${f(GRIP.x)} ${f(GRIP.y)} `
+     + `L${f(wingTip.x)} ${f(wingTip.y)} L${f(wingBack.x)} ${f(wingBack.y)} Z`,
+    fill: '#f7f7f2', stroke: '#4a4a4a', 'stroke-width': 2, 'stroke-linejoin': 'round'
+  });
+  for (const t of [0.3, 0.55, 0.8]) {
+    const a = lerp(GRIP, wingTip, t), b = lerp(elbow, wingBack, t);
+    el('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: '#9a9a9a', 'stroke-width': 1.2 });
+  }
+  el('path', {
+    d: `M${f(lerp(GRIP, wingTip, 0.45).x)} ${f(lerp(GRIP, wingTip, 0.45).y)} L${f(wingTip.x)} ${f(wingTip.y)} `
+     + `L${f(wingBack.x)} ${f(wingBack.y)} L${f(lerp(elbow, wingBack, 0.4).x)} ${f(lerp(elbow, wingBack, 0.4).y)} Z`,
+    fill: '#2a2a2a'
+  });
+  el('circle', { cx: GRIP.x, cy: GRIP.y, r: 4, fill: '#333' });  // wrist on the grip
+
+  // ---- Animation ----------------------------------------------------------------
+  const deg = r => (r * 180 / Math.PI).toFixed(3);
+
+  function update() {
+    const roll = dist / WHEEL_R;                     // wheel angle, radians
+
+    rearSpin.setAttribute('transform', `rotate(${deg(roll)})`);
+    frontSpin.setAttribute('transform', `rotate(${deg(roll)})`);
+
+    // Chain speed = rear cog rim speed = roll * COG_R. Chainring turns at chain speed / CHAINRING_R.
+    const chainTravel = roll * COG_R;
+    const crankAngle = chainTravel / CHAINRING_R;
+    chainringSpin.setAttribute('transform', `translate(${BB.x} ${BB.y}) rotate(${deg(crankAngle)})`);
+    chainLink.setAttribute('stroke-dashoffset', (-(chainTravel % linkPeriod)).toFixed(3));
+
+    // Road markings and pebbles move at road speed, the same as the wheels
+    roadG.setAttribute('transform', `translate(${(-(dist % 90)).toFixed(3)} 0)`);
+    pebbleG.setAttribute('transform', `translate(${(-(dist % 37)).toFixed(3)} 0)`);
+
+    // Pedal positions (180 degrees apart). Each foot follows its pedal.
+    const pedalAt = a => ({ x: BB.x + CRANK * Math.cos(a), y: BB.y + CRANK * Math.sin(a) });
+    placeLeg(farLeg, pedalAt(crankAngle + Math.PI));
+    placeLeg(nearLeg, pedalAt(crankAngle));
+  }
+
+  let last = performance.now();
+  function tick(now) {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!paused) dist += SPEED * dt;
+    update();
+    requestAnimationFrame(tick);
+  }
+  svg.addEventListener('click', () => { paused = !paused; });
+  update();
+  requestAnimationFrame(tick);
+})();
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

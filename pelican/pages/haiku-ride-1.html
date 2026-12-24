@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Haiku 5.5 in 3 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelican on a Bicycle</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1b2430; }
+  body { display: flex; align-items: center; justify-content: center; }
+  svg { width: 100%; max-width: 960px; height: auto; display: block; }
+</style>
+</head>
+<body>
+<svg id="scene" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A pelican riding a bicycle">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd3f4"/>
+      <stop offset="1" stop-color="#e6f8ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scenery (static) -->
+  <rect width="800" height="378" fill="url(#sky)"/>
+  <circle cx="700" cy="62" r="28" fill="#ffe17a"/>
+  <path d="M0 300 Q120 232 260 288 T540 286 T800 268 L800 378 L0 378 Z" fill="#a8d79d"/>
+  <path d="M0 330 Q200 290 420 326 T800 318 L800 378 L0 378 Z" fill="#8cc684"/>
+
+  <!-- Road: markings scroll at exactly the ground speed of the wheels -->
+  <rect x="0" y="378" width="800" height="72" fill="#474d57"/>
+  <rect x="0" y="378" width="800" height="3" fill="#e4e7ec"/>
+  <line id="roadMain" x1="-80" y1="420" x2="880" y2="420" stroke="#f2eed2" stroke-width="4" stroke-dasharray="36 44"/>
+  <line id="roadTex" x1="-40" y1="394" x2="840" y2="394" stroke="#7d8591" stroke-width="3" stroke-dasharray="10 30"/>
+
+  <!-- Wheels (spokes rotated by JS) -->
+  <g id="rearWheel"></g>
+  <g id="frontWheel"></g>
+
+  <!-- Bicycle frame -->
+  <g id="frame" fill="none" stroke="#2c6fb7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="250" y1="318" x2="330" y2="318"/>   <!-- chainstay -->
+    <line x1="318" y1="216" x2="250" y2="318" stroke-width="4"/>  <!-- seatstay -->
+    <line x1="318" y1="216" x2="330" y2="318"/>   <!-- seat tube -->
+    <line x1="318" y1="216" x2="478" y2="226"/>   <!-- top tube -->
+    <line x1="330" y1="318" x2="490" y2="270"/>   <!-- down tube -->
+    <line x1="478" y1="226" x2="490" y2="270"/>   <!-- head tube -->
+    <line x1="490" y1="270" x2="540" y2="318"/>   <!-- fork -->
+  </g>
+
+  <!-- Saddle -->
+  <path d="M284 214 Q290 206 326 207 Q340 210 337 219 L288 221 Q282 219 284 214 Z" fill="#222"/>
+
+  <!-- Chainring, rear cog, and chain -->
+  <circle cx="330" cy="318" r="22" fill="none" stroke="#5f6b76" stroke-width="2.5"/>
+  <circle cx="250" cy="318" r="9" fill="none" stroke="#5f6b76" stroke-width="2.5"/>
+  <path id="chainPath" fill="none" stroke="#3b4048" stroke-width="1.5"
+        d="M250 309 L330 296 A22 22 0 0 1 330 340 L250 327 A9 9 0 0 1 250 309 Z"/>
+  <g id="chainLinks" stroke-linecap="round"></g>
+
+  <!-- Far side: crank B, pedal B, leg B, foot B -->
+  <line id="crankB" x1="330" y1="318" x2="366" y2="318" stroke="#2f3338" stroke-width="5" stroke-linecap="round"/>
+  <rect id="pedalB" x="358" y="317" width="16" height="3" rx="1" fill="#2f3338"/>
+  <line id="farThigh" stroke="#b9651f" stroke-width="10" stroke-linecap="round"/>
+  <line id="farShin" stroke="#b9651f" stroke-width="8" stroke-linecap="round"/>
+  <path id="footB" fill="#f08a24" stroke="#a9561a" stroke-width="1"
+        d="M-7 -4 C-3 -8 5 -7 9 -5 L16 -3 C17 0 14 1 10 1 L-7 1 Z"/>
+
+  <!-- Pelican body -->
+  <!-- tail -->
+  <path d="M272 206 L242 222 L250 232 L284 216 Z" fill="#6e7a84"/>
+  <!-- neck -->
+  <path d="M384 176 C420 160 352 128 396 108 C410 102 416 96 422 90" fill="none" stroke="#dcd3bf" stroke-width="17" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M266 212 C254 184 294 148 346 144 C386 142 408 164 402 190 C396 210 360 216 320 216 C298 216 278 218 266 212 Z"
+        fill="#f4f1e8" stroke="#b9b09a" stroke-width="1.5"/>
+  <!-- head -->
+  <circle cx="428" cy="86" r="17" fill="#f7f3e6" stroke="#c8c0a8" stroke-width="1.2"/>
+  <!-- upper bill -->
+  <path d="M440 80 Q482 88 514 110 Q482 100 442 96 Z" fill="#f0b93a" stroke="#9c6b12" stroke-width="1.2"/>
+  <!-- throat pouch -->
+  <path d="M446 96 Q482 106 508 114 C506 130 492 142 474 142 C456 142 448 124 446 96 Z" fill="#f7a43c" stroke="#9c5f12" stroke-width="1.2"/>
+  <!-- eye -->
+  <circle cx="434" cy="80" r="3.6" fill="#f4e35a" stroke="#333" stroke-width="1"/>
+  <circle cx="435" cy="80" r="1.8" fill="#111"/>
+
+  <!-- Saddle-side hip hides behind body; wing folds over back to the handlebars -->
+  <path d="M330 160 C368 146 420 158 468 176 Q486 184 506 190 Q486 200 448 206 C410 210 370 206 336 194 C322 186 320 170 330 160 Z"
+        fill="#7b8791" stroke="#4d565e" stroke-width="1.2"/>
+  <path d="M360 186 Q400 196 440 200 M380 170 Q420 182 466 186" fill="none" stroke="#4d565e" stroke-width="1.2"/>
+
+  <!-- Handlebars: wing tips hold the grips -->
+  <path d="M478 226 L490 196 L512 188" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Near side: crank A, pedal A, leg A, foot A -->
+  <line id="crankA" x1="330" y1="318" x2="366" y2="318" stroke="#2f3338" stroke-width="5" stroke-linecap="round"/>
+  <rect id="pedalA" x="358" y="317" width="16" height="3" rx="1" fill="#2f3338"/>
+  <line id="nearThigh" stroke="#e8862e" stroke-width="11" stroke-linecap="round"/>
+  <line id="nearShin" stroke="#e8862e" stroke-width="9" stroke-linecap="round"/>
+  <path id="footA" fill="#f08a24" stroke="#a9561a" stroke-width="1"
+        d="M-7 -4 C-3 -8 5 -7 9 -5 L16 -3 C17 0 14 1 10 1 L-7 1 Z"/>
+</svg>
+
+<script>
+(function () {
+  'use strict';
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.getElementById('scene');
+
+  // ---- Geometry (SVG user units) ----
+  const BB = { x: 330, y: 318 };          // bottom bracket (crank axle)
+  const REAR = { x: 250, y: 318 };        // rear hub
+  const FRONT = { x: 540, y: 318 };       // front hub
+  const WHEEL_R = 60;                     // tyre centre radius; ground at y = 378
+  const RING_R = 22;                      // chainring radius (teeth proportional)
+  const COG_R = 9;                        // rear cog radius
+  const CRANK_LEN = 36;                   // crank arm length to pedal axle
+  const CRANK_RPS = 0.35;                 // crank revolutions per second
+  const HIP = { x: 312, y: 210 };         // hip joint, fixed to the saddle
+  const THIGH = 80, SHIN = 80;            // leg bone lengths
+  const ROAD_PERIOD = 80, TEX_PERIOD = 40;
+
+  // ---- Helpers ----
+  const mod = (a, m) => ((a % m) + m) % m;
+  const el = (tag, attrs, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const setLine = (node, a, b) => {
+    node.setAttribute('x1', a.x); node.setAttribute('y1', a.y);
+    node.setAttribute('x2', b.x); node.setAttribute('y2', b.y);
+  };
+
+  // Two-bone IK: returns knee position; the knee always points forward (+x).
+  function knee(H, F, a, b) {
+    const dx = F.x - H.x, dy = F.y - H.y;
+    const d = Math.hypot(dx, dy);
+    const ux = dx / d, uy = dy / d;
+    const along = (a * a - b * b + d * d) / (2 * d);
+    const h = Math.sqrt(Math.max(0, a * a - along * along));
+    const mx = H.x + ux * along, my = H.y + uy * along;
+    let px = -uy, py = ux;
+    if (px < 0) { px = -px; py = -py; }    // pick the perpendicular pointing forward
+    return { x: mx + px * h, y: my + py * h };
+  }
+
+  // ---- Build wheels ----
+  function buildWheel(c, parent) {
+    el('circle', { cx: c.x, cy: c.y, r: WHEEL_R - 3.5, fill: 'none', stroke: '#1f1f22', 'stroke-width': 7 }, parent);
+    el('circle', { cx: c.x, cy: c.y, r: WHEEL_R - 10, fill: 'none', stroke: '#c3c9d1', 'stroke-width': 3 }, parent);
+    const spin = el('g', {}, parent);
+    for (let k = 0; k < 16; k++) {
+      const a = k * Math.PI / 8, r = WHEEL_R - 10;
+      el('line', { x1: c.x, y1: c.y, x2: c.x + r * Math.cos(a), y2: c.y + r * Math.sin(a), stroke: '#8d96a1', 'stroke-width': 1 }, spin);
+    }
+    el('circle', { cx: c.x + WHEEL_R - 10, cy: c.y, r: 3, fill: '#e74c3c' }, spin); // valve, shows rotation
+    el('circle', { cx: c.x, cy: c.y, r: 5, fill: '#555' }, spin);
+    return spin;
+  }
+  const rearSpin = buildWheel(REAR, document.getElementById('rearWheel'));
+  const frontSpin = buildWheel(FRONT, document.getElementById('frontWheel'));
+
+  // ---- Chain links that run along the chainPath ----
+  const chainPath = document.getElementById('chainPath');
+  const chainLen = chainPath.getTotalLength();
+  const linkCount = Math.round(chainLen / 6);
+  const pitch = chainLen / linkCount;
+  const linksG = document.getElementById('chainLinks');
+  const links = [];
+  for (let i = 0; i < linkCount; i++) {
+    links.push(el('line', {
+      'stroke-width': 2.2, 'stroke-linecap': 'round',
+      stroke: i % 2 ? '#c9d1d9' : '#4d5561'
+    }, linksG));
+  }
+
+  // Node refs
+  const $ = id => document.getElementById(id);
+  const crankA = $('crankA'), crankB = $('crankB');
+  const pedalA = $('pedalA'), pedalB = $('pedalB');
+  const nearThigh = $('nearThigh'), nearShin = $('nearShin');
+  const farThigh = $('farThigh'), farShin = $('farShin');
+  const footA = $('footA'), footB = $('footB');
+  const roadMain = $('roadMain'), roadTex = $('roadTex');
+
+  const state = {};
+  window.pelicanState = state;
+
+  const start = performance.now();
+  function frame(now) {
+    const t = (now - start) / 1000;
+    const th = 2 * Math.PI * CRANK_RPS * t;          // crank angle (clockwise on screen)
+
+    // Chain drive: chain moves with the chainring surface, cog turns with it.
+    const chainD = th * RING_R;                      // distance the chain has moved
+    const wheelRad = chainD / COG_R;                 // rear cog = rear wheel angle
+    const s = wheelRad * WHEEL_R;                    // ground distance travelled (no slip)
+    const wheelDeg = wheelRad * 180 / Math.PI;
+
+    rearSpin.setAttribute('transform', `rotate(${wheelDeg} ${REAR.x} ${REAR.y})`);
+    frontSpin.setAttribute('transform', `rotate(${wheelDeg} ${FRONT.x} ${FRONT.y})`);
+
+    // Road markings move at exactly s.
+    roadMain.setAttribute('stroke-dashoffset', mod(s, ROAD_PERIOD));
+    roadTex.setAttribute('stroke-dashoffset', mod(s, TEX_PERIOD));
+
+    // Chain links
+    for (let i = 0; i < linkCount; i++) {
+      const d = i * pitch + chainD;
+      const p1 = chainPath.getPointAtLength(mod(d - 2.2, chainLen));
+      const p2 = chainPath.getPointAtLength(mod(d + 2.2, chainLen));
+      const ln = links[i];
+      ln.setAttribute('x1', p1.x); ln.setAttribute('y1', p1.y);
+      ln.setAttribute('x2', p2.x); ln.setAttribute('y2', p2.y);
+    }
+
+    // Cranks, pedals, legs, feet
+    const pedalPos = angle => ({
+      x: BB.x + CRANK_LEN * Math.cos(angle),
+      y: BB.y + CRANK_LEN * Math.sin(angle)
+    });
+    const PA = pedalPos(th), PB = pedalPos(th + Math.PI);
+    setLine(crankA, BB, PA);
+    setLine(crankB, BB, PB);
+    pedalA.setAttribute('x', PA.x - 8); pedalA.setAttribute('y', PA.y - 1.5);
+    pedalB.setAttribute('x', PB.x - 8); pedalB.setAttribute('y', PB.y - 1.5);
+
+    const KA = knee(HIP, PA, THIGH, SHIN);
+    const KB = knee(HIP, PB, THIGH, SHIN);
+    setLine(nearThigh, HIP, KA); setLine(nearShin, KA, PA);
+    setLine(farThigh, HIP, KB); setLine(farShin, KB, PB);
+
+    footA.setAttribute('transform', `translate(${PA.x} ${PA.y - 2})`);
+    footB.setAttribute('transform', `translate(${PB.x} ${PB.y - 2})`);
+
+    Object.assign(state, {
+      th, s, wheelDeg, chainD, PA, PB, KA, KB,
+      roadOffset: mod(s, ROAD_PERIOD)
+    });
+
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

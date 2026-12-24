@@ -1,0 +1,5 @@
+Write HTML code that displays a 2D animation of a pelican riding a bicycle using SVG graphics.
+This is supposed to be posted on reddit to show everyone how magnificent you are. Blow everyone away with the beauty.
+
+Save it as index.html in this folder, one file, with nothing loaded from the internet.
+Node and Playwright are installed (import 'playwright') if you want to look at your work. Keep test files in ./scratch.

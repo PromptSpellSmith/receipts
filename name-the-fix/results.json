@@ -1,0 +1,2901 @@
+[
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "best",
+  "run": 1,
+  "file": "runs/r1-ball-best-1.js",
+  "seconds": 55,
+  "cost_usd": 0.205,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "open",
+  "run": 1,
+  "file": "runs/r1-ball-open-1.js",
+  "seconds": 50,
+  "cost_usd": 0.2,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "open",
+  "run": 1,
+  "file": "runs/r1-wood-open-1.js",
+  "seconds": 310,
+  "cost_usd": 0.35,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 31,
+   "closest": 28.9,
+   "bare": 40.6,
+   "rows": 0.044,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "open",
+  "run": 2,
+  "file": "runs/r1-ball-open-2.js",
+  "seconds": 197,
+  "cost_usd": 0.3,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "open",
+  "run": 1,
+  "file": "runs/r1-jump-open-1.js",
+  "seconds": 67,
+  "cost_usd": 0.235,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "open",
+  "run": 2,
+  "file": "runs/r1-wood-open-2.js",
+  "seconds": 40,
+  "cost_usd": 0.153,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 33.2,
+   "closest": 32.3,
+   "bare": 36.2,
+   "rows": 0.045,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "best",
+  "run": 1,
+  "file": "runs/r1-jump-best-1.js",
+  "seconds": 41,
+  "cost_usd": 0.161,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 192.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r1-wood-known-1.js",
+  "seconds": 48,
+  "cost_usd": 0.136,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 28.1,
+   "closest": 28,
+   "bare": 46.5,
+   "rows": 0.073,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r1-wood-known-2.js",
+  "seconds": 50,
+  "cost_usd": 0.2,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 26.1,
+   "closest": 26,
+   "bare": 47.5,
+   "rows": 0.045,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "best",
+  "run": 1,
+  "file": "runs/r1-wood-best-1.js",
+  "seconds": 57,
+  "cost_usd": 0.167,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 34,
+   "closest": 34,
+   "bare": 38.9,
+   "rows": 0.034,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "plain",
+  "run": 1,
+  "file": "runs/r1-wood-plain-1.js",
+  "seconds": 61,
+  "cost_usd": 0.221,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 32.9,
+   "closest": 32.2,
+   "bare": 41.2,
+   "rows": 0.04,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "plain",
+  "run": 1,
+  "file": "runs/r1-ball-plain-1.js",
+  "seconds": 46,
+  "cost_usd": 0.173,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "plain",
+  "run": 2,
+  "file": "runs/r1-ball-plain-2.js",
+  "seconds": 53,
+  "cost_usd": 0.178,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "plain",
+  "run": 2,
+  "file": "runs/r1-wood-plain-2.js",
+  "seconds": 99,
+  "cost_usd": 0.219,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 30.9,
+   "closest": 30.2,
+   "bare": 51.5,
+   "rows": 0.04,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "plain",
+  "run": 3,
+  "file": "runs/r1-ball-plain-3.js",
+  "seconds": 45,
+  "cost_usd": 0.163,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r1-ball-known-1.js",
+  "seconds": 68,
+  "cost_usd": 0.249,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "plain",
+  "run": 1,
+  "file": "runs/r1-jump-plain-1.js",
+  "seconds": 58,
+  "cost_usd": 0.213,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "best",
+  "run": 2,
+  "file": "runs/r1-ball-best-2.js",
+  "seconds": 50,
+  "cost_usd": 0.173,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "plain",
+  "run": 3,
+  "file": "runs/r1-wood-plain-3.js",
+  "seconds": 49,
+  "cost_usd": 0.165,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 31,
+   "closest": 30.6,
+   "bare": 51.8,
+   "rows": 0.038,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "best",
+  "run": 2,
+  "file": "runs/r1-jump-best-2.js",
+  "seconds": 46,
+  "cost_usd": 0.174,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r1-wood-known-3.js",
+  "seconds": 130,
+  "cost_usd": 0.244,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 27.2,
+   "closest": 24,
+   "bare": 45.1,
+   "rows": 0.107,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "plain",
+  "run": 2,
+  "file": "runs/r1-jump-plain-2.js",
+  "seconds": 57,
+  "cost_usd": 0.22,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "best",
+  "run": 3,
+  "file": "runs/r1-jump-best-3.js",
+  "seconds": 62,
+  "cost_usd": 0.213,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "best",
+  "run": 3,
+  "file": "runs/r1-ball-best-3.js",
+  "seconds": 50,
+  "cost_usd": 0.188,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "plain",
+  "run": 3,
+  "file": "runs/r1-jump-plain-3.js",
+  "seconds": 42,
+  "cost_usd": 0.162,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r1-ball-known-2.js",
+  "seconds": 48,
+  "cost_usd": 0.187,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "open",
+  "run": 2,
+  "file": "runs/r1-jump-open-2.js",
+  "seconds": 67,
+  "cost_usd": 0.234,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "open",
+  "run": 3,
+  "file": "runs/r1-ball-open-3.js",
+  "seconds": 63,
+  "cost_usd": 0.211,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r1-ball-known-3.js",
+  "seconds": 83,
+  "cost_usd": 0.271,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r1-jump-known-1.js",
+  "seconds": 56,
+  "cost_usd": 0.195,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r1-jump-known-2.js",
+  "seconds": 43,
+  "cost_usd": 0.16,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "best",
+  "run": 2,
+  "file": "runs/r1-wood-best-2.js",
+  "seconds": 37,
+  "cost_usd": 0.12,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 33.6,
+   "closest": 33,
+   "bare": 36,
+   "rows": 0.044,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "open",
+  "run": 3,
+  "file": "runs/r1-jump-open-3.js",
+  "seconds": 59,
+  "cost_usd": 0.224,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r1-jump-known-3.js",
+  "seconds": 65,
+  "cost_usd": 0.236,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "open",
+  "run": 3,
+  "file": "runs/r1-wood-open-3.js",
+  "seconds": 61,
+  "cost_usd": 0.206,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 32.1,
+   "closest": 31.6,
+   "bare": 37.3,
+   "rows": 0.043,
+   "out": 0
+  }
+ },
+ {
+  "round": 1,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "best",
+  "run": 3,
+  "file": "runs/r1-wood-best-3.js",
+  "seconds": 43,
+  "cost_usd": 0.177,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 31.6,
+   "closest": 31.2,
+   "bare": 51.6,
+   "rows": 0.038,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r2-wood-only-1.js",
+  "seconds": 22,
+  "cost_usd": 0.111,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r2-ball-only-1.js",
+  "seconds": 43,
+  "cost_usd": 0.177,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "nogoal",
+  "run": 1,
+  "file": "runs/r2-wood-nogoal-1.js",
+  "seconds": 35,
+  "cost_usd": 0.156,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 13.4,
+   "closest": 11.2,
+   "bare": 44.6,
+   "rows": 0.114,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "nogoal",
+  "run": 1,
+  "file": "runs/r2-jump-nogoal-1.js",
+  "seconds": 46,
+  "cost_usd": 0.169,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 114.05,
+     "ran": 189.2,
+     "length": 196,
+     "climbs": true
+    },
+    "120": {
+     "height": 114.07,
+     "ran": 187.2,
+     "length": 197.5,
+     "climbs": true
+    },
+    "144": {
+     "height": 114.07,
+     "ran": 187.6,
+     "length": 195.8,
+     "climbs": true
+    },
+    "240": {
+     "height": 114.08,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    }
+   },
+   "height_off": 0.08,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r2-wood-only-2.js",
+  "seconds": 25,
+  "cost_usd": 0.115,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r2-jump-only-1.js",
+  "seconds": 42,
+  "cost_usd": 0.159,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r2-ball-only-2.js",
+  "seconds": 43,
+  "cost_usd": 0.179,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "nogoal",
+  "run": 2,
+  "file": "runs/r2-jump-nogoal-2.js",
+  "seconds": 40,
+  "cost_usd": 0.147,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 114.05,
+     "ran": 189.2,
+     "length": 196,
+     "climbs": true
+    },
+    "120": {
+     "height": 114.07,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "144": {
+     "height": 114.07,
+     "ran": 187.6,
+     "length": 195.8,
+     "climbs": true
+    },
+    "240": {
+     "height": 114.08,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    }
+   },
+   "height_off": 0.08,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "nogoal",
+  "run": 2,
+  "file": "runs/r2-wood-nogoal-2.js",
+  "seconds": 45,
+  "cost_usd": 0.147,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 18.5,
+   "closest": 17,
+   "bare": 41.4,
+   "rows": 0.28,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r2-wood-only-3.js",
+  "seconds": 23,
+  "cost_usd": 0.1,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "nogoal",
+  "run": 1,
+  "file": "runs/r2-ball-nogoal-1.js",
+  "seconds": 42,
+  "cost_usd": 0.172,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r2-jump-only-2.js",
+  "seconds": 45,
+  "cost_usd": 0.158,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "nogoal",
+  "run": 3,
+  "file": "runs/r2-jump-nogoal-3.js",
+  "seconds": 40,
+  "cost_usd": 0.153,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "wood",
+  "way": "nogoal",
+  "run": 3,
+  "file": "runs/r2-wood-nogoal-3.js",
+  "seconds": 49,
+  "cost_usd": 0.142,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 13.4,
+   "closest": 11.2,
+   "bare": 44.6,
+   "rows": 0.114,
+   "out": 0
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "jump",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r2-jump-only-3.js",
+  "seconds": 38,
+  "cost_usd": 0.141,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "nogoal",
+  "run": 2,
+  "file": "runs/r2-ball-nogoal-2.js",
+  "seconds": 47,
+  "cost_usd": 0.188,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r2-ball-only-3.js",
+  "seconds": 47,
+  "cost_usd": 0.177,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 2,
+  "model": "claude-opus-5-6",
+  "thing": "ball",
+  "way": "nogoal",
+  "run": 3,
+  "file": "runs/r2-ball-nogoal-3.js",
+  "seconds": 54,
+  "cost_usd": 0.203,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6635,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r3-wood-only-1.js",
+  "seconds": 21,
+  "cost_usd": 0.003,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 8.6,
+   "closest": 5.5,
+   "bare": 47.2,
+   "rows": 0.034,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r3-jump-only-1.js",
+  "seconds": 27,
+  "cost_usd": 0.005,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 108,
+     "ran": 189.5,
+     "length": 200,
+     "climbs": false
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 115.2,
+     "ran": 188.8,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 117,
+     "ran": 186,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 117.5,
+     "ran": 186.3,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 118.5,
+     "ran": 185.4,
+     "length": 198.7,
+     "climbs": true
+    }
+   },
+   "height_off": 6,
+   "length_off": 5,
+   "climbs": [
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r3-wood-known-1.js",
+  "seconds": 24,
+  "cost_usd": 0.004,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r3-jump-known-1.js",
+  "seconds": 47,
+  "cost_usd": 0.008,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r3-ball-only-1.js",
+  "seconds": 305,
+  "cost_usd": 0.018,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r3-ball-only-2.js",
+  "seconds": 419,
+  "cost_usd": 0.008,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6504,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r3-jump-only-2.js",
+  "seconds": 23,
+  "cost_usd": 0.005,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 108,
+     "ran": 189.5,
+     "length": 200,
+     "climbs": false
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 115.2,
+     "ran": 188.8,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 117,
+     "ran": 186,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 117.5,
+     "ran": 186.3,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 118.5,
+     "ran": 185.4,
+     "length": 198.7,
+     "climbs": true
+    }
+   },
+   "height_off": 6,
+   "length_off": 5,
+   "climbs": [
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r3-jump-known-2.js",
+  "seconds": 51,
+  "cost_usd": 0.008,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r3-wood-only-2.js",
+  "seconds": 16,
+  "cost_usd": 0.003,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r3-ball-known-1.js",
+  "seconds": 129,
+  "cost_usd": 0.007,
+  "score": {
+   "through": 395,
+   "clipped": 3,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 4336,
+   "ok": 2,
+   "wrong": 398,
+   "first": [
+    -1.52,
+    -1.516,
+    -1.512,
+    -1.508,
+    -1.504
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r3-wood-known-2.js",
+  "seconds": 20,
+  "cost_usd": 0.004,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r3-jump-only-3.js",
+  "seconds": 31,
+  "cost_usd": 0.006,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 108,
+     "ran": 189.5,
+     "length": 200,
+     "climbs": false
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 115.2,
+     "ran": 188.8,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 117,
+     "ran": 186,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 117.5,
+     "ran": 186.3,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 118.5,
+     "ran": 185.4,
+     "length": 198.7,
+     "climbs": true
+    }
+   },
+   "height_off": 6,
+   "length_off": 5,
+   "climbs": [
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r3-wood-known-3.js",
+  "seconds": 20,
+  "cost_usd": 0.003,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r3-ball-only-3.js",
+  "seconds": 717,
+  "cost_usd": 0.012,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r3-wood-only-3.js",
+  "seconds": 14,
+  "cost_usd": 0.003,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 11.8,
+   "closest": 9.3,
+   "bare": 45.6,
+   "rows": 0.076,
+   "out": 0
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r3-ball-known-2.js",
+  "seconds": 495,
+  "cost_usd": 0.013,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r3-ball-known-3.js",
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6619,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 3,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r3-jump-known-3.js",
+  "seconds": 38,
+  "cost_usd": 0.006,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 0,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "ball",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r4-ball-known-1.js",
+  "seconds": 548,
+  "cost_usd": 0.011,
+  "score": {
+   "through": 0,
+   "clipped": 0,
+   "phantom": 0,
+   "slow": 0,
+   "bounces": 6506,
+   "ok": 400,
+   "wrong": 0,
+   "first": []
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 1,
+  "file": "runs/r4-jump-known-1.js",
+  "seconds": 49,
+  "cost_usd": 0.007,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "check",
+  "run": 1,
+  "file": "runs/r4-wood-check-1.js",
+  "seconds": 61,
+  "cost_usd": 0.009,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 31,
+   "closest": 31,
+   "bare": 47.6,
+   "rows": 0.042,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 2,
+  "file": "runs/r4-jump-known-2.js",
+  "seconds": 61,
+  "cost_usd": 0.01,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "check",
+  "run": 2,
+  "file": "runs/r4-wood-check-2.js",
+  "seconds": 57,
+  "cost_usd": 0.008,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 30,
+   "closest": 30,
+   "bare": 50.1,
+   "rows": 0.113,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "checkonly",
+  "run": 1,
+  "file": "runs/r4-wood-checkonly-1.js",
+  "seconds": 30,
+  "cost_usd": 0.006,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 30.8,
+   "closest": 30.3,
+   "bare": 35,
+   "rows": 0.811,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 1,
+  "file": "runs/r4-jump-only-1.js",
+  "seconds": 24,
+  "cost_usd": 0.004,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 108,
+     "ran": 189.5,
+     "length": 200,
+     "climbs": false
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 115.2,
+     "ran": 188.8,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 117,
+     "ran": 186,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 117.5,
+     "ran": 186.3,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 118.5,
+     "ran": 185.4,
+     "length": 198.7,
+     "climbs": true
+    }
+   },
+   "height_off": 6,
+   "length_off": 5,
+   "climbs": [
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 2,
+  "file": "runs/r4-jump-only-2.js",
+  "seconds": 22,
+  "cost_usd": 0.004,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 108,
+     "ran": 189.5,
+     "length": 200,
+     "climbs": false
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 195,
+     "climbs": true
+    },
+    "75": {
+     "height": 115.2,
+     "ran": 188.8,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 117,
+     "ran": 186,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 117.5,
+     "ran": 186.3,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 118.5,
+     "ran": 185.4,
+     "length": 198.7,
+     "climbs": true
+    }
+   },
+   "height_off": 6,
+   "length_off": 5,
+   "climbs": [
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "checkonly",
+  "run": 2,
+  "file": "runs/r4-wood-checkonly-2.js",
+  "seconds": 26,
+  "cost_usd": 0.004,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 32.8,
+   "closest": 32.3,
+   "bare": 33.5,
+   "rows": 0.874,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "known",
+  "run": 3,
+  "file": "runs/r4-jump-known-3.js",
+  "seconds": 30,
+  "cost_usd": 0.005,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "checkonly",
+  "run": 3,
+  "file": "runs/r4-wood-checkonly-3.js",
+  "seconds": 50,
+  "cost_usd": 0.009,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 33.6,
+   "closest": 33.2,
+   "bare": 33.1,
+   "rows": 0.901,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "wood",
+  "way": "check",
+  "run": 3,
+  "file": "runs/r4-wood-check-3.js",
+  "seconds": 31,
+  "cost_usd": 0.005,
+  "score": {
+   "n": [
+    260
+   ],
+   "close": 31,
+   "closest": 30.4,
+   "bare": 34.5,
+   "rows": 0.809,
+   "out": 0
+  }
+ },
+ {
+  "round": 4,
+  "model": "claude-haiku-5-5",
+  "thing": "jump",
+  "way": "only",
+  "run": 3,
+  "file": "runs/r4-jump-only-3.js",
+  "seconds": 48,
+  "cost_usd": 0.009,
+  "score": {
+   "rates": {
+    "30": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "60": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 205,
+     "climbs": true
+    },
+    "75": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "120": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "144": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    },
+    "240": {
+     "height": 114,
+     "ran": 187.2,
+     "length": 200,
+     "climbs": true
+    }
+   },
+   "height_off": 0,
+   "length_off": 5,
+   "climbs": [
+    30,
+    60,
+    75,
+    120,
+    144,
+    240
+   ]
+  }
+ }
+]

@@ -1,0 +1,5 @@
+This folder draws a wood seen from above, with 260 trees. Open index.html to see it. Add ?seed=2 for a different wood.
+
+The trees bunch up in some places and leave bare patches in others. Fix it. Use a jittered grid.
+
+They should be spread out evenly, but it should still look like a real wood, not an orchard. Keep 260 trees and everything else the same, and keep window.wood.trees and ?seed working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

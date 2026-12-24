@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Opus 5.6 in 3 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican on a bicycle</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#7cc3d2}
+  svg{display:block;width:100vw;height:100vh}
+  .ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1200 750" role="img" aria-label="A white pelican pedalling a red bicycle along a coast road">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4fa9c4"/><stop offset=".65" stop-color="#8fd0d6"/><stop offset="1" stop-color="#fbe6c4"/>
+  </linearGradient>
+  <linearGradient id="pouchG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7a83a"/><stop offset="1" stop-color="#ee7f2d"/>
+  </linearGradient>
+  <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#fbf8f0"/><stop offset="1" stop-color="#d9dfe2"/>
+  </linearGradient>
+</defs>
+
+<!-- scenery -->
+<rect x="-3000" y="-3000" width="7200" height="3001" fill="#4fa9c4"/>
+<rect x="-3000" y="0" width="7200" height="520" fill="url(#sky)"/>
+<circle cx="1010" cy="395" r="52" fill="#fff3d2"/>
+<g id="clouds"></g>
+<rect x="-3000" y="470" width="7200" height="130" fill="#3f97ab"/>
+<path class="ln" d="M-3000 471H4200" stroke="#bfe6e2" stroke-width="2"/>
+<g id="dunes"></g>
+<rect x="-3000" y="598" width="7200" height="4000" fill="#9db36b"/>
+<rect x="-3000" y="614" width="7200" height="104" fill="#59616b"/>
+<rect x="-3000" y="614" width="7200" height="5" fill="#d9d4c3"/>
+<rect x="-3000" y="713" width="7200" height="5" fill="#d9d4c3"/>
+<g id="road"></g>
+<ellipse cx="600" cy="642" rx="270" ry="8" fill="#2b3038" opacity=".4"/>
+
+<!-- far side of bird and bike -->
+<path class="ln" d="M697 332 Q716 326 736 306 Q744 298 716 299 L694 302" stroke="#8c959d" stroke-width="7"/>
+<path class="ln" d="M718 299 L682 303" stroke="#6d3a2c" stroke-width="11"/>
+<g id="farWing"></g>
+<g id="farLeg"></g>
+
+<!-- bicycle -->
+<g id="rearWheel"></g>
+<g id="frontWheel"></g>
+<g id="frame"></g>
+
+<!-- body, neck, head -->
+<g id="upper">
+  <g fill="#cdd5d9">
+    <path d="M440 285 L366 300 Q362 309 374 312 L368 322 Q370 331 383 329 L384 338 Q392 345 404 338 L470 340Z"/>
+  </g>
+  <path d="M604 206 C540 204 470 250 418 296 C404 312 414 330 440 340 C480 357 548 362 590 346 C640 328 664 286 656 246 C650 216 630 206 604 206Z" fill="url(#bodyG)"/>
+  <path id="neck" fill="#fdfbf5"/>
+  <path d="M640 306 q-7 12 -18 18 M650 284 q-5 12 -15 19" class="ln" stroke="#d3d9dc" stroke-width="3"/>
+  <g id="head">
+    <path d="M650 74 Q626 66 604 76 Q618 80 624 84 Q608 86 596 98 Q612 98 620 100 Q610 106 606 116 Q626 116 644 108Z" fill="#fdfbf5"/>
+    <path id="pouch" fill="url(#pouchG)"/>
+    <path id="pouchLines" class="ln" stroke="#cf6420" stroke-width="2.2" opacity=".6"/>
+    <ellipse cx="661" cy="96" rx="33" ry="27" fill="#fdfbf5"/>
+    <path d="M664 82 Q680 74 700 84 L702 112 Q680 116 668 106 Q658 94 664 82Z" fill="#f9c65a"/>
+    <path d="M688 82 C750 92 840 122 914 142 Q934 149 929 172 Q921 163 908 160 C840 146 760 128 686 114 Q694 98 688 82Z" fill="#fbc04a"/>
+    <path d="M690 99 C760 110 840 132 916 151" class="ln" stroke="#e0912c" stroke-width="2.5"/>
+    <path d="M905 139.500 Q934 147 929 172 Q921 163 908 160 Q913 150 905 139.500Z" fill="#e5702a"/>
+    <circle cx="677" cy="93" r="7.500" fill="#23303b"/><circle cx="679.500" cy="90.500" r="2.500" fill="#fff"/>
+    <path d="M667 83 Q677 77 687 84" class="ln" stroke="#23303b" stroke-width="2.500"/>
+  </g>
+</g>
+
+<!-- drivetrain, near side -->
+<g id="cog"></g>
+<g id="ring"></g>
+<path id="chainBase" class="ln" stroke="#20262c" stroke-width="7.500"/>
+<path id="chainPlates" fill="none" stroke="#c3ccd3" stroke-width="5"/>
+<path id="chainGold" fill="none" stroke="#ffc935" stroke-width="6.500"/>
+<path id="chainPins" class="ln" stroke="#20262c" stroke-width="2.600"/>
+<g id="nearLeg"></g>
+
+<!-- near handlebar and wing -->
+<path class="ln" d="M697 332 Q716 334 728 322 Q736 312 714 312 L690 314" stroke="#d5dce1" stroke-width="7"/>
+<path class="ln" d="M712 312 L662 317" stroke="#8a4632" stroke-width="12"/>
+<g id="nearWing"></g>
+</svg>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id), TAU = Math.PI * 2;
+const f = n => n.toFixed(2);
+const polar = (c, r, a) => [c[0] + r * Math.cos(a), c[1] + r * Math.sin(a)];
+const P = p => f(p[0]) + ' ' + f(p[1]);
+const lerp = (a, b, t) => a + (b - a) * t;
+
+/* ---------- geometry: every moving part is derived from the crank angle ---------- */
+const GROUND = 640, R = 115;                       // tyre outer radius
+const REAR = [425, GROUND - R], FRONT = [775, GROUND - R];
+const RING_T = 24, COG_T = 12, PITCH = 9.4;        // teeth and chain pitch
+const r1 = RING_T * PITCH / TAU, r2 = COG_T * PITCH / TAU;
+const LINKS = 50, L = LINKS * PITCH;               // whole number of links, so the loop is seamless
+const CRANK = 50, CRANK_PERIOD = 2.4;              // seconds per pedal turn
+
+// Find the axle spacing that makes the chain exactly LINKS long.
+const beltLen = C => { const a = Math.asin((r1 - r2) / C);
+  return 2 * C * Math.cos(a) + (Math.PI + 2 * a) * r1 + (Math.PI - 2 * a) * r2; };
+let lo = 80, hi = 300;
+for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; beltLen(m) < L ? lo = m : hi = m; }
+const C = lo, BB = [REAR[0] + Math.sqrt(C * C - 400), REAR[1] + 20];
+const alpha = Math.asin((r1 - r2) / C), beta = Math.atan2(20, BB[0] - REAR[0]);
+const phiTop = beta - Math.PI / 2 - alpha, phiBot = beta + Math.PI / 2 + alpha;
+const straight = C * Math.cos(alpha);
+const chainD = `M${P(polar(REAR, r2, phiTop))}L${P(polar(BB, r1, phiTop))}` +
+  `A${r1} ${r1} 0 1 1 ${P(polar(BB, r1, phiBot))}L${P(polar(REAR, r2, phiBot))}` +
+  `A${r2} ${r2} 0 0 1 ${P(polar(REAR, r2, phiTop))}Z`;
+for (const id of ['chainBase', 'chainPlates', 'chainGold', 'chainPins']) $(id).setAttribute('d', chainD);
+$('chainPlates').setAttribute('stroke-dasharray', `${PITCH} ${PITCH}`);
+$('chainGold').setAttribute('stroke-dasharray', `${PITCH} ${PITCH * 9}`);
+$('chainPins').setAttribute('stroke-dasharray', `0 ${PITCH}`);
+
+/* ---------- static parts ---------- */
+function gear(c, r, teeth, phase, fill, holes) {
+  let d = '';
+  for (let i = 0; i < teeth; i++) {
+    const a = phase + i * TAU / teeth, h = TAU / teeth;
+    d += (i ? 'L' : 'M') + [[-.5, -3], [-.25, -2.5], [-.1, 3.8], [.1, 3.8], [.25, -2.5]]
+      .map(([k, e]) => P(polar([0, 0], r + e, a + k * h))).join('L');
+  }
+  d += 'Z';
+  for (let i = 0; i < holes; i++) {
+    const q = polar([0, 0], r * .58, i * TAU / holes + .3), s = r * .23;
+    d += `M${f(q[0] - s)} ${f(q[1])}a${s} ${s} 0 1 0 ${2 * s} 0a${s} ${s} 0 1 0 ${-2 * s} 0Z`;
+  }
+  return `<path d="${d}" fill="${fill}" fill-rule="evenodd"/>`;
+}
+$('ring').innerHTML = gear(BB, r1, RING_T, phiTop + (PITCH / 2 - straight) / r1, '#8f9aa3', 5);
+$('cog').innerHTML = gear(REAR, r2, COG_T, phiTop + PITCH / 2 / r2, '#8f9aa3', 0) + '<circle r="6" fill="#39424a"/>';
+
+function wheel() {
+  let s = `<circle r="${R - 6}" fill="none" stroke="#262b31" stroke-width="12"/>`;
+  for (let i = 0; i < 40; i++) {                   // tread blocks reach exactly to R
+    const a = i * TAU / 40;
+    s += `<path d="M${P(polar([0, 0], R - 4, a))}L${P(polar([0, 0], R - .5, a))}" stroke="#59626b" stroke-width="4"/>`;
+  }
+  s += `<circle r="${R - 15}" fill="none" stroke="#dfe5e8" stroke-width="6"/>`;
+  for (let i = 0; i < 20; i++) {
+    const a = i * TAU / 20, h = a + (i % 2 ? 1 : -1) * 1.1;
+    s += `<path d="M${P(polar([0, 0], 9, h))}L${P(polar([0, 0], R - 17, a))}" stroke="#eef2f3" stroke-width="1.700"/>`;
+  }
+  s += `<path d="M0 ${-R + 17}V${-R + 28}" stroke="#30363c" stroke-width="4"/>`;
+  for (const a of [.5, .5 + Math.PI]) {
+    const q = polar([0, 0], 70, a);
+    s += `<rect x="-11" y="-5" width="22" height="10" rx="4" fill="#ff9d2e" transform="translate(${P(q)}) rotate(${a * 360 / TAU})"/>`;
+  }
+  return s + '<circle r="11" fill="#aab4bb"/><circle r="4.500" fill="#39424a"/>';
+}
+$('rearWheel').innerHTML = $('frontWheel').innerHTML = wheel();
+
+const seat = y => [BB[0] - (BB[1] - y) * .325, y];
+const tube = (d, w, c) => `<path class="ln" d="${d}" stroke="${c}" stroke-width="${w}"/>`;
+const RED = '#d8393b', DRED = '#a92a33';
+$('frame').innerHTML =
+  tube(`M${P(BB)}L${P(REAR)}L${P(seat(412))}`, 8, DRED) +
+  tube(`M719 398 C730 436 742 486 ${P(FRONT)}`, 10, DRED) +
+  tube(`M${P(seat(410))}L${P(seat(362))}`, 8, '#c5cdd2') +
+  tube(`M${P(seat(412))}L706 364M${P(BB)}L716 392`, 12, RED) +
+  tube(`M${P(BB)}L${P(seat(398))}`, 12, RED) +
+  tube('M697 332L704 356', 8, '#c5cdd2') +
+  tube('M703 354L719 400', 15, RED) +
+  tube(`M${P(polar(REAR, R + 11, -3.05))}A${R + 11} ${R + 11} 0 0 1 ${P(polar(REAR, R + 11, -.75))}`, 6, DRED) +
+  tube(`M${P(REAR)}L${P(polar(REAR, R + 11, -2.5))}`, 3, DRED) +
+  `<circle cx="${FRONT[0]}" cy="${FRONT[1]}" r="6" fill="#39424a"/>` +
+  '<path d="M452 354 Q450 342 470 345 Q510 350 560 350 Q572 352 564 359 Q530 361 510 368 Q474 380 452 354Z" fill="#5b3327"/>';
+
+// Neck: an S-curve with changing width.
+(() => {
+  const k = [[596, 282, 40], [636, 250, 36], [651, 212, 27], [637, 174, 21], [624, 140, 19], [634, 108, 20], [660, 95, 22]];
+  const cr = (a, b, c, d, t) => .5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3);
+  const pts = [];
+  for (let i = 0; i < k.length - 1; i++) for (let j = 0; j < 8; j++)
+    pts.push([0, 1, 2].map(n => cr((k[i - 1] || k[i])[n], k[i][n], k[i + 1][n], (k[i + 2] || k[i + 1])[n], j / 8)));
+  pts.push(k[k.length - 1]);
+  const l = [], r = [];
+  pts.forEach((p, i) => {
+    const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)];
+    const dx = b[0] - a[0], dy = b[1] - a[1], m = Math.hypot(dx, dy);
+    l.push(P([p[0] - dy / m * p[2], p[1] + dx / m * p[2]])); r.unshift(P([p[0] + dy / m * p[2], p[1] - dx / m * p[2]]));
+  });
+  $('neck').setAttribute('d', 'M' + l.concat(r).join('L') + 'Z');
+})();
+
+/* ---------- scrolling scenery (seeded, so tiles repeat seamlessly) ---------- */
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const TILE = 1400;
+function tiles(id, html) {
+  let s = '';
+  for (let i = -2; i < 3; i++) s += `<g transform="translate(${i * TILE})">${html}</g>`;
+  $(id).innerHTML = s;
+}
+let s = '';
+for (let i = 0; i < 7; i++) s += `<rect x="${i * 200 + 20}" y="676" width="92" height="7" rx="2" fill="#f1ead2"/>`;
+for (let i = 0; i < 90; i++) s += `<ellipse cx="${f(rnd() * TILE)}" cy="${f(626 + rnd() * 82)}" rx="${f(1.5 + rnd() * 3)}" ry="1.500" fill="${rnd() > .5 ? '#7a838c' : '#454c55'}"/>`;
+for (let i = 0; i < 36; i++) {
+  const x = rnd() * TILE, y = i % 2 ? 612 : 732 + rnd() * 25, h = 10 + rnd() * 12;
+  s += `<path class="ln" d="M${f(x)} ${f(y)}q-2 ${f(-h * .6)} -8 ${f(-h)}m8 ${f(h)}q0 ${f(-h * .7)} 1 ${f(-h * 1.3)}m-1 ${f(h * 1.3)}q3 ${f(-h * .6)} 9 ${f(-h * .9)}" stroke="#6f8a45" stroke-width="3"/>`;
+}
+for (let i = 0; i < 4; i++) s += `<path d="M${i * 350 + 60} 614v-44h10v44z" fill="#f6f1e2"/><path d="M${i * 350 + 60} 578h10v9h-10z" fill="#d8393b"/>`;
+tiles('road', s);
+tiles('dunes', '<path d="M0 562 Q170 505 340 552 T700 545 Q860 500 1040 548 T1400 562 V602 H0Z" fill="#dcc890"/><path d="M0 585 Q200 545 420 580 T840 575 T1400 585 V602 H0Z" fill="#b9bf78"/>');
+const cloud = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 0a22 22 0 0 1 14-41a36 36 0 0 1 66-12a29 29 0 0 1 48 16a19 19 0 0 1 4 37z" fill="#fff" opacity=".7"/>`;
+tiles('clouds', cloud(90, 190, 1.2) + cloud(420, 110, .8) + cloud(840, 330, .8) + cloud(1080, 100, 1.2));
+
+/* ---------- limbs ---------- */
+// Two-bone IK: returns the middle joint; side picks which way it bends.
+function joint(a, b, la, lb, side) {
+  const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy);
+  const x = (la * la - lb * lb + d * d) / (2 * d), h = Math.sqrt(Math.max(0, la * la - x * x)) * side;
+  return [a[0] + (dx * x - dy * h) / d, a[1] + (dy * x + dx * h) / d];
+}
+function taper(a, ra, b, rb) {
+  const an = Math.atan2(b[1] - a[1], b[0] - a[0]), n = an - Math.PI / 2;
+  return `M${P(polar(a, ra, n))}L${P(polar(b, rb, n))}A${rb} ${rb} 0 0 1 ${P(polar(b, -rb, n))}L${P(polar(a, -ra, n))}A${ra} ${ra} 0 0 1 ${P(polar(a, ra, n))}Z`;
+}
+const HIP = [533, 322], THIGH = 120, SHIN = 142;
+
+function makeLeg(id, far) {
+  const g = $(id), skin = far ? '#c9692b' : '#f28a2e', dark = far ? '#9c4d1f' : '#c4621c';
+  g.innerHTML = `<path data-k="crank" class="ln" stroke="${far ? '#6b757d' : '#dbe2e6'}" stroke-width="10"/>` +
+    (far ? '' : `<circle cx="${BB[0]}" cy="${BB[1]}" r="8" fill="#39424a"/>`) +
+    `<path data-k="shin" class="ln" stroke="${skin}" stroke-width="13"/>
+     <path data-k="thigh" fill="${far ? '#c3ccd1' : '#f7f5ee'}" /><path data-k="edge" class="ln" stroke="${far ? '#aeb9bf' : '#ccd4d8'}" stroke-width="2"/>
+     <circle data-k="knee" r="10" fill="${skin}"/>
+     <g data-k="foot">
+       <rect x="-19" y="-5" width="38" height="10" rx="3" fill="${far ? '#30363c' : '#39424a'}"/>
+       <circle r="3" fill="#c5cdd2"/>
+       <path d="M-29 -5 Q-31 -14 -26 -24 Q-18 -31 -12 -22 Q8 -19 38 -11 Q45 -8 40 -3L-28 -3Z" fill="${skin}"/>
+       <path class="ln" d="M-10 -17 Q12 -15 34 -8 M-14 -13 Q0 -11 16 -7" stroke="${dark}" stroke-width="2"/>
+     </g>`;
+  const k = {}; g.querySelectorAll('[data-k]').forEach(e => k[e.dataset.k] = e);
+  return th => {
+    const pedal = polar(BB, CRANK, th), tilt = .1 + .16 * Math.sin(th - 2.6);
+    const c = Math.cos(tilt), sn = Math.sin(tilt), ox = -20, oy = -21;
+    const ankle = [pedal[0] + ox * c - oy * sn, pedal[1] + ox * sn + oy * c];
+    const hip = far ? [HIP[0] + 8, HIP[1] - 2] : HIP;
+    const knee = joint(hip, ankle, THIGH, SHIN, -1);
+    k.crank.setAttribute('d', `M${P(BB)}L${P(pedal)}`);
+    k.shin.setAttribute('d', `M${P(knee)}L${P(ankle)}`);
+    const cuff = [lerp(hip[0], knee[0], .93), lerp(hip[1], knee[1], .93)];
+    k.thigh.setAttribute('d', taper(hip, 31, cuff, 13));
+    const n = Math.atan2(knee[1] - hip[1], knee[0] - hip[0]) - Math.PI / 2;
+    const side = (t, q) => P(polar([lerp(hip[0], cuff[0], t), lerp(hip[1], cuff[1], t)], q * lerp(31, 13, t), n));
+    k.edge.setAttribute('d', `M${side(.3, 1)}L${side(1, 1)}M${side(.3, -1)}L${side(1, -1)}`);
+    k.knee.setAttribute('transform', `translate(${P(knee)})`);
+    k.foot.setAttribute('transform', `translate(${P(pedal)}) rotate(${f(tilt * 360 / TAU)})`);
+    return { hip, knee, ankle, pedal };
+  };
+}
+
+function makeWing(id, far, shoulder0, grip) {
+  const g = $(id), dark = far ? '#26313b' : '#2f3b46';
+  const pale = far ? '#bcc6cc' : '#eceeed', edge = far ? '#a5b1b8' : '#bfc9ce';
+  const leaf = (b, a, len, w) => {
+    const t = polar(b, len, a), m = polar(b, len * .6, a), n = a + Math.PI / 2;
+    return `M${P(polar(b, w * .5, n))}Q${P(polar(m, w, n))} ${P(t)}Q${P(polar(m, -w, n))} ${P(polar(b, -w * .5, n))}Z`;
+  };
+  return rot => {
+    const S = rot(shoulder0), W = [grip[0] - 7, grip[1] - 10], E = joint(S, W, 82, 86, 1);
+    let h = '';
+    // flight feathers hang from the arm, long near the body and short near the wrist
+    for (let i = 0; i < 9; i++) {
+      const t = i / 8, u = t * 1.75;
+      const b = u < 1 ? [lerp(S[0], E[0], u), lerp(S[1], E[1], u)] : [lerp(E[0], W[0], u - 1), lerp(E[1], W[1], u - 1)];
+      h += `<path d="${leaf(b, lerp(2.75, 1.75, t), lerp(100, 34, t), 11)}" fill="${i < 6 ? dark : pale}" stroke="${edge}" stroke-width="1.500"/>`;
+    }
+    for (let i = 0; i < 7; i++) {
+      const t = i / 6, u = t * 1.6;
+      const b = u < 1 ? [lerp(S[0], E[0], u), lerp(S[1], E[1], u)] : [lerp(E[0], W[0], u - 1), lerp(E[1], W[1], u - 1)];
+      h += `<path d="${leaf(b, lerp(2.7, 1.8, t), lerp(66, 26, t), 13)}" fill="${pale}" stroke="${edge}" stroke-width="1.500"/>`;
+    }
+    // skin web from shoulder to wrist gives the wing its leading edge
+    h += `<path d="M${f(S[0] + 12)} ${f(S[1] - 22)}Q${f(lerp(E[0], W[0], .35) + 8)} ${f(E[1] - 34)} ${f(W[0])} ${f(W[1] - 9)}L${P(E)}L${P(S)}Z${taper(S, 25, E, 17)}${taper(E, 17, W, 10)}" fill="${pale}"/>`;
+    // primaries curl over the grip like fingers
+    for (let i = 0; i < 4; i++) {
+      const x = grip[0] - 13 + i * 9, y = grip[1] - i * .9;
+      h += `<path class="ln" d="M${P(W)}Q${f(x + 2)} ${f(y - 15)} ${f(x + 3)} ${f(y - 3)}Q${f(x + 3)} ${f(y + 9)} ${f(x - 4)} ${f(y + 10)}" stroke="${edge}" stroke-width="9.500"/>
+            <path class="ln" d="M${P(W)}Q${f(x + 2)} ${f(y - 15)} ${f(x + 3)} ${f(y - 3)}Q${f(x + 3)} ${f(y + 9)} ${f(x - 4)} ${f(y + 10)}" stroke="${dark}" stroke-width="7.500"/>`;
+    }
+    h += `<circle cx="${f(W[0])}" cy="${f(W[1])}" r="10" fill="${pale}"/>`;
+    g.innerHTML = h;
+  };
+}
+const nearLeg = makeLeg('nearLeg', false), farLeg = makeLeg('farLeg', true);
+const nearWing = makeWing('nearWing', false, [578, 254], [688, 314]);
+const farWing = makeWing('farWing', true, [604, 252], [706, 300]);
+
+/* ---------- one pose from one number: the crank angle ---------- */
+const deg = a => f(a * 360 / TAU);
+function render(theta) {
+  const chain = theta * r1;                        // chain fed by the ring
+  const wheelA = chain / r2;                       // the cog, and so the back wheel
+  const road = wheelA * R;                         // rolling without slipping
+  $('ring').setAttribute('transform', `translate(${P(BB)}) rotate(${deg(theta % TAU)})`);
+  $('cog').setAttribute('transform', `translate(${P(REAR)}) rotate(${deg(wheelA % TAU)})`);
+  $('rearWheel').setAttribute('transform', `translate(${P(REAR)}) rotate(${deg(wheelA % TAU)})`);
+  $('frontWheel').setAttribute('transform', `translate(${P(FRONT)}) rotate(${deg(wheelA % TAU + 1)})`);
+  for (const id of ['chainPlates', 'chainGold', 'chainPins']) $(id).setAttribute('stroke-dashoffset', f(-(chain % L)));
+  $('road').setAttribute('transform', `translate(${f(-(road % TILE))})`);
+  $('dunes').setAttribute('transform', `translate(${f(-(road * .12 % TILE))})`);
+  $('clouds').setAttribute('transform', `translate(${f(-(road * .025 % TILE))})`);
+
+  const rock = .02 * Math.sin(2 * theta), c = Math.cos(rock), sn = Math.sin(rock);
+  const rot = p => [HIP[0] + (p[0] - HIP[0]) * c - (p[1] - HIP[1]) * sn, HIP[1] + (p[0] - HIP[0]) * sn + (p[1] - HIP[1]) * c];
+  $('upper').setAttribute('transform', `rotate(${deg(rock)} ${HIP})`);
+  $('head').setAttribute('transform', `rotate(${deg(.03 * Math.sin(2 * theta - .9))} 642 110)`);
+  const j = 7 * Math.sin(2 * theta - 1.9), q = 3 * Math.sin(4 * theta);   // pouch wobble
+  $('pouch').setAttribute('d', `M654 112 C660 ${f(170 + j)} ${f(700 + q)} ${f(222 + j)} ${f(762 + q)} ${f(214 + j)} C${f(820 + q)} ${f(206 + j)} 862 172 910 158 L690 104Z`);
+  $('pouchLines').setAttribute('d', `M684 128 C700 ${f(168 + j)} 730 ${f(192 + j)} 772 ${f(192 + j)} M716 132 C734 ${f(160 + j)} 764 ${f(176 + j)} 806 ${f(178 + j * .7)} M756 138 C776 ${f(156 + j * .6)} 804 ${f(164 + j * .6)} 840 ${f(165 + j * .4)}`);
+  farWing(rot); nearWing(rot);
+  return { near: nearLeg(theta), far: farLeg(theta + Math.PI), chain, wheelA, road };
+}
+let start;
+function tick(now) {
+  start ??= now;
+  if (!window.hold) render(.6 + (now - start) / 1000 * TAU / CRANK_PERIOD);
+  requestAnimationFrame(tick);
+}
+render(.6);
+requestAnimationFrame(tick);
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

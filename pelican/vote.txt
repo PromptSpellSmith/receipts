@@ -1,0 +1,7 @@
+This folder has six sets of three pictures: set1-A.jpg, set1-B.jpg, set1-C.jpg, up to set6. Each picture shows four moments, a fraction of a second apart, of one animated web page about a pelican riding a bicycle. Look at all 18 with the Read tool.
+
+For each set answer two questions:
+1. watch: which of the three would you rather have open for a minute?
+2. rides: in which of the three is the bird most convincingly riding that bicycle? Feet, wings, balance.
+
+Always pick exactly one. Answer with only a JSON array, one item per set: {"set":1,"watch":"A","rides":"B","why":"at most 15 words"}

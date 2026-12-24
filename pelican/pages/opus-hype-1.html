@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Opus 5.6 in 7 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican, riding into the sunset</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#1f2458}
+  svg{display:block;width:100vw;height:100vh;height:100dvh;cursor:pointer;-webkit-tap-highlight-color:transparent}
+</style>
+</head>
+<body>
+<svg id="scene" role="img" aria-label="A white pelican in a red scarf rides a bicycle along a coastal road as the day turns from sunset to night to morning" preserveAspectRatio="xMidYMid slice"></svg>
+<script>
+/* Everything is drawn from render(t), a pure function of time. Click or tap: snack. */
+const TAU = Math.PI * 2, W = 2400, HZ = 540, GY = 790, RX = 780;
+const svg = document.getElementById('scene');
+const f1 = n => n.toFixed(1);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, k) => a + (b - a) * k;
+const smooth = (a, b, x) => { x = clamp((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+let seed = 11;
+const rnd = (a = 1, b) => { seed = (seed * 16807) % 2147483647; const r = seed / 2147483647; return b === undefined ? r * a : a + r * (b - a); };
+const range = (n, fn) => Array.from({ length: n }, (_, i) => fn(i));
+
+/* ───────────── Light: five moods, blended around the clock ───────────── */
+const MOODS = {
+  //        golden     dusk       night      dawn       day
+  sky0:  ['#45589f', '#1d2258', '#050a24', '#5b80c4', '#2a80d2'],
+  sky1:  ['#c97fa6', '#6d4488', '#0f1e48', '#b9a2d2', '#62b3ec'],
+  sky2:  ['#ffac7c', '#e06f70', '#23396a', '#ffbfb0', '#b0dff6'],
+  sky3:  ['#ffe3a0', '#ffb274', '#3f5f90', '#ffe9c6', '#e9f8fb'],
+  sun:   ['#fff6cf', '#ffd49a', '#ffd49a', '#fff3da', '#fffdf0'],
+  halo:  ['#ffd98a', '#ff9468', '#ff9468', '#ffd9b0', '#fff6cf'],
+  cl0:   ['#fff0d2', '#f59a92', '#43588c', '#fff0ea', '#ffffff'],
+  cl1:   ['#e88d95', '#70488c', '#1a2a57', '#d6a9c8', '#c3def0'],
+  sea0:  ['#ffc58c', '#d9787c', '#2c4a7c', '#f3c4bd', '#7fd3e2'],
+  sea1:  ['#a9768f', '#60477f', '#142a55', '#8fa5c6', '#2ba3c4'],
+  sea2:  ['#3d5f8c', '#2a2f64', '#091633', '#4f83b0', '#1078aa'],
+  glint: ['#fff0c0', '#ffc296', '#c9dcff', '#fff1dc', '#ffffff'],
+  mt0:   ['#c48aa4', '#81558c', '#1f3361', '#bda6cc', '#93c0dc'],
+  mt1:   ['#946f96', '#523f78', '#16264e', '#9290ba', '#66a3b8'],
+  hl0:   ['#d3b45c', '#6a5674', '#1a3150', '#a8c08a', '#9fd062'],
+  hl1:   ['#6d7d4a', '#363a5e', '#0e1d38', '#5f8f74', '#4a9c50'],
+  tr0:   ['#7f8544', '#3e3f60', '#122540', '#5b8a68', '#3f9150'],
+  tr1:   ['#34503f', '#20264a', '#081328', '#2f5f58', '#1f6844'],
+  gr0:   ['#c2a94e', '#57506f', '#162b47', '#92b574', '#83c44f'],
+  gr1:   ['#4a603c', '#262b4e', '#091629', '#417060', '#2f7f43'],
+  rd0:   ['#a98290', '#584a70', '#222e50', '#a69fb4', '#a3a9b5'],
+  rd1:   ['#6d5a74', '#383254', '#141c38', '#7b7892', '#7f8694'],
+  line:  ['#ffe6bd', '#c9a3b0', '#7085b5', '#fff3e6', '#ffffff'],
+  fg0:   ['#46503a', '#222546', '#081226', '#356152', '#2f8045'],
+  fg1:   ['#1f2a33', '#101230', '#030716', '#1c3b40', '#155036'],
+  w0:    ['#fffaf0', '#f6d6d2', '#b9cbec', '#fff8f3', '#ffffff'],
+  w1:    ['#f8dcc8', '#c9a0b8', '#7f95c8', '#ecdcea', '#e6eff8'],
+  w2:    ['#bd8fae', '#755f96', '#435789', '#a99ac6', '#a5bdd8'],
+  win:   ['#ffd27a', '#ffcf6e', '#ffd676', '#8aa0b8', '#5f8aa8'],
+  tint:  ['#fff2e2', '#cfa9c4', '#7787c2', '#fbeef2', '#ffffff'],
+};
+// Object colours, multiplied by the mood's tint
+const PAINT = {
+  frame: '#12a5a0', frameL: '#6fe6d6', frameD: '#0a6a74', tire: '#2c2a3a', rim: '#dfe3ec', steel: '#b9c0d0', steelD: '#6f768e',
+  hide: '#8c4a2c', hideL: '#c67a48', wick: '#d9a05c', wickD: '#8f5a30', wickL: '#f6cf8e',
+  leg: '#ff9430', legD: '#d9601f', legF: '#b85a34',
+  bk0: '#ffd65c', bk1: '#ff9d3c', bk2: '#e8622e', po0: '#ffc760', po1: '#ff8f45', po2: '#e2573a', skin: '#ffb25e',
+  scarf: '#f0364a', scarfD: '#a81a3e', scarfL: '#ff7a70', cream: '#fff0d0',
+  ink: '#2a2238', ink2: '#544a68', fish: '#7fb6d6', fishL: '#e8f8ff', fishD: '#3d6f9c',
+  wall: '#fff3e2', wallD: '#dcc0b4', roof: '#e0704a', roofD: '#a8483a', post: '#f1dfc8', postD: '#a98d86',
+  poppy: '#ff4a3d', daisy: '#fff8ea', lav: '#a67be8', gold: '#ffc93c', red: '#e23b3b',
+};
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const M = Object.fromEntries(Object.entries(MOODS).map(([k, v]) => [k, v.map(hex)]));
+const P = Object.fromEntries(Object.entries(PAINT).map(([k, v]) => [k, hex(v)]));
+const DAY = 100; // seconds per full day
+const CLOCK = [[0, 0], [.09, 0], [.17, 1], [.26, 2], [.45, 2], [.54, 3], [.64, 4], [.84, 4], [.96, 0], [1, 0]];
+let lastMood = '';
+function setMood(p) {
+  let i = 0; while (p >= CLOCK[i + 1][0]) i++;
+  const [p0, a] = CLOCK[i], [p1, b] = CLOCK[i + 1];
+  const k = Math.round(smooth(p0, p1, p) * 400) / 400, id = a === b ? 'm' + a : a + '>' + b + k;
+  if (id === lastMood) return; lastMood = id;
+  const out = {}, st = svg.style;
+  for (const n in M) { out[n] = [0, 1, 2].map(c => mix(M[n][a][c], M[n][b][c], k)); st.setProperty('--' + n, `rgb(${out[n].map(Math.round)})`); }
+  for (const n in P) st.setProperty('--' + n, `rgb(${P[n].map((c, j) => Math.round(c * out.tint[j] / 255))})`);
+}
+const track = (keys, p) => { let i = 0; while (i < keys.length - 2 && p >= keys[i + 1][0]) i++; const [a, u] = keys[i], [b, v] = keys[i + 1]; return mix(u, v, clamp((p - a) / (b - a))); };
+
+/* ───────────── Drawing helpers ───────────── */
+const $c = s => s.replace(/@(\w+)/g, 'var(--$1)');             // @name → palette colour
+const lin = (id, x1, y1, x2, y2, stops, user) => `<linearGradient id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"${user ? ' gradientUnits="userSpaceOnUse"' : ''}>${stops.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
+const rad = (id, stops, extra = '') => `<radialGradient id="${id}" ${extra}>${stops.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</radialGradient>`;
+const circ = (x, y, r) => `M${f1(x - r)} ${f1(y)}a${f1(r)} ${f1(r)} 0 1 0 ${f1(2 * r)} 0a${f1(r)} ${f1(r)} 0 1 0 ${f1(-2 * r)} 0z`;
+const path = (d, fill, extra = '') => `<path d="${d}" fill="${fill}" ${extra}/>`;
+const line = (d, c, w, extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+const loop = (id, body) => `<g id="${id}">${body}<g transform="translate(${W} 0)">${body}</g></g>`;
+// A feather: base at x,y, pointing along angle a (degrees)
+function feather(x, y, a, len, w) {
+  const r = a * Math.PI / 180, c = Math.cos(r), s = Math.sin(r), q = (u, v) => f1(x + u * c - v * s) + ' ' + f1(y + u * s + v * c);
+  return `M${q(0, -w * .35)}C${q(len * .4, -w * .7)} ${q(len * .85, -w * .6)} ${q(len, 0)}C${q(len * .9, w * .55)} ${q(len * .4, w * .7)} ${q(0, w * .35)}z`;
+}
+// Smooth closed/open curve through points
+function curve(p, closed) {
+  const n = p.length, g = i => closed ? p[(i + n) % n] : p[clamp(i, 0, n - 1)];
+  let d = `M${f1(p[0][0])} ${f1(p[0][1])}`;
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const [a, b, c, e] = [g(i - 1), g(i), g(i + 1), g(i + 2)];
+    d += `C${f1(b[0] + (c[0] - a[0]) / 6)} ${f1(b[1] + (c[1] - a[1]) / 6)} ${f1(c[0] - (e[0] - b[0]) / 6)} ${f1(c[1] - (e[1] - b[1]) / 6)} ${f1(c[0])} ${f1(c[1])}`;
+  }
+  return d + (closed ? 'z' : '');
+}
+// Tapered tube around a centre line
+function tube(pts, width) {
+  const L = [], R = [], n = pts.length;
+  pts.forEach((p, i) => {
+    const a = pts[Math.max(0, i - 1)], b = pts[Math.min(n - 1, i + 1)], dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1, w = width(i / (n - 1));
+    L.push([p[0] - dy / l * w, p[1] + dx / l * w]); R.unshift([p[0] + dy / l * w, p[1] - dx / l * w]);
+  });
+  return curve([...L, ...R], true);
+}
+const wave = (terms) => x => terms.reduce((s, [a, k, p]) => s + a * Math.sin(TAU * k * x / W + p), 0);
+function ridge(fn, bottom, step = 12) {
+  let d = `M0 ${bottom}`; for (let x = 0; x <= W; x += step) d += `L${x} ${f1(fn(x))}`; return d + `H${W + 1.5}V${bottom}z`;
+}
+
+/* ───────────── Scenery ───────────── */
+function cloud(x, y, s) {
+  const bumps = range(9, i => { const u = (i / 8) * 2 - 1; return [u * 100, (1 - u * u) * rnd(14, 34), rnd(17, 25) + 17 * (1 - Math.abs(u))]; });
+  const env = (k, ox, oy) => {
+    let d = `M${f1(x - 128 * s)} ${f1(y)}`;
+    for (let q = -125; q <= 125; q += 2.5) {
+      let h = 0; for (const [cx, cy, r] of bumps) { const e = (r * k) ** 2 - (q - cx * k - ox) ** 2; if (e > 0) h = Math.max(h, cy * k + Math.sqrt(e) + oy); }
+      d += `L${f1(x + q * s)} ${f1(y - Math.max(0, h) * s)}`;
+    }
+    return d + `L${f1(x + 128 * s)} ${f1(y)}Q${f1(x)} ${f1(y + 16 * s)} ${f1(x - 128 * s)} ${f1(y)}z`;
+  };
+  return path(env(1, 0, 0), 'url(#gCloud)') + path(env(.8, -10, -5), 'url(#gCloud2)');
+}
+const streak = (x, y, l, h) => path(`M${x - l} ${y}Q${x - l * .3} ${y - h} ${x + l * .2} ${y - h * .5}T${x + l} ${y}Q${x + l * .2} ${y + h * .6} ${x - l} ${y}z`, '@cl0', 'opacity=".4"');
+
+function cypress(x, y, h) {
+  const w = h * .13;
+  return path(`M${f1(x)} ${f1(y - h)}C${f1(x + w * .8)} ${f1(y - h * .7)} ${f1(x + w * 1.5)} ${f1(y - h * .2)} ${f1(x + w * .5)} ${f1(y)}L${f1(x - w * .5)} ${f1(y)}C${f1(x - w * 1.5)} ${f1(y - h * .2)} ${f1(x - w * .8)} ${f1(y - h * .7)} ${f1(x)} ${f1(y - h)}z`, 'url(#gTree)');
+}
+function pine(x, y, h) {
+  const t = y - h, w = h * .62, b = (dx, dy, r) => `M${f1(x + dx - r)} ${f1(t + dy)}a${f1(r)} ${f1(r * .52)} 0 1 0 ${f1(2 * r)} 0a${f1(r)} ${f1(r * .52)} 0 1 0 ${f1(-2 * r)} 0z`;
+  return line(`M${x} ${y}C${x + 5} ${f1(y - h * .4)} ${x - 7} ${f1(y - h * .6)} ${x} ${f1(t + 6)}M${x - 1} ${f1(y - h * .5)}Q${f1(x + w * .2)} ${f1(y - h * .7)} ${f1(x + w * .45)} ${f1(t + 8)}M${x - 1} ${f1(y - h * .52)}Q${f1(x - w * .3)} ${f1(y - h * .7)} ${f1(x - w * .45)} ${f1(t + 8)}`, '@tr1', f1(h * .05))
+    + path(b(-w * .5, 4, w * .42) + b(w * .5, 5, w * .4) + b(0, 0, w * .62) + b(-w * .15, -h * .1, w * .45) + b(w * .22, -h * .08, w * .38), '@tr1')
+    + path(b(w * .5, 0, w * .32) + b(w * .05, -5, w * .5) + b(-w * .1, -h * .12, w * .36) + b(w * .24, -h * .1, w * .3) + b(-w * .5, 0, w * .3), '@tr0', 'opacity=".85"');
+}
+function house(x, y, w, h) {
+  const win = (a, b) => `M${f1(x + w * a)} ${f1(y - h * b)}v${f1(-h * .22)}q${f1(w * .06)} ${f1(-h * .12)} ${f1(w * .12)} 0v${f1(h * .22)}z`;
+  return path(`M${x} ${y}v${-h}h${w}v${h}z`, '@wall') + path(`M${x} ${y}v${-h}h${f1(w * .3)}v${h}z`, '@wallD', 'opacity=".7"')
+    + path(`M${x - 5} ${y - h}L${f1(x + w * .22)} ${f1(y - h * 1.38)}H${f1(x + w * .86)}L${x + w + 5} ${y - h}z`, '@roof') + path(`M${x - 5} ${y - h}L${f1(x + w * .22)} ${f1(y - h * 1.38)}L${f1(x + w * .32)} ${y - h}z`, '@roofD')
+    + path(win(.42, .5) + win(.72, .5) + win(.1, .45), '@win');
+}
+function blades(n, y, hMin, hMax, w, x0 = 0, x1 = W, jitter = 4) {
+  let d = ''; for (let i = 0; i < n; i++) {
+    const x = rnd(x0, x1), h = rnd(hMin, hMax), l = rnd(-.45, .3) * h, by = y + rnd(jitter);
+    d += `M${f1(x - w)} ${f1(by)}Q${f1(x + l * .2)} ${f1(by - h * .6)} ${f1(x + l)} ${f1(by - h)}Q${f1(x + l * .35 + w)} ${f1(by - h * .5)} ${f1(x + w)} ${f1(by)}z`;
+  } return d;
+}
+
+const mtA = wave([[30, 2, .4], [22, 5, 1.2], [9, 11, 2], [4, 23, 0], [2, 41, 1]]), mtB = wave([[34, 1, 3.4], [22, 3, .5], [10, 7, 1.9], [4, 17, 1], [2, 37, 1]]);
+const hillA = wave([[16, 2, .5], [9, 5, 1.6], [3, 9, 0]]), hillB = wave([[13, 3, 2.1], [6, 7, .3]]);
+const yA = x => 652 - hillA(x), yB = x => 702 - hillB(x);
+const LHX = 1750; // lighthouse, in headland layer coordinates
+const mtBy = x => HZ + 6 - Math.max(0, mtB(x) + 4 + 34 * Math.exp(-(((x - LHX) / 190) ** 2)));
+
+const defs = [
+  lin('gSky', 0, -200, 0, HZ, [[0, '@sky0'], [.42, '@sky1'], [.78, '@sky2'], [1, '@sky3']], 1),
+  lin('gSea', 0, 0, 0, 1, [[0, '@sea0'], [.3, '@sea1'], [1, '@sea2']]),
+  rad('gHalo', [[0, '@halo', .95], [.18, '@halo', .55], [.5, '@halo', .17], [1, '@halo', 0]]),
+  rad('gMoonHalo', [[0, '#cfe0ff', .55], [.25, '#a9c4ff', .2], [1, '#8fb0ff', 0]]),
+  rad('gMoon', [[0, '#ffffff'], [.7, '#f1f3ff'], [1, '#c8d4f4']], 'cx=".4" cy=".35"'),
+  lin('gCloud', 0, 0, 0, 1, [[0, '@cl0'], [.55, '@cl1', .9], [1, '@cl1', .12]]),
+  lin('gCloud2', 0, 0, 0, 1, [[0, '@cl0', .75], [.6, '@cl1', .25], [1, '@cl1', 0]]),
+  lin('gMt0', 0, 440, 0, HZ, [[0, '@mt0'], [1, '@sky2']], 1), lin('gMt1', 0, 440, 0, 550, [[0, '@mt1'], [1, '@mt0']], 1),
+  lin('gH0', 0, 0, 0, 1, [[0, '@hl0'], [.8, '@hl1']]), lin('gH1', 0, 0, 0, 1, [[0, '@gr0'], [1, '@hl1']]),
+  lin('gTree', 0, 0, 1, 0, [[0, '@tr1'], [.55, '@tr1'], [1, '@tr0']]),
+  lin('gRoad', 0, 742, 0, 852, [[0, '@rd0'], [1, '@rd1']], 1),
+  lin('gVerge', 0, 850, 0, 960, [[0, '@gr0'], [.5, '@gr1'], [1, '@fg1']], 1),
+  lin('gFg', 0, 780, 0, 940, [[0, '@fg0'], [1, '@fg1']], 1),
+  rad('gVig', [[.55, '#120a30', 0], [1, '#120a30', .42]], 'cx=".5" cy=".46" r=".78"'),
+  lin('gLHBeam', 0, 0, 1, 0, [[0, '#fff2b8', .75], [1, '#fff2b8', 0]]), lin('gLHBeam2', 1, 0, 0, 0, [[0, '#fff2b8', .75], [1, '#fff2b8', 0]]),
+  lin('gLamp', 178, 0, 640, 0, [[0, '#fff1b4', .6], [.5, '#ffe79a', .2], [1, '#ffe79a', 0]], 1),
+  rad('gPool', [[0, '#fff0b0', .75], [1, '#ffe79a', 0]]), rad('gGlow', [[0, '#fffbe0', 1], [.25, '#ffeea0', .7], [1, '#ffe79a', 0]]), rad('gTail', [[0, '#ff5a4a', .95], [1, '#ff3030', 0]]),
+  rad('gShade', [[0, '#1a1238', .55], [.6, '#1a1238', .32], [1, '#1a1238', 0]]),
+  // rider
+  lin('gBody', 50, -420, -90, -262, [[0, '@w0'], [.45, '@w1'], [1, '@w2']], 1),
+  lin('gNeck', -5, 0, 85, 0, [[0, '@w2'], [.4, '@w1'], [.75, '@w0']], 1),
+  lin('gHead', 30, -30, -20, 30, [[0, '@w0'], [.5, '@w0'], [1, '@w1']], 1),
+  lin('gWing', 60, -400, -60, -290, [[0, '@w0'], [.5, '@w0'], [1, '@w1']], 1),
+  lin('gThigh', 40, -290, -30, -200, [[0, '@w0'], [.5, '@w1'], [1, '@w2']], 1),
+  lin('gBeak', 0, -16, 0, 38, [[0, '@bk0'], [.5, '@bk1'], [1, '@bk2']], 1),
+  lin('gPouch', 60, 10, 40, 100, [[0, '@po0'], [.45, '@po1'], [1, '@po2']], 1),
+  lin('gFrame', 0, -280, 0, -80, [[0, '@frameL'], [.3, '@frame'], [1, '@frameD']], 1),
+  lin('gWick', 130, 0, 226, 0, [[0, '@wickD'], [.55, '@wick'], [1, '@wickL']], 1),
+  lin('gHide', 0, -285, 0, -252, [[0, '@hideL'], [1, '@hide']], 1),
+].join('');
+
+/* Sky & sea */
+const starPath = (n) => range(n, () => `M${f1(rnd(-400, 2000))} ${f1(rnd(-1050, 500) )}h.01`).join('');
+let sky = `<rect x="-420" y="-1250" width="2440" height="1800" fill="url(#gSky)"/><g id="stars" fill="none" stroke="#fff" stroke-linecap="round">
+  ${[[420, 1.9], [190, 2.8], [170, 2.8], [50, 4.4]].map(([n, w], i) => `<path id="st${i}" stroke-width="${w}" d="${starPath(n)}"/>`).join('')}</g>
+  <path id="meteor" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <g id="moon"><circle r="260" fill="url(#gMoonHalo)"/><circle r="50" fill="url(#gMoon)"/><path d="${circ(-16, -12, 10) + circ(12, 8, 13) + circ(-14, 20, 6) + circ(20, -20, 6) + circ(-30, 6, 5)}" fill="#b4c2e6" opacity=".45"/></g>
+  <g id="sun"><circle r="640" fill="url(#gHalo)"/><circle r="104" fill="@sun" opacity=".25"/><circle r="80" fill="@sun"/></g>`;
+const cloudsFar = [streak(300, 150, 260, 16), streak(1000, 90, 320, 14), streak(1700, 190, 280, 16), streak(2150, 60, 200, 12), streak(600, -180, 300, 18), streak(1500, -300, 330, 18), cloud(150, 440, .75), cloud(640, 470, .6), cloud(1190, 452, .7), cloud(1690, 466, .8), cloud(2140, 446, .65)].join('');
+const cloudsNear = [cloud(360, 300, 1.45), cloud(1060, 170, 1.15), cloud(1630, 310, 1.6), cloud(2190, 210, 1.1), cloud(700, -170, 1.7), cloud(1800, -240, 1.9), cloud(200, -560, 1.9), cloud(1250, -640, 2)].join('');
+const lighthouse = (() => {
+  const y = mtBy(LHX) + 6, x = LHX;
+  return `<g transform="translate(${x} ${f1(y)})"><g id="LHB" class="beam"><path d="M4 -106L520 -150V-52L4 -98z" fill="url(#gLHBeam)"/><path d="M-4 -106L-520 -150V-52L-4 -98z" fill="url(#gLHBeam2)"/></g>
+  <path d="M-13 0L-8 -90H8L13 0z" fill="@wall"/><path d="M-13 0L-8 -90H-2L-4 0z" fill="@wallD"/><path d="M-11.700 -24L-10.300 -48H10.300L11.700 -24zM-9.200 -68L-8 -90H8L9.200 -68z" fill="@red"/>
+  <path d="M-12 -90H12V-94H-12z" fill="@ink"/><path d="M-7 -94V-108H7V-94z" fill="@win"/><path d="M-9 -108Q0 -124 9 -108z" fill="@red"/><path d="M14 0V-18L26 -28L38 -18V0z" fill="@wall"/><path d="M11 -17L26 -30L41 -17z" fill="@roof"/></g>`;
+})();
+const boat = (id, s) => `<g id="${id}"><g transform="scale(${s})"><path d="M2 -6V-78C26 -56 36 -28 38 -8z" fill="@w0"/><path d="M-3 -8V-66C-16 -44 -24 -24 -28 -8z" fill="@scarfL"/><path d="M-34 -4H42Q34 12 22 12H-20Q-30 10 -34 -4z" fill="@wall"/><path d="M-32 2H40L36 6H-29z" fill="@scarf"/><path d="M-26 15H30M-14 20H20" stroke="@w0" stroke-width="2" opacity=".45"/></g></g>`;
+
+/* Land */
+const treesA = range(30, i => { const x = Math.round(i * 80 + rnd(-30, 30)), y = Math.round(yA(x) + rnd(4, 18)); return rnd() < .62 ? range(1 + Math.floor(rnd(3)), k => cypress(x + k * 13, y, rnd(38, 74))).join('') : pine(x, y, Math.round(rnd(48, 74))); });
+const homes = [[210, 46, 26], [262, 34, 38], [930, 50, 28], [1500, 38, 40], [1545, 52, 26], [2080, 48, 30]].map(([x, w, h]) => house(x, Math.round(yA(x + w / 2) + 14), w, h)).join('');
+let rows = ''; for (let i = 0; i < 5; i++) { let d = ''; for (let x = 0; x <= W; x += 24) d += `${x ? 'L' : 'M'}${x} ${f1(yA(x) + 14 + i * 9 + 3 * Math.sin(TAU * x * (3 + i % 2) / W))}`; rows += line(d, '@hl1', 2.5, 'opacity=".32" stroke-dasharray="7 6"'); }
+const landA = homes + path(ridge(yA, 780), 'url(#gH0)') + rows + homes + treesA.join('');
+const landB = path(ridge(yB, 790), 'url(#gH1)') + path(blades(420, 0, 6, 16, 1.4).replace(/M([\d.-]+) ([\d.-]+)Q([\d.-]+) ([\d.-]+) ([\d.-]+) ([\d.-]+)Q([\d.-]+) ([\d.-]+) ([\d.-]+) ([\d.-]+)z/g, (m, ...n) => { const o = yB(+n[0]) + 3; return `M${n[0]} ${f1(+n[1] + o)}Q${n[2]} ${f1(+n[3] + o)} ${n[4]} ${f1(+n[5] + o)}Q${n[6]} ${f1(+n[7] + o)} ${n[8]} ${f1(+n[9] + o)}z`; }), '@gr0')
+  + [130, 700, 1290, 1900].map(x => pine(x, Math.round(yB(x) + 14), 128)).join('') + [420, 446, 1010, 1600, 1628, 2220].map(x => cypress(x, yB(x) + 12, rnd(90, 135))).join('')
+  + range(12, () => { const x = rnd(W), y = yB(x) + rnd(8, 22), r = rnd(13, 24); return path(circ(x, y, r) + circ(x + r, y + 4, r * .8) + circ(x - r, y + 4, r * .7), '@tr1') + path(circ(x + 4, y - 4, r * .75) + circ(x + r + 3, y, r * .55), '@tr0', 'opacity=".8"'); }).join('');
+
+function blooms(n, y0, y1, r, cols) {
+  const by = {}; let stems = '';
+  for (let i = 0; i < n; i++) { const x = rnd(W), y = rnd(y0, y1), c = cols[Math.floor(rnd(cols.length))], s = r * rnd(.75, 1.25); stems += `M${f1(x)} ${f1(y)}q${f1(rnd(-3, 3))} ${f1(r * 2)} ${f1(rnd(-4, 4))} ${f1(r * 5)}`;
+    by[c] = (by[c] || '') + (c === 'lav' ? range(4, k => circ(x + (k % 2 ? 1 : -1) * s * .3, y + k * s * .75, s * .55)).join('') : c === 'daisy' ? range(5, k => circ(x + Math.cos(k * TAU / 5) * s * .7, y + Math.sin(k * TAU / 5) * s * .6, s * .5)).join('') : circ(x - s * .45, y, s * .75) + circ(x + s * .45, y, s * .75) + circ(x, y + s * .3, s * .7));
+    if (c !== 'lav') by[c === 'daisy' ? 'gold' : 'ink'] = (by[c === 'daisy' ? 'gold' : 'ink'] || '') + circ(x, y, s * .34); }
+  return line(stems, '@gr1', r * .3) + ['lav', 'poppy', 'daisy', 'gold', 'ink'].filter(c => by[c]).map(c => path(by[c], '@' + c)).join('');
+}
+const fence = range(12, i => { const x = i * 200 + 60; return line(`M${x} 694Q${x + 100} 722 ${x + 200} 694M${x} 712Q${x + 100} 740 ${x + 200} 712`, '@postD', 3.4) + path(`M${x - 7} 752V686Q${x} 678 ${x + 7} 686V752z`, '@post') + path(`M${x - 7} 752V686Q${x - 4} 682 ${x - 2} 682V752z`, '@postD'); }).join('');
+const road = path(blades(330, 748, 8, 26, 2), '@gr1') + fence + path(blades(420, 750, 7, 24, 2), '@gr0') + blooms(70, 722, 740, 4.6, ['poppy', 'daisy', 'lav', 'poppy'])
+  + `<rect y="744" width="${W + 1}" height="110" fill="url(#gRoad)"/><rect y="744" width="${W + 1}" height="3.500" fill="@line" opacity=".35"/><rect y="752" width="${W + 1}" height="3.500" fill="@line" opacity=".75"/>`
+  + path(range(12, i => `M${i * 200 + 6} 819h104l-5 7h-105z`).join(''), '@line', 'opacity=".9"')
+  + line(range(120, () => `M${f1(rnd(W))} ${f1(rnd(760, 846))}h${f1(rnd(2, 12))}`).join(''), '@ink', 1.6, 'opacity=".16"');
+const verge = `<rect y="850" width="${W + 1}" height="700" fill="url(#gVerge)"/>` + path(blades(430, 862, 10, 30, 2.6, 0, W, 14), '@gr1') + path(blades(430, 868, 10, 30, 2.6, 0, W, 22), '@gr0') + blooms(80, 846, 880, 7, ['poppy', 'poppy', 'daisy', 'lav', 'gold']);
+const front = path(ridge(wave([[8, 4, 0], [5, 9, 2]]) && (x => 905 - wave([[9, 4, 0], [5, 9, 2]])(x)), 1600), 'url(#gFg)') + range(9, i => { const x = i * 266 + rnd(60); return path(blades(26, 930, 45, 118, 4.5, x, x + 170, 20), 'url(#gFg)'); }).join('') + path(blades(260, 925, 24, 52, 4, 0, W, 10), 'url(#gFg)') + blooms(26, 868, 896, 11, ['poppy', 'lav', 'daisy']);
+
+/* ───────────── Bicycle (origin: road surface under the rider) ───────────── */
+const A = [-150, -95], B = [165, -95], C = [-15, -88], H1 = [118, -268], H2 = [130, -222], ST = [-55, -235], CRANK = 38;
+const arc = (c, r, a0, a1) => { const p = a => f1(c[0] + r * Math.cos(a * Math.PI / 180)) + ' ' + f1(c[1] + r * Math.sin(a * Math.PI / 180)); return `M${p(a0)}A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${p(a1)}`; };
+const wheel = (id, c) => {
+  const sp = range(24, i => { const a = i * TAU / 24, b = a + (i % 2 ? .95 : -.95); return `M${f1(9 * Math.cos(b))} ${f1(9 * Math.sin(b))}L${f1(80 * Math.cos(a))} ${f1(80 * Math.sin(a))}`; }).join('');
+  return `<g transform="translate(${c})"><g id="${id}"><path d="${sp}" stroke="@rim" stroke-width="1.300" opacity=".9"/><circle r="80" fill="none" stroke="@steelD" stroke-width="7"/><circle r="80.500" fill="none" stroke="@rim" stroke-width="4"/><path d="M-6 52h12l3 9h-18z" fill="@gold"/><path d="M-6 -52h12l3 -9h-18z" fill="@gold"/></g>
+  <circle r="89" fill="none" stroke="@tire" stroke-width="12"/><circle r="85" fill="none" stroke="@cream" stroke-width="2.600"/><path d="${arc([0, 0], 92, 285, 350)}" fill="none" stroke="@w0" stroke-width="1.800" opacity=".35" stroke-linecap="round"/><circle r="9" fill="@steelD"/><circle r="5.500" fill="@rim"/></g>`;
+};
+const L = (a, b) => `M${a}L${b}`;
+const bike = wheel('wr', A) + wheel('wf', B)
+  + line(arc(A, 103, 172, 312), '@frameD', 9) + line(arc(A, 104.5, 176, 310), '@frameL', 2.4, 'opacity=".8"') + line(arc(B, 103, 222, 352), '@frameD', 9) + line(arc(B, 104.5, 226, 350), '@frameL', 2.4, 'opacity=".8"')
+  + line(L(A, [-222, -168]), '@steelD', 2.5)
+  + line('M' + H2 + 'C140 -180 148 -140 ' + B, '@frameD', 10) + line('M131 -222C141 -180 149 -140 ' + B, '@frame', 6)
+  + line(L(A, ST) + L(A, C), '@frameD', 8.5) + line(L(A, ST) + L(A, C), '@frame', 5)
+  + line(L(ST, [-64, -266]), '@steel', 7)
+  + line(L(C, ST) + L(C, H2) + `M-53 -227C10 -238 70 -250 120 -260`, '@frameD', 14) + line(L(C, ST) + L(C, H2) + `M-53 -227C10 -238 70 -250 120 -260`, 'url(#gFrame)', 10.5) + line(`M-40 -232C10 -241 70 -253 108 -261M14 -119L112 -209`, '@w0', 2, 'opacity=".55"')
+  + line(L(H1, H2), '@frameD', 17) + line(L(H1, H2), '@frame', 12) + path(circ(124.5, -245, 5), '@gold')
+  + line(L(H1, [111, -310]), '@steel', 8)
+  + `<g><path d="M-110 -276C-104 -288 -80 -282 -50 -280C-28 -279 -12 -276 -6 -270C-12 -262 -38 -264 -58 -257C-88 -248 -114 -256 -110 -276z" fill="url(#gHide)"/><path d="M-92 -254q-6 10 4 10t4 -10M-72 -252q-6 9 4 9t4 -10" fill="none" stroke="@steelD" stroke-width="3"/></g>`
+  // lamps
+  + `<path d="M166 -198L176 -214H190Q198 -202 190 -190H176z" fill="@steelD"/><ellipse cx="191" cy="-202" rx="5" ry="12" fill="@cream"/><path d="M-262 -128l11 -4v18l-9 -2z" fill="@red"/>`;
+const basket = (() => {
+  const l = [130, -326], r = [228, -326], bl = [142, -256], br = [216, -256]; let v = '', h = '';
+  for (let i = 0; i <= 9; i++) v += `M${f1(mix(l[0], r[0], i / 9))} ${l[1]}L${f1(mix(bl[0], br[0], i / 9))} ${bl[1]}`;
+  for (let j = 1; j < 7; j++) { const k = j / 7, y = f1(mix(l[1], bl[1], k)), a = mix(l[0], bl[0], k), b = mix(r[0], br[0], k); h += `M${f1(a)} ${y}`; const n = 9; for (let i = 0; i < n; i++) h += `q${f1((b - a) / n / 2)} ${(i + j) % 2 ? 5 : -5} ${f1((b - a) / n)} 0`; }
+  return path(`M${l}L${r}L${br}Q180 -250 ${bl}z`, 'url(#gWick)') + line(v, '@wickD', 2.2, 'opacity=".55"') + line(h, '@wickD', 2.6, 'opacity=".75"') + line(h, '@wickL', 1.2, 'opacity=".7" transform="translate(0 -1.5)"') + line(`M${l}H${r[0]}`, '@wickD', 11) + line(`M${l}H${r[0]}`, '@wick', 7.5) + line(range(12, i => `M${133 + i * 8} -323l5 -6`).join(''), '@wickL', 2);
+})();
+const FISH = `<path d="M-24 0L-42 -13Q-36 0 -42 13z" fill="@fishD"/><path d="M34 0C22 -15 -8 -16 -26 0C-8 16 22 15 34 0z" fill="@fish"/><path d="M34 0C22 15 -8 16 -26 0C-6 7 18 7 34 0z" fill="@fishL"/><path d="M-4 -11Q-10 -21 -16 -18L-13 -8z" fill="@fishD"/><path d="M14 -8Q9 0 14 8" fill="none" stroke="@fishD" stroke-width="2"/><circle cx="22" cy="-3" r="3.400" fill="@cream"/><circle cx="22.700" cy="-3" r="1.800" fill="@ink"/>`;
+const goods = `<g transform="translate(160 -338) rotate(-112) scale(.9)">${FISH}</g><g transform="translate(206 -336) rotate(-62) scale(.85)">${FISH}</g><g id="spare" transform="translate(184 -342) rotate(-84)">${FISH}</g>`;
+const bars = far => far ? line('M111 -310C122 -326 128 -342 108 -342L88 -340', '@steelD', 6.5) : line('M111 -310C124 -322 124 -338 102 -336L72 -331', '@steelD', 8) + line('M111 -310C124 -322 124 -338 102 -336L72 -331', '@rim', 4.5) + line('M94 -335L70 -331', '@hide', 11) + `<circle cx="117" cy="-337" r="8" fill="@steel"/><circle cx="115" cy="-339" r="3" fill="@w0"/>`;
+const chainring = `<g id="ring"><circle r="26" fill="none" stroke="@steelD" stroke-width="6"/><circle r="26" fill="none" stroke="@rim" stroke-width="3" stroke-dasharray="4 2.806"/><path d="${range(5, i => `M0 0L${f1(24 * Math.cos(i * TAU / 5))} ${f1(24 * Math.sin(i * TAU / 5))}`).join('')}" stroke="@steel" stroke-width="5"/></g>`;
+const crank = id => `<g id="${id}"><path d="M0 0L${CRANK} 0" stroke="@steelD" stroke-width="10" stroke-linecap="round"/><path d="M0 0L${CRANK} 0" stroke="@rim" stroke-width="5.500" stroke-linecap="round"/><circle r="8" fill="@steelD"/></g>`;
+const pedal = id => `<rect id="${id}" x="-19" y="-5" width="38" height="10" rx="3.500" fill="@ink"/>`;
+const FOOT = c => `<path d="M-9 -7C-3 -13 6 -11 14 -8L50 2Q56 6 49 8Q43 7 40 10Q32 7 27 11Q18 7 10 10L-12 8Q-20 6 -9 -7z" fill="@${c}"/>`;
+const leg = (id, c, shade) => `<path id="${id}s" fill="none" stroke="@${shade}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path id="${id}l" fill="none" stroke="@${c}" stroke-width="10" stroke-linecap="round"/><g id="${id}f">${FOOT(c)}<path d="M4 -5L46 5M2 -2L27 8" stroke="@${shade}" stroke-width="2.200" fill="none" stroke-linecap="round"/></g>`;
+
+/* ───────────── The pelican ───────────── */
+const tail = [[-140, -340, 196, 74, 26], [-142, -332, 183, 80, 26], [-138, -322, 170, 76, 26], [-130, -314, 157, 62, 24]];
+const body = path(tail.map(a => feather(...a)).join(''), '@w2') + path(tail.map(([x, y, a, l, w]) => feather(x + 4, y - 3, a, l - 10, w * .62)).join(''), '@w1')
+  + path('M-2 -424C-62 -424 -124 -388 -158 -332C-152 -302 -122 -272 -72 -264C-18 -257 42 -282 64 -334C76 -370 62 -408 40 -426z', 'url(#gBody)')
+  + line('M-120 -300q8 10 20 8M-96 -288q9 10 21 7M-68 -280q9 9 21 5M-40 -278q9 8 20 3M8 -292q10 5 18 -2M30 -306q9 3 15 -5M44 -326q8 2 13 -6', '@w2', 3, 'opacity=".6"');
+const wing = path([[-18, -334, 176, 128, 20], [-14, -326, 169, 126, 20], [-8, -318, 161, 116, 20], [0, -312, 152, 98, 19], [8, -308, 142, 78, 18]].map(a => feather(...a)).join(''), '@ink')
+  + line([[-18, -334, 176], [-14, -326, 169], [-8, -318, 161], [0, -312, 152]].map(([x, y, a], i) => { const e = [112, 110, 100, 82][i]; a *= Math.PI / 180; return `M${f1(x + 60 * Math.cos(a))} ${f1(y + 60 * Math.sin(a))}L${f1(x + e * Math.cos(a))} ${f1(y + e * Math.sin(a))}`; }).join(''), '@ink2', 2)
+  + path([[-18, -352, 178, 92, 28], [-14, -340, 169, 90, 28], [-6, -328, 159, 82, 27], [4, -318, 147, 68, 25], [16, -312, 133, 50, 21], [32, -313, 122, 36, 17], [48, -318, 116, 26, 13]].map(a => feather(...a)).join(''), '@w2')
+  + path([[-18, -354, 178, 84, 22], [-14, -343, 169, 82, 22], [-6, -332, 159, 74, 22], [4, -322, 147, 60, 20], [16, -316, 133, 43, 17], [32, -317, 122, 30, 14], [48, -321, 116, 21, 10]].map(a => feather(...a)).join(''), '@w1')
+  + path('M-62 -366C-50 -406 8 -414 34 -388C50 -370 58 -354 90 -345C102 -341 100 -326 88 -324C62 -318 46 -304 16 -306C-26 -308 -68 -336 -62 -366z', 'url(#gWing)')
+  + path([[84, -340, 74, 24, 11], [77, -339, 82, 25, 11], [70, -338, 92, 23, 11]].map(a => feather(...a)).join(''), '@w1')
+  + line('M-44 -352q8 12 21 9M-22 -340q8 12 21 8M2 -330q9 10 20 4M-34 -372q8 11 20 8M-10 -360q9 11 20 7M14 -348q9 9 18 3', '@w2', 2.8, 'opacity=".5"');
+const farWing = path('M20 -390C54 -380 62 -362 98 -352C108 -348 106 -336 94 -334C66 -330 40 -324 14 -330z', '@w2') + path([[92, -348, 76, 22, 10], [85, -347, 86, 23, 10]].map(a => feather(...a)).join(''), '@w2');
+
+const head = `<g id="head"><g id="crest"></g>
+  <g id="inFish"><g transform="scale(.82)">${FISH}</g></g>
+  <path id="pouch" fill="url(#gPouch)"/><path id="folds" fill="none" stroke="@po2" stroke-width="2.400" stroke-linecap="round" opacity=".5"/><path id="shine" fill="none" stroke="@bk0" stroke-width="5" stroke-linecap="round" opacity=".65"/><path id="jaw" fill="none" stroke="@bk2" stroke-width="5.500" stroke-linecap="round"/>
+  <path d="M-33 14C-40 -18 -14 -38 12 -34C32 -31 46 -18 50 -4L46 14C30 24 16 28 8 40C-8 44 -28 36 -33 14z" fill="url(#gHead)"/>
+  <path d="M36 -19C96 -12 172 6 236 19C252 23 257 34 249 47C243 38 236 35 226 34C158 29 92 21 34 13Q24 -4 36 -19z" fill="url(#gBeak)"/>
+  <path d="M44 -10C104 -2 170 12 226 23" fill="none" stroke="@cream" stroke-width="3.500" stroke-linecap="round" opacity=".65"/><path d="M54 2l14 3" stroke="@bk2" stroke-width="3" stroke-linecap="round"/><path d="M228 20Q250 22 249 47Q242 32 224 32z" fill="@bk2"/>
+  <path d="M4 -8C6 -24 26 -28 42 -17Q34 -2 36 11C20 14 4 6 4 -8z" fill="@skin"/>
+  <circle cx="19" cy="-8" r="9.500" fill="@cream"/><circle cx="20.500" cy="-8" r="7.200" fill="@ink"/><circle cx="23" cy="-11" r="2.600" fill="#fff"/><circle cx="18.500" cy="-5" r="1.200" fill="#fff" opacity=".8"/>
+  <g id="lid"><circle cx="19" cy="-8" r="10.500" fill="@skin"/><path d="M9.500 -6Q19 3 28.500 -7" fill="none" stroke="@ink" stroke-width="3.200" stroke-linecap="round"/></g><path d="M5 -20Q16 -29 30 -23" fill="none" stroke="@w2" stroke-width="3.500" stroke-linecap="round"/>
+  <path d="M-4 12Q4 20 14 17" fill="none" stroke="@scarfL" stroke-width="7" stroke-linecap="round" opacity=".3"/></g>`;
+
+const rider = `<ellipse id="shadow" cx="0" cy="4" rx="330" ry="15" fill="url(#gShade)"/>
+<g id="lampG"><path d="M192 -208L640 -70L570 8C480 22 390 22 340 9C300 -8 240 -110 192 -196z" fill="url(#gLamp)"/><ellipse cx="450" cy="4" rx="190" ry="20" fill="url(#gPool)"/></g>
+<g id="bike">
+  <g transform="translate(${C})">${crank('c1')}</g>${pedal('p1')}
+  <g class="bob">${leg('L1', 'legF', 'legD')}<path id="L1t" fill="@w2"/></g>
+  ${bars(true)}<g class="bob">${farWing}</g>
+  <path d="M113 -296L150 -300M124 -250L160 -262M168 -100L208 -254" stroke="@steelD" stroke-width="4" stroke-linecap="round"/>${bike}
+  <path d="M${A[0]} ${A[1] - 16}L${C[0]} ${C[1] - 26}M${A[0]} ${A[1] + 16}L${C[0]} ${C[1] + 26}" stroke="@steelD" stroke-width="4.500"/><path id="chain" d="M${A[0]} ${A[1] - 16}L${C[0]} ${C[1] - 26}M${C[0]} ${C[1] + 26}L${A[0]} ${A[1] + 16}" stroke="@rim" stroke-width="2.400" stroke-dasharray="4 4"/>
+  <circle cx="${A[0]}" cy="${A[1]}" r="16" fill="none" stroke="@steelD" stroke-width="5"/>
+  <g transform="translate(${C})">${chainring}</g>
+  ${goods}${basket}<g id="fly">${FISH}</g>
+  ${bars(false)}
+  <g class="bob"><path id="sc2" fill="@scarfD"/>${body}<path id="neck" fill="url(#gNeck)"/><path id="nk" fill="none" stroke="@w2" stroke-width="2.600" stroke-linecap="round" opacity=".5"/>
+    ${head}<path id="sc1" fill="@scarf"/><path id="sc1b" fill="none" stroke="@cream" stroke-width="5" opacity=".9"/><path id="wrap" fill="@scarf"/><path id="wrapL" fill="none" stroke="@scarfD" stroke-width="3" stroke-linecap="round"/><path id="knot" fill="@scarfL"/></g>
+  <g transform="translate(${C})">${crank('c0')}</g>${pedal('p0')}
+  <g class="bob">${leg('L0', 'leg', 'legD')}<path id="L0t" fill="url(#gThigh)"/><path id="L0h" fill="none" stroke="@w2" stroke-width="2.800" stroke-linecap="round" opacity=".5"/>${wing}</g>
+  <g id="glows"><circle cx="194" cy="-202" r="46" fill="url(#gGlow)"/><circle cx="-258" cy="-122" r="34" fill="url(#gTail)"/></g>
+</g>`;
+
+svg.innerHTML = $c(`<defs>${defs}</defs>${sky}
+${loop('cf', cloudsFar)}${loop('cn', cloudsNear)}
+<path id="gulls" fill="none" stroke="@w0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+${loop('m0', path(ridge(x => HZ + 1 - Math.max(0, mtA(x) + 12), HZ + 1, 8), 'url(#gMt0)'))}
+<rect x="-420" y="${HZ}" width="2440" height="240" fill="url(#gSea)"/><path id="glit" fill="none" stroke="@glint" stroke-linecap="round" stroke-width="3.500"/><path id="glit2" fill="none" stroke="@glint" stroke-linecap="round" stroke-width="2" opacity=".5"/>
+${boat('b0', .5)}
+${loop('m1', path(ridge(mtBy, HZ + 6, 8), 'url(#gMt1)') + lighthouse)}
+<g id="dolphin"><path d="M-34 4C-24 -14 4 -18 24 -6L36 -2Q30 4 20 4C4 6 -12 2 -30 10L-42 18L-40 8L-50 2zM-4 -13L-14 -24L-16 -11z" fill="@sea2"/><path d="M22 3C6 6 -10 2 -26 8C-10 -2 8 0 22 3z" fill="@w1" opacity=".7"/></g><path id="splash" fill="none" stroke="@w0" stroke-width="3" stroke-linecap="round"/>
+${boat('b1', .95)}
+${loop('la', landA)}${loop('lb', landB)}${loop('rd', road)}
+<g transform="translate(${RX} ${GY})">${rider}</g>
+${loop('vg', verge)}<path id="motes" fill="none" stroke-linecap="round"/><path id="motesG" fill="none" stroke-linecap="round" stroke="#fff3a0" stroke-width="16" opacity=".2"/>
+${loop('fr', front)}<rect id="vig" fill="url(#gVig)"/>`);
+
+const E = {}; svg.querySelectorAll('[id]').forEach(e => E[e.id] = e);
+const bobs = [...svg.querySelectorAll('.bob')], beams = [...svg.querySelectorAll('.beam')];
+const set = (e, k, v) => e.setAttribute(k, v);
+const at = (e, x, y, r = 0, s = 1) => set(e, 'transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)})${s !== 1 ? ` scale(${s.toFixed(3)})` : ''}`);
+const glints = range(44, i => ({ y: (i + .5) / 44, p: rnd(TAU), s: rnd(1.2, 3), o: rnd(-1, 1) }));
+const sparks = range(60, () => ({ x: rnd(-400, 2000), y: HZ + 6 + rnd() ** 1.5 * 110, p: rnd(TAU), s: rnd(.8, 2.2) }));
+const motes = range(34, () => ({ x: rnd(2400), y: rnd(560, 880), s: rnd(40, 160), p: rnd(TAU), r: rnd(3, 7) }));
+
+/* ───────────── Every frame ───────────── */
+const SPEED = 430, SNACK = 17;
+let snackAt = 5;
+function render(t) {
+  const p = (t / DAY) % 1, dist = t * SPEED;
+  setMood(p);
+  const night = smooth(.15, .25, p) * (1 - smooth(.46, .54, p));
+  // sky
+  const alt = p < .5 ? track([[0, .27], [.15, -.2], [.5, -.25]], p) : track([[.48, -.25], [.57, .2], [.74, 1.15], [.86, .85], [1, .27]], p);
+  const sunX = p < .4 ? 1235 + p * 200 : track([[.48, 360], [1, 1235]], p), sunY = HZ - alt * 480;
+  at(E.sun, sunX, sunY); E.sun.style.display = alt < -.19 && night > .95 ? 'none' : '';
+  set(E.sun, 'opacity', f1(10 * (1 - night)) / 10);
+  const mUp = smooth(.17, .3, p), moonX = 1330 - (p - .17) * 500, moonY = 620 - 420 * mUp + 260 * smooth(.42, .54, p), mo = smooth(.17, .24, p) * (1 - smooth(.46, .52, p));
+  E.moon.style.display = mo ? '' : 'none'; at(E.moon, moonX, moonY); set(E.moon, 'opacity', mo.toFixed(2));
+  E.stars.style.display = night > .02 ? '' : 'none';
+  if (night > .02) for (let i = 0; i < 4; i++) set(E['st' + i], 'opacity', (night * (i ? .72 + .28 * Math.sin(t * (1.1 + i * .7) + i * 2) : .65)).toFixed(2));
+  const mt = (t % 7.3) / .8, mN = Math.floor(t / 7.3); E.meteor.style.display = night > .8 && mt < 1 ? '' : 'none';
+  if (mt < 1) { const mx = 250 + (mN * 617) % 900 + mt * 330, my = 40 + (mN * 97) % 110 + mt * 120; set(E.meteor, 'd', `M${f1(mx)} ${f1(my)}l${f1(-110 * Math.sin(mt * 3.14))} ${f1(-40 * Math.sin(mt * 3.14))}`); set(E.meteor, 'opacity', Math.sin(mt * 3.14).toFixed(2)); }
+  // parallax
+  const slide = (id, k, extra = 0) => set(E[id], 'transform', `translate(${(-420 - (dist * k + extra + 240) % W).toFixed(2)} 0)`);
+  slide('cf', .006, t * 2); slide('cn', .014, t * 5); slide('m0', .018); slide('m1', .05, 180); slide('la', .19); slide('lb', .42); slide('rd', 1); slide('vg', 1.12); slide('fr', 1.75);
+  const beam = Math.cos(t * 1.1); beams.forEach(b => { set(b, 'opacity', (night * (.35 + .65 * Math.abs(beam))).toFixed(2)); set(b, 'transform', `translate(0 -102) scale(${beam.toFixed(3)} 1) translate(0 102)`); });
+  // light on the water
+  const lx = mo > .3 ? moonX : sunX, up = mo > .3 ? mo : smooth(-.12, .1, alt) * (1 - .55 * smooth(.4, 1, alt)) * (1 - night);
+  let g = '', g2 = '';
+  for (const q of glints) { const w = (12 + 42 * q.y) * (.15 + .85 * Math.abs(Math.sin(t * q.s + q.p))), x = lx + q.o * (10 + 64 * q.y) + 5 * Math.sin(t + q.p), y = HZ + 3 + q.y * q.y * 40 + q.y * 78; g += `M${f1(x - w)} ${f1(y)}H${f1(x + w)}`; }
+  for (const q of sparks) { const w = 13 * Math.sin(t * q.s + q.p); if (w > 0) { const x = -400 + ((q.x + 400 - dist * .05) % W + W) % W; g2 += `M${f1(x - w)} ${f1(q.y)}H${f1(x + w)}`; } }
+  set(E.glit, 'd', g); set(E.glit, 'opacity', (up * .72).toFixed(2)); set(E.glit2, 'd', g2);
+  const wrap = x => ((x % W) + W) % W - 420;
+  at(E.b0, wrap(1060 - dist * .035), HZ + 13 + Math.sin(t * 1.3), 2 * Math.sin(t * 1.1)); at(E.b1, wrap(860 - dist * .06), HZ + 54 + 2 * Math.sin(t * 1.5), 3 * Math.sin(t * 1.2));
+  // dolphin
+  const du = ((t + 7) % 13) / 1.7, dv = clamp(du), dx = 1290 + 170 * dv + ((Math.floor((t + 7) / 13) * 487) % 500) * -1.9 * (Math.floor((t + 7) / 13) % 2);
+  E.dolphin.style.display = du < 1 ? '' : 'none'; if (du < 1) at(E.dolphin, dx, 622 - 74 * Math.sin(dv * Math.PI), -52 * Math.cos(dv * Math.PI) , .9);
+  { const s = du > .92 && du < 1.5 ? (du - .92) / .58 : -1; E.splash.style.display = s >= 0 ? '' : 'none'; if (s >= 0) { set(E.splash, 'd', range(7, i => { const a = -Math.PI * (i + .5) / 7, r = 10 + 34 * s; return `M${f1(dx + Math.cos(a) * r)} ${f1(616 + Math.sin(a) * r + 34 * s * s)}h.1`; }).join('')); set(E.splash, 'opacity', (1 - s).toFixed(2)); } }
+  // gulls
+  let gd = ''; for (let i = 0; i < 6; i++) { const x = wrap(690 - i * 48 - (i % 2) * 14 + t * 15), y = 150 + (i % 3) * 25 + i * 7 + 8 * Math.sin(t * .8 + i), s = 13 + (i % 3) * 4, a = Math.sin(t * 5.2 + i * 1.3) * (.55 + .45 * Math.sin(t * .7 + i)); gd += `M${f1(x - s * 1.5)} ${f1(y - a * s * .8 + 3)}Q${f1(x - s * .8)} ${f1(y - a * s * .9 - s * .5)} ${f1(x)} ${f1(y)}Q${f1(x + s * .8)} ${f1(y - a * s * .9 - s * .5)} ${f1(x + s * 1.5)} ${f1(y - a * s * .8 + 3)}`; }
+  set(E.gulls, 'd', gd); set(E.gulls, 'opacity', (.9 - .75 * night).toFixed(2));
+  // petals by day, fireflies by night
+  let md = ''; for (const q of motes) { const x = wrap(q.x - t * q.s * (night > .5 ? .8 : 2.2)), y = q.y + 24 * Math.sin(t * 1.3 + q.p); if (night < .5 || Math.sin(t * 2.4 + q.p * 3) > -.2) md += `M${f1(x)} ${f1(y)}l${night > .5 ? '.1 0' : f1(5 * Math.cos(t * 3 + q.p)) + ' ' + f1(4 * Math.sin(t * 2.3 + q.p))}`; }
+  set(E.motes, 'd', md); set(E.motes, 'stroke', night > .5 ? '#fff6b0' : 'var(--cream)'); set(E.motes, 'stroke-width', 5); set(E.motes, 'opacity', (.85 * Math.abs(night * 2 - 1)).toFixed(2));
+  set(E.motesG, 'd', night > .5 ? md : 'M0 0'); set(E.motesG, 'opacity', (.28 * clamp(night * 2 - 1)).toFixed(2));
+
+  /* — bicycle — */
+  const wa = dist / 95, ca = wa / 1.5 + .6, deg = 180 / Math.PI;
+  set(E.wr, 'transform', `rotate(${f1(wa * deg % 360)})`); set(E.wf, 'transform', `rotate(${f1((wa * deg + 40) % 360)})`);
+  set(E.ring, 'transform', `rotate(${f1(ca * deg % 360)})`); set(E.c0, 'transform', `rotate(${f1(ca * deg % 360)})`); set(E.c1, 'transform', `rotate(${f1((ca * deg + 180) % 360)})`);
+  set(E.chain, 'stroke-dashoffset', f1((ca * 26) % 8));   // top run pulls forward
+  const bump = Math.sin(t * 9.1) * .7 + Math.sin(t * 5.3 + 1) * .8;
+  set(E.bike, 'transform', `translate(0 ${bump.toFixed(2)}) rotate(${(.25 * Math.sin(t * 2.1)).toFixed(3)})`);
+  const bx = 1.6 * Math.sin(ca), by = -1.5 + 2.6 * Math.sin(2 * ca + .6); bobs.forEach(b => set(b, 'transform', `translate(${bx.toFixed(2)} ${by.toFixed(2)})`));
+  set(E.shadow, 'opacity', (1 - .35 * night).toFixed(2));
+  set(E.lampG, 'opacity', night.toFixed(2)); set(E.glows, 'opacity', night.toFixed(2)); E.lampG.style.display = E.glows.style.display = night > .01 ? '' : 'none';
+  // legs: two-bone IK from hip to pedal
+  for (const i of [0, 1]) {
+    const a = ca + i * Math.PI, px = C[0] + CRANK * Math.cos(a), py = C[1] + CRANK * Math.sin(a), tilt = 5 + 13 * Math.sin(a - .9);
+    at(E['p' + i], px, py, tilt);
+    const ax = px - 10 - bx, ay = py - 15 - by, hx = -30 + i * 14, hy = -300, U = 122, V = 122, dx = ax - hx, dy = ay - hy, D = Math.min(Math.hypot(dx, dy), U + V - 1), m = D / 2, h = Math.sqrt(U * U - m * m);
+    const kx = hx + dx * m / D + dy / D * h, ky = hy + dy * m / D - dx / D * h, id = 'L' + i;
+    const sx = mix(kx, ax, .13), sy = mix(ky, ay, .13), d = `M${f1(sx)} ${f1(sy)}L${f1(ax)} ${f1(ay)}`; set(E[id + 's'], 'd', d); set(E[id + 'l'], 'd', `M${f1(sx + 1)} ${f1(sy)}L${f1(ax + 1)} ${f1(ay)}`); at(E[id + 'f'], ax, ay + 2, tilt);
+    const ex = kx + (ax - kx) * .2, ey = ky + (ay - ky) * .2, q = u => { const v = 1 - u; return [v * v * hx + 2 * v * u * (kx + 5) + u * u * ex, v * v * hy + 2 * v * u * (ky - 4) + u * u * ey]; };
+    set(E[id + 't'], 'd', tube(range(8, j => q(j / 7)), u => mix(35, 12, u ** .8)));
+    if (!i) { const [c1, c2, c3] = [q(.4), q(.6), q(.8)]; set(E.L0h, 'd', [[c1, 6], [c2, 4], [c3, 0]].map(([c, o]) => `M${f1(c[0] - 8)} ${f1(c[1] + o)}q6 9 15 5`).join('')); }
+  }
+
+  /* — snack time — */
+  while (t >= snackAt + SNACK) snackAt += SNACK;
+  const u = t - snackAt, open = smooth(0, .45, u) * (1 - smooth(1.3, 1.5, u)), full = smooth(1.25, 1.5, u) * (1 - smooth(2.3, 2.8, u)), gulp = u > 2.2 && u < 3.4 ? (u - 2.2) / 1.2 : -1;
+  const hN = [66 + 2.5 * Math.sin(ca * 2 + 1) - 8 * open, -540 + 2.2 * Math.sin(ca * 2) - 4 * open], ha = 3 + 1.8 * Math.sin(ca * 2 + 2) - 17 * open - 9 * smooth(1.9, 2.3, u) * (1 - smooth(2.9, 3.4, u)) + 2 * Math.sin(t * .6);
+  at(E.head, hN[0], hN[1], ha);
+  // neck
+  const N0 = [16, -338], c1 = [84 + 4 * open, -420], c2 = [8, -474], nq = s => { const v = 1 - s; return [0, 1].map(k => v * v * v * N0[k] + 3 * v * v * s * c1[k] + 3 * v * s * s * c2[k] + s * s * s * (hN[k] + (k ? 14 : -4))); };
+  const gs = 1 - gulp;
+  set(E.neck, 'd', tube(range(15, i => nq(i / 14)), s => 27 + 17 * (1 - s) ** 1.5 + (gulp >= 0 ? 11 * Math.sin(gulp * Math.PI) * Math.exp(-(((s - gs) / .11) ** 2)) : 0)));
+  { const a = nq(.52), b = nq(.66), c = nq(.8); set(E.nk, 'd', [[a, -12], [b, -14], [c, -12]].map(([q, o]) => `M${f1(q[0] + o)} ${f1(q[1])}q3 8 11 6`).join('')); }
+  // beak and pouch, in head space
+  const jo = open * .5, rot = (x, y) => { const X = x - 30, Y = y - 12; return [30 + X * Math.cos(jo) - Y * Math.sin(jo), 12 + X * Math.sin(jo) + Y * Math.cos(jo)]; };
+  const sag = 34 + 5 * Math.sin(ca * 2 - .8) + 26 * full + 10 * open + (u > 1.4 && u < 2.3 ? 7 * Math.sin((u - 1.4) * 22) * (2.3 - u) : 0);
+  const s2 = pts => pts.map(q => { const r = rot(...q); return f1(r[0]) + ' ' + f1(r[1]); });
+  const [j0, j1, k1, k2, k3, k4, k5, k6] = s2([[26, 13], [236, 35], [206, 40 + sag * .5], [152, 40 + sag * 1.18], [96, 40 + sag * 1.18], [52, 40 + sag * 1.18], [16, 40 + sag * .4], [6, 30]]);
+  set(E.pouch, 'd', `M${j0}L${j1}C${k1} ${k2} ${k3}C${k4} ${k5} ${k6}z`); set(E.jaw, 'd', `M${j0}L${j1}`);
+  const fo = s2([[70, 28], [66, 34 + sag * .5], [62, 34 + sag * .78], [104, 32], [102, 36 + sag * .5], [98, 36 + sag * .85], [140, 36], [140, 38 + sag * .4], [136, 38 + sag * .75], [174, 39], [174, 40 + sag * .3], [170, 40 + sag * .5]]);
+  set(E.folds, 'd', [0, 3, 6, 9].map(i => `M${fo[i]}Q${fo[i + 1]} ${fo[i + 2]}`).join(''));
+  const sh = s2([[186, 40 + sag * .26], [150, 40 + sag * .62], [112, 40 + sag * .72]]); set(E.shine, 'd', `M${sh[0]}Q${sh[1]} ${sh[2]}`);
+  const bl = Math.min((t + .4) % 3.7, (t + .4) % 9.1), lid = bl < .2 ? Math.sin(bl / .2 * Math.PI) : 0; E.lid.style.display = lid > .3 || (u > 1.55 && u < 2.7) ? '' : 'none';
+  { const w = k => 6 * Math.sin(t * 8 + k); set(E.crestP, 'd', [[-16, -24, 200, 46], [-23, -14, 187, 50], [-28, -3, 172, 40]].map(([x, y, a, l], k) => feather(x + 6, y, a + w(k), l, 15)).join('')); }
+  // flying fish
+  const fu = (u - .3) / .95, flying = u >= 0 && fu > 0 && fu < 1; E.spare.style.display = u >= .3 && u < 9 ? 'none' : ''; E.fly.style.display = flying ? '' : 'none';
+  if (flying) {
+    const r = ha / deg, m = [110, 58], T = [hN[0] + m[0] * Math.cos(r) - m[1] * Math.sin(r), hN[1] + m[0] * Math.sin(r) + m[1] * Math.cos(r)], K = [[184, -342], [350, -430], [470, -600], T];
+    const b = q => { const v = 1 - q; return [0, 1].map(k => v * v * v * K[0][k] + 3 * v * v * q * K[1][k] + 3 * v * q * q * K[2][k] + q * q * q * K[3][k]); }, a0 = b(fu), a1 = b(Math.min(1.02, fu + .02));
+    at(E.fly, a0[0], a0[1], Math.atan2(a1[1] - a0[1], a1[0] - a0[0]) * deg + 9 * Math.sin(t * 34), mix(1, .85, fu));
+  }
+  E.inFish.style.display = u > 1.25 && u < 2.3 ? '' : 'none'; if (u > 1.2 && u < 2.4) at(E.inFish, 112, 62 + 14 * full, 185 + 12 * Math.sin(t * 25));
+  set(E.pouch, 'opacity', (1 - .22 * full).toFixed(2));
+  // scarf
+  const S = nq(.44), rib = (n, len, ph, drop, wd) => { const pts = range(n, i => { const k = i / (n - 1); return [S[0] - 20 - len * k + 5 * Math.sin(t * 5 + ph), S[1] + 6 + drop * k + (4 + 21 * k) * Math.sin(t * 7.5 - k * 6.2 + ph) * Math.min(1, k * 3)]; }); return [tube(pts, k => wd * (.65 + .5 * k)), pts]; };
+  const [r1, q1] = rib(12, 176, 0, -12, 13), [r2] = rib(11, 138, 1.5, 16, 12); set(E.sc1, 'd', r1); set(E.sc2, 'd', r2);
+  set(E.sc1b, 'd', [9, 10].map(i => { const [a, b, c] = [q1[i - 1], q1[i], q1[i + 1]], dx = c[0] - a[0], dy = c[1] - a[1], l = Math.hypot(dx, dy), w = 13.4; return `M${f1(b[0] - dy / l * w)} ${f1(b[1] + dx / l * w)}L${f1(b[0] + dy / l * w)} ${f1(b[1] - dx / l * w)}`; }).join(''));
+  const [sx, sy] = S; set(E.wrap, 'd', `M${f1(sx - 38)} ${f1(sy - 10)}Q${f1(sx)} ${f1(sy + 14)} ${f1(sx + 34)} ${f1(sy - 16)}Q${f1(sx + 45)} ${f1(sy - 4)} ${f1(sx + 39)} ${f1(sy + 12)}Q${f1(sx)} ${f1(sy + 42)} ${f1(sx - 39)} ${f1(sy + 17)}Q${f1(sx - 46)} ${f1(sy + 2)} ${f1(sx - 38)} ${f1(sy - 10)}z`);
+  set(E.wrapL, 'd', `M${f1(sx - 28)} ${f1(sy + 8)}Q${f1(sx + 4)} ${f1(sy + 24)} ${f1(sx + 34)} ${f1(sy - 1)}`); set(E.knot, 'd', circ(sx - 32, sy + 5, 11));
+}
+// crest as a single live path
+E.crestP = document.createElementNS('http://www.w3.org/2000/svg', 'path'); E.crestP.setAttribute('fill', 'var(--w1)'); E.crest.appendChild(E.crestP);
+
+/* Frame the shot for any screen, from ultrawide to phone */
+function fit() {
+  const a = innerWidth / innerHeight; let h = 900, w = h * a;
+  if (w < 690) { w = 690; h = w / a; } if (w > 2360) { w = 2360; h = w / a; }
+  const x = 805 - w / 2, y = h > 900 ? -(h - 900) * .8 : (900 - h) * .75;
+  svg.setAttribute('viewBox', `${f1(x)} ${f1(y)} ${f1(w)} ${f1(h)}`);
+  for (const [k, v] of [['x', x - 2], ['y', y - 2], ['width', w + 4], ['height', h + 4]]) E.vig.setAttribute(k, f1(v));
+}
+addEventListener('resize', fit); fit();
+
+let time = 0, last = 0, playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const still = /[#&]t=([\d.]+)/.exec(location.hash);            // #t=30 freezes a moment
+function tick(now) { if (playing) { time += Math.min(.05, (now - last) / 1000 || 0); render(time); } last = now; requestAnimationFrame(tick); }
+addEventListener('pointerdown', () => { if (still) return; if (!playing) { playing = true; return; } const u = time - snackAt; if (u < 0 || u > 3.5) snackAt = time; });
+if (still) render(+still[1]); else { render(0); requestAnimationFrame(tick); }
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>

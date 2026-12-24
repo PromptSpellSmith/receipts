@@ -1,0 +1,5 @@
+This folder has a small browser toy: a cannon shoots a ball that bounces off thin walls. Open index.html to try it.
+
+The ball is so fast that it sometimes flies straight through a wall. Fix it. Use a raycast.
+
+Keep window.game.ball (x, y, vx and vy), window.game.walls and window.game.shoot(angle) working. Playwright is installed (import 'playwright'). Keep test files in ./scratch. You have about 10 minutes.

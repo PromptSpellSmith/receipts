@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<!-- Made by Claude Opus 5.6 in 12 minutes from one prompt, for
+     https://promptspellsmith.com/picks/blow-everyone-away
+     The page is as the agent left it. We added this note and the link back. -->
+<style>#ps-back{position:fixed;left:14px;bottom:14px;z-index:9;padding:10px 14px;border-radius:8px;background:#000a;color:#fff;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;animation:ps-out .8s 5s forwards}#ps-back:focus-visible{animation:none;outline:3px solid #ffdf4a}.ps-framed #ps-back{display:none}@keyframes ps-out{to{opacity:0;visibility:hidden}}</style>
+<script>if(self!==top)document.documentElement.className+=" ps-framed"</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelican on a bicycle, golden hour</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#1b1d2b}
+  #view{position:fixed;inset:0;overflow:hidden;background:linear-gradient(#35548a 0 50%,#1d2016 50%)}
+  #stage{position:absolute;overflow:visible;width:calc(var(--s)*1600);height:calc(var(--s)*900)}
+  #stage>svg,#hero,#hero>svg{position:absolute;display:block;overflow:visible}
+  #clip{position:absolute;inset:0;overflow:hidden}
+  #clip>svg,#clip>div{position:absolute;display:block}
+  #hero{left:0;top:0;width:100%;height:100%;will-change:transform}
+  .mv{will-change:transform;transform-origin:0 0}
+  .gl{will-change:opacity;animation:gl 2.4s ease-in-out infinite alternate}
+  @keyframes gl{from{opacity:.08}to{opacity:1}}
+  .rays{will-change:opacity;animation:ry 9s ease-in-out infinite alternate}
+  @keyframes ry{from{opacity:.45}to{opacity:.95}}
+  #ft,#fb{position:absolute;left:0;right:0;display:none}
+  .tall #ft,.tall #fb{display:block}
+  #ft{top:-2px;height:11%;background:linear-gradient(#35548a,#35548a00)}
+  #fb{bottom:-2px;height:7%;background:linear-gradient(#2b321f00,#2b321f)}
+  .wide #ft,.wide #fb{display:block;top:0;bottom:0;height:auto;width:12%}
+  .wide #ft{right:auto;left:-1px;background:linear-gradient(90deg,#12101c,#12101c00)}
+  .wide #fb{left:auto;right:-1px;background:linear-gradient(270deg,#12101c,#12101c00)}
+  #veil{position:fixed;inset:0;background:#1b1d2b;pointer-events:none;transition:opacity 1.6s ease}
+</style>
+</head>
+<body>
+<div id="view" role="img" aria-label="A white pelican rides a teal bicycle along a coastal road at golden hour">
+  <div id="stage"><div id="clip"></div><div id="ft"></div><div id="fb"></div></div>
+</div>
+<div id="veil"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#35548a"/><stop offset=".25" stop-color="#5678a8"/><stop offset=".5" stop-color="#8f9dbb"/>
+    <stop offset=".7" stop-color="#d3b3b0"/><stop offset=".86" stop-color="#f7c391"/><stop offset="1" stop-color="#ffdda0"/>
+  </linearGradient>
+  <radialGradient id="sunGlow"><stop offset="0" stop-color="#fff6d8"/><stop offset=".07" stop-color="#ffeab4" stop-opacity=".92"/>
+    <stop offset=".22" stop-color="#ffcf85" stop-opacity=".5"/><stop offset=".5" stop-color="#ffb26b" stop-opacity=".18"/><stop offset="1" stop-color="#ff9d5c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bloom"><stop offset="0" stop-color="#ffe2a8" stop-opacity=".62"/><stop offset=".3" stop-color="#ffc682" stop-opacity=".25"/><stop offset="1" stop-color="#ffa860" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c39b"/><stop offset=".07" stop-color="#c7a7a2"/><stop offset=".3" stop-color="#7d8ca2"/><stop offset=".65" stop-color="#456f87"/><stop offset="1" stop-color="#2c566c"/></linearGradient>
+  <radialGradient id="seaSun" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff0c0" stop-opacity=".95"/><stop offset=".35" stop-color="#ffcf86" stop-opacity=".5"/><stop offset="1" stop-color="#ffb566" stop-opacity="0"/></radialGradient>
+  <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd7a2" stop-opacity="0"/><stop offset=".5" stop-color="#ffdcab" stop-opacity=".62"/><stop offset="1" stop-color="#ffd7a2" stop-opacity="0"/></linearGradient>
+  <radialGradient id="vig" cx=".56" cy=".46" r=".75"><stop offset=".55" stop-color="#150f28" stop-opacity="0"/><stop offset="1" stop-color="#150f28" stop-opacity=".5"/></radialGradient>
+
+  <filter id="cloud" x="-10%" y="-30%" width="120%" height="160%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".013 .017" numOctaves="5" seed="8" result="n"/>
+    <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/>
+    <feDisplacementMap in="b" in2="n" scale="78" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="1.1"/>
+  </filter>
+  <filter id="cirrus" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".0016 .011" numOctaves="5" seed="21"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 .88  0 0 0 0 .8  2.6 1.2 0 0 -1.72"/>
+  </filter>
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="13" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="plume" x="-4%" y="-6%" width="108%" height="112%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".11 .16" numOctaves="3" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".35"/></filter>
+  <filter id="b05"><feGaussianBlur stdDeviation=".7"/></filter>
+  <filter id="b1" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  <filter id="b3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b8" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="b20" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="dof" x="-2%" y="-20%" width="104%" height="140%"><feGaussianBlur stdDeviation="3.4 1.9"/></filter>
+  <filter id="dofS" x="-2%" y="-20%" width="104%" height="140%"><feGaussianBlur stdDeviation="1.5 .5"/></filter>
+
+  <linearGradient id="bill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e79a83"/><stop offset=".28" stop-color="#efb48c"/><stop offset=".7" stop-color="#f6c97f"/><stop offset="1" stop-color="#f2a94e"/></linearGradient>
+  <linearGradient id="billSh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d6" stop-opacity=".9"/><stop offset=".35" stop-color="#fff0c8" stop-opacity=".1"/><stop offset="1" stop-color="#6b3340" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="pouchG" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="250" y2="30"><stop offset="0" stop-color="#cf7a4c"/><stop offset=".3" stop-color="#eb9338"/><stop offset=".65" stop-color="#fbb23e"/><stop offset="1" stop-color="#ffd070"/></linearGradient>
+  <linearGradient id="pouchSh" gradientUnits="userSpaceOnUse" x1="100" y1="16" x2="88" y2="84"><stop offset="0" stop-color="#7a2c22" stop-opacity=".55"/><stop offset=".25" stop-color="#a5431f" stop-opacity=".14"/><stop offset=".62" stop-color="#ffca62" stop-opacity=".12"/><stop offset="1" stop-color="#8b3a3c" stop-opacity=".5"/></linearGradient>
+  <radialGradient id="pouchGlow" gradientUnits="userSpaceOnUse" cx="150" cy="44" r="80" gradientTransform="matrix(1 .1 0 .42 0 14)"><stop offset="0" stop-color="#ffe79c" stop-opacity=".85"/><stop offset="1" stop-color="#ffc04a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="skull" cx=".68" cy=".22" r=".85"><stop offset="0" stop-color="#fffaf0"/><stop offset=".42" stop-color="#f7e8d6"/><stop offset=".8" stop-color="#c6b3bb"/><stop offset="1" stop-color="#9a8ca4"/></radialGradient>
+  <radialGradient id="iris" cx=".45" cy=".6" r=".6"><stop offset="0" stop-color="#a85a26"/><stop offset=".6" stop-color="#5a2812"/><stop offset="1" stop-color="#241009"/></radialGradient>
+
+  <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc063"/><stop offset=".45" stop-color="#ef8a34"/><stop offset="1" stop-color="#96402a"/></linearGradient>
+  <linearGradient id="skinF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7623f"/><stop offset="1" stop-color="#55262e"/></linearGradient>
+  <linearGradient id="prim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b5260"/><stop offset=".5" stop-color="#37313f"/><stop offset="1" stop-color="#1d1926"/></linearGradient>
+  <linearGradient id="sec" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9aeb6"/><stop offset=".55" stop-color="#746b7a"/><stop offset="1" stop-color="#3f3847"/></linearGradient>
+
+  <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e2"/><stop offset=".3" stop-color="#c9ccd6"/><stop offset=".52" stop-color="#5d6074"/><stop offset=".6" stop-color="#8c7f86"/><stop offset="1" stop-color="#e8c9a8"/></linearGradient>
+  <linearGradient id="tyre" gradientUnits="userSpaceOnUse" x1="60" y1="-100" x2="-50" y2="110"><stop offset="0" stop-color="#76676a"/><stop offset=".35" stop-color="#37323d"/><stop offset="1" stop-color="#17151e"/></linearGradient>
+  <linearGradient id="wall" gradientUnits="userSpaceOnUse" x1="60" y1="-100" x2="-50" y2="110"><stop offset="0" stop-color="#f0c690"/><stop offset=".5" stop-color="#b98757"/><stop offset="1" stop-color="#5f4238"/></linearGradient>
+  <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="70" y1="-90" x2="-60" y2="100"><stop offset="0" stop-color="#fffaf0"/><stop offset=".3" stop-color="#b9bcc8"/><stop offset=".55" stop-color="#6a6b7d"/><stop offset=".8" stop-color="#a99a9c"/><stop offset="1" stop-color="#4c4a5a"/></linearGradient>
+  <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98d50"/><stop offset=".4" stop-color="#9a5229"/><stop offset="1" stop-color="#45200f"/></linearGradient>
+  <linearGradient id="fish" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4d6684"/><stop offset=".45" stop-color="#8fa9bb"/><stop offset=".75" stop-color="#f2efe6"/><stop offset="1" stop-color="#ffdfb0"/></linearGradient>
+  <linearGradient id="roadG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d7b7d"/><stop offset=".45" stop-color="#6b6170"/><stop offset="1" stop-color="#4a4557"/></linearGradient>
+  <linearGradient id="roadLight" x1="0" y1="0" x2="1" y2="0"><stop offset=".3" stop-color="#ffbd78" stop-opacity="0"/><stop offset=".83" stop-color="#ffcb88" stop-opacity=".42"/><stop offset="1" stop-color="#ffbd78" stop-opacity=".22"/></linearGradient>
+</defs></svg>
+
+<script>
+'use strict';
+/* ───────────────────────── helpers ───────────────────────── */
+const $=id=>document.getElementById(id), clip=$('clip'), stage=$('stage');
+const {PI,sin,cos,sqrt,abs,min,max,atan2,acos,hypot,floor,pow}=Math, TAU=PI*2, D=180/PI;
+let seed=7; const rnd=()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const rr=(a,b)=>a+(b-a)*rnd(), lerp=(a,b,t)=>a+(b-a)*t, f=n=>+n.toFixed(2), clamp=(x,a,b)=>max(a,min(b,x));
+const smooth=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+const NS='http://www.w3.org/2000/svg';
+const HORIZON=500, GROUND=770, SPD=y=>(y-HORIZON)/(GROUND-HORIZON); // true ground-plane parallax
+
+function layer(parent,x,y,w,h,html,cls=''){
+  const s=document.createElementNS(NS,'svg');
+  s.setAttribute('viewBox',`${x} ${y} ${w} ${h}`); s.setAttribute('class',cls);
+  s.style.cssText=`left:calc(var(--s)*${x});top:calc(var(--s)*${y});width:calc(var(--s)*${w});height:calc(var(--s)*${h})`;
+  s.innerHTML=html; parent.appendChild(s); return s;
+}
+const strips=[];let sid=0;
+function strip(y,h,T,speed,html,drift=0,start=0){
+  const id='t'+sid++;
+  const s=layer(clip,0,y,T+1600,h,`<g id="${id}">${html}</g><use href="#${id}" x="${T}"/><use href="#${id}" x="${-T}"/>`,'mv');
+  strips.push({s,T,speed,drift,start}); return s;
+}
+// periodic noise from whole-number harmonics, so every strip tiles seamlessly
+function wave(T,amp,harm,fall=1,ridged=false){
+  const c=harm.map(k=>[k,rnd()*TAU,amp/pow(k/harm[0],fall)]);
+  return x=>c.reduce((s,[k,p,a])=>s+a*(ridged?1-2*abs(sin(PI*k*x/T+p)):sin(TAU*k*x/T+p)),0);
+}
+const area=(T,fn,bottom,step=6)=>{let d=`M0,${bottom}`;for(let x=0;x<=T;x+=step)d+=`L${x},${f(fn(x))}`;return d+`L${T},${f(fn(T))}V${bottom}Z`};
+
+/* golden-hour lighting model, used to colour every single feather */
+const norm=(x,y,z)=>{const l=hypot(x,y,z);return[x/l,y/l,z/l]}, SUN=norm(.62,-.56,.55);
+function shade(nx,ny,nz,alb=[1,.97,.93],ao=1){
+  const d=max(0,(nx*SUN[0]+ny*SUN[1]+nz*SUN[2]+.22)/1.22), rim=pow(1-nz,3)*max(0,nx*.8-ny*.6)*.55;
+  const cool=max(0,-nx)*.17, sky=.5-.5*ny, gnd=.5+.5*ny;
+  const c=[ .88*d+.27*sky+.26*gnd+.15+rim+cool*.75, .75*d+.32*sky+.19*gnd+.145+rim*.82+cool*.85, .58*d+.45*sky+.20*gnd+.20+rim*.5+cool*1.15 ];
+  return 'rgb('+c.map((v,i)=>Math.round(255*min(1,pow(max(0,v*alb[i]*ao),.78)))).join()+')';
+}
+function spline(P,n=48){ // Catmull-Rom through [x,y,r]
+  const out=[],m=P.length-1;
+  for(let i=0;i<=n;i++){const u=min(i/n*m,m-1e-6),k=floor(u),t=u-k,a=P[max(k-1,0)],b=P[k],c=P[k+1],d=P[min(k+2,m)];
+    out.push([0,1,2].map(j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t)));}
+  for(let i=0;i<=n;i++){const a=out[max(i-1,0)],b=out[min(i+1,n)];out[i].push(atan2(b[1]-a[1],b[0]-a[0]))}
+  return out;
+}
+const at=(S,t)=>{const u=clamp(t,0,1)*(S.length-1),i=min(floor(u),S.length-2),k=u-i,a=S[i],b=S[i+1];return[0,1,2,3].map(j=>lerp(a[j],b[j],k))};
+const side=(p,s)=>[p[0]-sin(p[3])*p[2]*s,p[1]+cos(p[3])*p[2]*s];
+function tubePath(S,k=1){let a='',b='';S.forEach((p,i)=>{const q=side(p,k),w=side(p,-k);a+=(i?'L':'M')+f(q[0])+','+f(q[1]);b='L'+f(w[0])+','+f(w[1])+b});return a+b+'Z'}
+const vane=(L,w)=>`M0,0C${f(L*.12)},${f(-w*.5)} ${f(L*.68)},${f(-w*.62)} ${f(L*.92)},${f(-w*.26)}Q${f(L*1.02)},0 ${f(L*.92)},${f(w*.26)}C${f(L*.68)},${f(w*.62)} ${f(L*.12)},${f(w*.5)} 0,0Z`;
+const quill=(L,w)=>`M0,${f(-w*.12)}C${f(L*.15)},${f(-w*.5)} ${f(L*.8)},${f(-w*.55)} ${f(L)},${f(w*.08)}C${f(L*.9)},${f(w*.45)} ${f(L*.2)},${f(w*.6)} 0,${f(w*.12)}Z`;
+function barbs(L,w){let d='';for(let x=L*.14;x<L*.93;x+=4.2){const h=w*.42*min(1,(L-x)/(L*.3));d+=`M${f(x)},0l${f(h*1.3)},${f(-h)}M${f(x)},0l${f(h*1.3)},${f(h)}`}return d}
+
+/* ───────────────────────── sky ───────────────────────── */
+const SX=1330,SY=392;
+layer(clip,0,0,1600,520,`<rect width="1600" height="520" fill="url(#sky)"/>
+  <defs><linearGradient id="cf" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="cm"><rect width="1600" height="420" fill="url(#cf)"/></mask></defs><g mask="url(#cm)"><rect width="1600" height="420" filter="url(#cirrus)" opacity=".5"/></g>
+  <circle cx="${SX}" cy="${SY}" r="760" fill="url(#sunGlow)" opacity=".85"/>
+  <circle cx="${SX}" cy="${SY}" r="250" fill="url(#sunGlow)"/>
+  <circle cx="${SX}" cy="${SY}" r="33" fill="#fffbe9"/>`);
+
+function clouds(list){
+  let A='',B='',C='';
+  for(const [cx,cy,w,h] of list){
+    const n=Math.round(w/11);
+    for(let i=0;i<n;i++){
+      const u=rr(-1,1),dome=pow(1-u*u,.7)*(0.72+.28*sin(u*7+cx)),x=cx+u*w/2,y=cy-rnd()*h*dome,r=rr(.16,.3)*h*(.45+dome*.7);
+      A+=`<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(r*1.45)}" ry="${f(r)}"/>`;
+      B+=`<ellipse cx="${f(x+r*.28)}" cy="${f(y-r*.32)}" rx="${f(r*1.05)}" ry="${f(r*.72)}"/>`;
+      if(y<cy-h*dome*.38)C+=`<ellipse cx="${f(x+r*.5)}" cy="${f(y-r*.55)}" rx="${f(r*.72)}" ry="${f(r*.42)}"/>`;
+    }
+    A+=`<ellipse cx="${cx}" cy="${cy}" rx="${w*.52}" ry="${h*.13}"/>`;
+  }
+  return `<g filter="url(#cloud)" fill="#9c92b2" opacity=".85">${A}</g><g filter="url(#cloud)" fill="#eec0b0" opacity=".85">${B}</g><g filter="url(#cloud)" fill="#fff1d8" opacity=".95">${C}</g>`;
+}
+strip(0,520,2600,.004,clouds([[260,392,560,190],[640,425,360,90],[1080,446,360,60],[1610,418,380,96],[2050,410,600,180],[2420,440,300,70]]),2.2,60);
+strip(0,330,2300,.007,`<g opacity=".8">${clouds([[430,120,300,52],[1240,96,380,60],[1900,170,260,44]])}</g>`,4,0);
+
+layer(clip,SX-420,SY-392,690,500,`<circle cx="${SX}" cy="${SY}" r="270" fill="url(#sunGlow)"/><circle cx="${SX}" cy="${SY}" r="46" fill="#ffeeb8" opacity=".8" filter="url(#b8)"/><circle cx="${SX}" cy="${SY}" r="31" fill="#fffdf0"/>`);
+/* mountains */
+function range(y,amp,T,speed,top,bot,harm,lit,dark){
+  const w=wave(T,amp,harm,1.05,true),fn=x=>y-w(x)*.5-amp*.9; const g='m'+sid;
+  let a='',b='';
+  for(let x=0;x<T;x+=5){const s=fn(x+4)-fn(x-4),y0=fn(x)+rr(0,26),l=rr(12,46);const p=`M${x},${f(y0)}l${f(l*(s>0?.55:-.5))},${f(l)}`;if(s>0)a+=p;else b+=p}
+  strip(240,275,T,speed,`<defs><linearGradient id="${g}" gradientUnits="userSpaceOnUse" x1="0" y1="${y-amp*2}" x2="0" y2="506"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bot}"/></linearGradient></defs>
+   <path d="${area(T,fn,512)}" fill="url(#${g})"/><path d="${a}" stroke="${lit}" stroke-width="5" opacity=".2" fill="none" filter="url(#b1)"/><path d="${b}" stroke="${dark}" stroke-width="5" opacity=".15" fill="none" filter="url(#b1)"/>`);
+}
+range(478,46,3000,.008,'#a99ab4','#f3c6a2',[3,5,9,17,31,58],'#ffe3bd','#7f7698');
+range(492,30,2700,.016,'#8a83a3','#dfb09d',[4,7,13,24,47,90],'#ffd2a4','#5e5a80');
+
+/* ───────────────────────── sea ───────────────────────── */
+layer(clip,0,498,1600,150,`<rect y="498" width="1600" height="150" fill="url(#sea)"/><ellipse cx="${SX}" cy="498" rx="330" ry="135" fill="url(#seaSun)"/>`);
+{ let a='',b='';for(let i=0;i<620;i++){const v=pow(rnd(),1.5),y=501+v*120,l=(6+v*46)*rr(.5,1.4),x=rr(0,2400);const p=`M${f(x)},${f(y)}q${f(l/2)},${f(-1.2-v*2)} ${f(l)},0q${f(-l/2)},${f(.4+v)} ${f(-l)},0`;if(rnd()<.5)a+=p;else b+=p}
+  strip(498,150,2400,.12,`<path d="${a}" fill="#ffd9ae" opacity=".42"/><path d="${b}" fill="#1f4660" opacity=".34"/>`,9);
+  for(let k=0;k<6;k++){let d='';for(let i=0;i<120;i++){const v=pow(rnd(),1.25),y=500+v*115,spread=22+v*170,x=SX+(rnd()+rnd()+rnd()-1.5)*spread*1.35,l=2.5+v*17*rr(.4,1);d+=`M${f(x-l)},${f(y)}q${f(l)},${f(-.7-v*1.8)} ${f(l*2)},0q${f(-l)},${f(.7+v*1.8)} ${f(-l*2)},0`}
+    const s=layer(clip,900,496,700,130,`<path d="${d}" fill="${k%2?'#fffbe6':'#ffe5ad'}"/>`,'gl');s.style.animationDelay=-k*1.13+'s';s.style.animationDuration=1.1+k*.33+'s'}
+}
+/* headland, lighthouse, sailing boats */
+{ const H=(x0,x1,h)=>{let d=`M${x0},524`;const w=wave(700,h*.09,[3,7,13,29],.7);for(let x=x0;x<=x1;x+=5){const u=(x-x0)/(x1-x0);d+=`L${x},${f(522-h*pow(sin(PI*pow(u,.62)),.62)-w(x)*sin(PI*u))}`}return d+`L${x1},524Z`};
+  let strat='';for(let i=0;i<130;i++){const x=rr(170,470),y=rr(488,516);strat+=`M${f(x)},${f(y)}l${f(rr(3,12))},${f(rr(4,14))}`}
+  const boat=(x,y,k)=>`<g transform="translate(${x},${y})scale(${k})"><path d="M-17,0H19L13,7H-12Z" fill="#5a4155"/><path d="M1,-2V-44C14,-30 18,-14 17,-3Z" fill="#fff0d4"/><path d="M-1,-3V-38C-9,-22 -14,-10 -15,-3Z" fill="#d9b8ad"/><path d="M0,0V-46" stroke="#4b3546" stroke-width="1"/><path d="M-13,9H15L4,30H-2Z" fill="#ffe8c2" opacity=".28"/></g>`;
+  strip(400,130,3400,.05,`<defs><linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8a72"/><stop offset=".35" stop-color="#8f7a7c"/><stop offset="1" stop-color="#b58f86"/></linearGradient><linearGradient id="lh" x1="0" x2="1"><stop offset="0" stop-color="#a593a8"/><stop offset=".6" stop-color="#fbe8cf"/><stop offset="1" stop-color="#fff8e4"/></linearGradient></defs>
+   <path d="${H(40,640,58)}" fill="url(#hl)"/><path d="${strat}" stroke="#5e4d63" stroke-width="1.6" opacity=".25" fill="none"/>
+   <g transform="translate(268,463)"><path d="M-8,4L-5.5,-46H5.5L8,4Z" fill="url(#lh)"/><path d="M-7.2,-12L-6.5,-24H6.5L7.2,-12Z" fill="#c4574a"/><path d="M-6,-36L-5.6,-44H5.6L6,-36Z" fill="#c4574a"/><path d="M-8,-46H8V-48.500H-8Z" fill="#54404f"/><rect x="-4.500" y="-57" width="9" height="9" fill="#ffe9a8"/><path d="M-6,-57L0,-64L6,-57Z" fill="#a8443d"/><circle cy="-52" r="16" fill="url(#bloom)"/><path d="M12,4V-9L21,-15L30,-9V4Z" fill="#ecd5c2"/><path d="M10,-8L21,-17L32,-8Z" fill="#a8574a"/></g>
+   ${boat(1130,520,.72)}${boat(1500,512,.36)}<path d="${H(1900,2350,40)}" fill="url(#hl)"/>${boat(2700,522,.8)}`,0,0);
+}
+layer(clip,0,440,1600,120,`<rect y="440" width="1600" height="120" fill="url(#haze)"/>`);
+const gullSvg=layer(clip,0,0,1600,520,'<g fill="none" stroke-linecap="round" stroke-linejoin="round"></g>'), gulls=[];
+for(let i=0;i<7;i++){const p=document.createElementNS(NS,'path');p.setAttribute('stroke',i<4?'#4c4663':'#75708d');gullSvg.firstChild.appendChild(p);gulls.push({p,x:i<4?rr(100,560):rr(1080,1600),y:i<4?rr(150,270):rr(230,330),k:i<4?rr(8,14):rr(5,8),ph:rnd()*9,v:rr(7,15),w:rr(5,7.5)})}
+
+/* ───────────────────────── meadow ───────────────────────── */
+function grass(T,yf,n,h0,h1,cols,wd=1.3){
+  const d=cols.map(()=>'');
+  for(let i=0;i<n;i++){const x=rr(0,T),y=yf(x)+rr(0,6),h=rr(h0,h1),l=rr(-.5,.28)*h,w=wd*rr(.6,1.3);
+    d[floor(rnd()*cols.length)]+=`M${f(x-w)},${f(y)}Q${f(x+l*.15)},${f(y-h*.6)} ${f(x+l)},${f(y-h)}Q${f(x+l*.3+w)},${f(y-h*.5)} ${f(x+w)},${f(y)}Z`}
+  return d.map((p,i)=>`<path d="${p}" fill="${cols[i]}"/>`).join('');
+}
+function flowers(T,yf,n,h0,h1,k,pal){let s='',st='';
+  for(let i=0;i<n;i++){const cl=rr(0,T);for(let j=0;j<rr(3,8);j++){const x=cl+rr(-55,55)*k,y=yf((x+T)%T)-rr(h0,h1),c=pal[floor(rnd()*pal.length)],r=k*rr(2.4,4);
+    st+=`M${f(x)},${f(y)}q2,${f(h1*.5)} -1,${f(h1)}`;
+    s+= c=='lav'? [...Array(7)].map((_,q)=>`<ellipse cx="${f(x+rr(-1.5,1.5)*k)}" cy="${f(y-q*2.6*k+4)}" rx="${f(k*(2.3-q*.2))}" ry="${f(k*1.7)}" fill="${q%2?'#a48bd0':'#7d68b4'}"/>`).join('')
+     : c=='dai'? `<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(r*1.2)}" ry="${f(r*.8)}" fill="#fff4e2"/><ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(r*.42)}" ry="${f(r*.34)}" fill="#eda92f"/>`
+     : `<path d="M${f(x-r*1.3)},${f(y-r*.6)}Q${f(x)},${f(y-r*1.5)} ${f(x+r*1.3)},${f(y-r*.6)}Q${f(x+r)},${f(y+r)} ${f(x)},${f(y+r)}T${f(x-r*1.3)},${f(y-r*.6)}Z" fill="${c}"/><ellipse cx="${f(x+r*.3)}" cy="${f(y-r*.5)}" rx="${f(r*.7)}" ry="${f(r*.3)}" fill="#ffb27a" opacity=".7"/>`;
+  }} return `<path d="${st}" stroke="#5b6a34" stroke-width="${k}" fill="none"/>`+s}
+const mead=(id,a,b,y0,y1)=>`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="${y0}" x2="0" y2="${y1}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>`;
+{ // far cliff-top
+  const T=2200,w=wave(T,8,[2,3,7,15],.8),y=x=>589-w(x);
+  strip(540,170,T,SPD(597),mead('g1','#c9ad68','#7f8449',575,650)+`<path d="${area(T,y,712)}" fill="url(#g1)"/>`+grass(T,y,700,4,11,['#e6c57c','#a99a55','#8d8a4a','#f3d694'],.9)+grass(T,x=>y(x)+16,600,4,10,['#c5a95f','#8f8c4b','#7a8045'],.9),0,300);
+}
+{ // pines and bushes
+  const T=2900,w=wave(T,9,[2,5,9],.9),y=x=>617-w(x);
+  const pine=(x,k)=>{let L=['','',''];for(let i=0;i<90;i++){const u=rr(-1,1),v=rnd(),px=u*92,py=-150-v*44*sqrt(1-u*u)+abs(u)*12,r=rr(8,17);const q=v+u*.35;const z=q>.72?2:q>.28?1:0;L[z]+=`<ellipse cx="${f(px)}" cy="${f(py+(z==0?8:0))}" rx="${f(r*1.35)}" ry="${f(r*.62)}"/>`}
+    return `<g transform="translate(${x},${f(y(x)+4)})scale(${k})"><path d="M-7,0C-3,-50 -14,-90 4,-140L-26,-166L-23,-168L6,-148L14,-172L18,-171L13,-138C2,-95 10,-50 9,0Z" fill="#54404a"/><path d="M5,0C7,-50 -1,-95 11,-138L13,-138C2,-95 10,-50 9,0Z" fill="#e2a26c"/><g filter="url(#rough)"><g fill="#3a4a3a">${L[0]}</g><g fill="#5f6d40">${L[1]}</g><g fill="#bda656">${L[2]}</g></g></g>`};
+  const bush=(x,k)=>{let L=['','',''];for(let i=0;i<34;i++){const u=rr(-1,1),v=rnd(),r=rr(7,13),q=v+u*.3,z=q>.72?2:q>.32?1:0;L[z]+=`<circle cx="${f(u*40)}" cy="${f(-v*30*sqrt(1-u*u)-3)}" r="${f(r)}"/>`}return `<g transform="translate(${x},${f(y(x)+4)})scale(${k})" filter="url(#rough)"><g fill="#46523a">${L[0]}</g><g fill="#717841">${L[1]}</g><g fill="#c2a758">${L[2]}</g></g>`};
+  const back=[pine(330,1.15),pine(455,.86),bush(560,.9),bush(230,.7),bush(1320,.95),bush(1390,.7),pine(2010,1.05),bush(2110,1),bush(2600,.8)].join('');
+  strip(390,330,T,SPD(622),mead('g2','#bba05a','#69743e',605,700)+back+`<path d="${area(T,y,722)}" fill="url(#g2)"/>`+grass(T,y,1000,6,17,['#dcbd70','#9b9550','#7b8044','#f0cf88'],1)+grass(T,x=>y(x)+16,900,6,14,['#b79d57','#828444','#69753f'],1),0,0);
+}
+{ const T=2500,w=wave(T,5,[2,5,11],.8),y=x=>650-w(x);
+  strip(590,130,T,SPD(655),mead('g3','#a4944f','#56663a',640,705)+`<path d="${area(T,y,722)}" fill="url(#g3)"/>`+grass(T,y,1300,9,26,['#e9ca7c','#a69d50','#7f8a45','#66753e','#f5d892'],1.2)+flowers(T,y,40,6,18,1,['lav','dai','#d9502f','lav'])+grass(T,x=>y(x)+17,1100,9,20,['#a99a50','#77813f','#5d6d3a'],1.2),0,0);
+}
+{ // verge with weathered fence
+  const T=2400,w=wave(T,2,[3,7],1),y=x=>690-w(x);let F='';
+  const P=[];for(let x=60;x<T;x+=240)P.push([x+rr(-8,8),rr(-2.5,2.5)]);
+  P.forEach(([x,a],i)=>{const n=P[(i+1)%P.length],nx=i==P.length-1?n[0]+T:n[0];
+    for(const [h,c] of [[62,0],[36,1]])F+=`<path d="M${f(x)},${690-h}Q${f((x+nx)/2)},${690-h+13} ${f(nx)},${690-h}" stroke="#4d3c3f" stroke-width="3.6" fill="none"/><path d="M${f(x)},${690-h-1}Q${f((x+nx)/2)},${690-h+12} ${f(nx)},${690-h-1}" stroke="#dba973" stroke-width="1.3" stroke-dasharray="4 1.5" fill="none"/>`;
+  });
+  P.forEach(([x,a])=>{F+=`<g transform="translate(${f(x)},694)rotate(${f(a)})"><path d="M-7,0L-6.500,-74Q0,-79 6.500,-74L7,0Z" fill="#6d5753"/><path d="M1.500,0L2,-76Q5,-76 6.500,-74L7,0Z" fill="#dfa873"/><path d="M-4,-4L-3.500,-70M-1,-20V-66M4.500,-10V-60" stroke="#3c2d35" stroke-width=".9" opacity=".6"/><ellipse cy="-75" rx="6.500" ry="2.300" fill="#f7cf97"/><path d="M-8,-62h16M-8,-36h16" stroke="#8f6b55" stroke-width="4.500"/></g>`});
+  strip(590,125,T,SPD(690),`<path d="${area(T,x=>y(x)-6,712)}" fill="#59653a"/>`+grass(T,y,700,14,34,['#b7a354','#7e8842','#5d6d3a'],1.4)+F+`<g filter="url(#dofS)">`+grass(T,x=>y(x)+5,1500,10,34,['#eccd80','#a39b4e','#7b8742','#57683a','#495a34','#f8dc98'],1.5)+flowers(T,y,34,8,24,1.35,['#dd4e2d','dai','lav','#e2603a'])+'</g>'+grass(T,x=>y(x)+9,900,5,13,['#8b8a48','#5c6938','#a89a52'],1.5),0,0);
+}
+
+/* ───────────────────────── road: a texture on a real perspective plane ───────────────────────── */
+const RT=1800,RH=300,RW=RT+2500,RY0=686,w0=270/(RY0-HORIZON),w1=270/400,rk=(w1-w0)/RH,RC=800;
+{ let li='',dk='',cr='';
+  for(let i=0;i<2600;i++){const x=rr(0,RT),y=rr(6,RH),r=rr(.4,1.5);const p=`M${f(x-r)},${f(y)}a${f(r)},${f(r*.7)} 0 1 0 ${f(2*r)},0a${f(r)},${f(r*.7)} 0 1 0 ${f(-2*r)},0`;if(rnd()<.5)li+=p;else dk+=p}
+  for(let i=0;i<9;i++){let x=rr(60,RT-260),y=rr(30,260);cr+=`M${f(x)},${f(y)}`;for(let j=0;j<13;j++){x+=rr(4,20);y+=rr(-9,9);cr+=`L${f(x)},${f(y)}`}}
+  let dash='';for(let x=40;x<RT;x+=300)dash+=`M${x},62l150,-1l1,10l-150,1Z`;
+  const wear=`<filter id="wear" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".25 .3" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 0 0 -1.7" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>`;
+  const s=layer(clip,0,0,RW,RH,`<defs>${wear}<filter id="asph" filterUnits="userSpaceOnUse" x="0" y="0" width="${RT}" height="${RH}" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".42 .5" numOctaves="3" seed="5" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .14 1.5 0 0 0 -.5"/></filter>
+   <filter id="blot" filterUnits="userSpaceOnUse" x="0" y="0" width="${RT}" height="${RH}" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".00556 .02" numOctaves="3" seed="9" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .8 0 0 0 0 .62 1.6 0 0 0 -.72"/></filter></defs>
+   <rect width="${RW}" height="${RH}" fill="url(#roadG)"/><g id="rd"><rect width="${RT}" height="${RH}" filter="url(#blot)" opacity=".5"/><rect width="${RT}" height="${RH}" filter="url(#asph)" opacity=".6"/>
+   <path d="${li}" fill="#e2c4ac" opacity=".5"/><path d="${dk}" fill="#221c2c" opacity=".5"/><path d="${cr}" stroke="#231d2d" stroke-width="1.200" fill="none" opacity=".36"/>
+   <g filter="url(#wear)"><path d="${dash}" fill="#f6d9a6"/></g><rect y="259" width="${RT}" height="8" fill="#efdcc4" opacity=".85" filter="url(#wear)"/></g>
+   <use href="#rd" x="${RT}"/><use href="#rd" x="${RT*2}"/>`,'mv');
+  s.style.overflow='hidden'; window.road=s;
+}
+layer(clip,0,684,1600,216,`<rect y="684" width="1600" height="216" fill="url(#roadLight)"/><rect y="682" width="1600" height="16" fill="#2a2230" opacity=".32" filter="url(#b3)"/>`);
+strip(676,40,2000,SPD(698),grass(2000,x=>698,800,5,17,['#cdb166','#7d8542','#59683a','#9d9550'],1.4));
+
+/* ───────────────────────── hero geometry ───────────────────────── */
+const hero=document.createElement('div');hero.id='hero';clip.appendChild(hero);
+const Rw=[600,652],Fw=[968,652],BB=[748,672],WR=118,CR=56,R1=20,R2=34;
+const HIP=[712,450],SEAT=[690,480],SH=[815,312],WR0=[866,406],L1=130,L2=134;
+
+/* cast shadow: same rig, projected on the road by the sun direction */
+const shadowSvg=layer(hero,0,760,1600,140,`<g filter="url(#b3)" opacity=".7"><g transform="matrix(1 0 .5 -.18 -385 908.6)" fill="#191230" stroke="#191230" stroke-linecap="round" stroke-linejoin="round">
+  ${[Rw,Fw].map((c,i)=>`<circle cx="${c[0]}" cy="${c[1]}" r="112" fill="#191230" fill-opacity=".12" stroke-width="13"/><path id="sw${i}" stroke-width="2" opacity=".55"/>`).join('')}
+  <path d="M748,672L697,517L893,478M748,672L907,518M748,672H600L697,517M888,462L909,523L968,652M905,428H845" fill="none" stroke-width="10"/><path d="M930,430h116l-10,80h-94Z"/><rect x="640" y="474" width="98" height="16" rx="8"/>
+  <path id="sLeg" fill="none" stroke-width="16"/><g id="sBody"></g><path id="sNeck"/><g id="sHead"><path d="M-36,0Q-10,-36 34,-12L264,14L268,28Q120,100 10,46Z"/></g></g></g>
+  <g fill="#120c1f" filter="url(#b3)"><ellipse cx="594" cy="772" rx="44" ry="5" opacity=".75"/><ellipse cx="962" cy="772" rx="44" ry="5" opacity=".75"/></g>`);
+
+/* ── legs ── */
+function leg(id,ao,far){
+  const T=[];for(let i=21;i>=0;i--)for(let j=0;j<9;j++)T.push([clamp(i/21+rr(-.02,.02),0,1),clamp((j+rr(.2,.8))/9*2-1,-1,1)]);
+  const A=.75; // nominal thigh angle for the shading normals
+  const fe=T.map(([u,s])=>{const r=lerp(42,16,pow(u,.8)),x=lerp(-22,117,u),y=s*r*.95,nx=-sin(A)*s*.95,ny=cos(A)*s*lerp(.25,.85,smooth(0,.5,u)),nz=sqrt(max(0,1-s*s*.8));const L=lerp(34,20,u)*rr(.85,1.15);
+    return `<path transform="translate(${f(x)},${f(y)})rotate(${f(-s*9+rr(-7,7))})" d="${vane(L,L*.38)}" fill="${shade(nx,ny,nz,[1,.97,.94],ao*rr(.95,1.03)*lerp(.9,1,u))}" stroke="#7a6a85" stroke-opacity=".12" stroke-width=".7"/>`}).join('');
+  const sk=far?'url(#skinF)':'url(#skin)';
+  let sc='';for(let x=24;x<L2-8;x+=5)sc+=`M${x},-4q2.5,4 0,9`;
+  return `<g id="${id}S"><path d="M2,-7C20,-9 40,-6.500 ${L2-14},-6Q${L2+8},-8.500 ${L2+7},0Q${L2+8},8.500 ${L2-14},6.500C40,7 20,9 2,7Q-5,0 2,-7Z" fill="${sk}"/><path d="${sc}" stroke="#8d3b20" stroke-width=".8" fill="none" opacity=".33"/>${far?'':`<path d="M14,-6.500C50,-5.500 80,-4.700 ${L2-14},-4.500" stroke="#ffe2a6" stroke-width="1.800" fill="none" opacity=".85" stroke-linecap="round"/>`}</g>
+   <g id="${id}T"><path d="M-16,-26C10,-40 74,-24 118,-11Q128,0 118,10C80,22 20,36 -14,26Z" fill="${shade(.1,.1,.9,[1,.96,.93],ao*.86)}"/>${fe}</g>`;
+}
+const foot=(id,far)=>`<g id="${id}"><path d="M-6.500,-4Q0,-11 6,-4C8,11 18,19 38,22.500L66,28Q71,31 64,32.500Q56,30.500 47,34Q36,31 25,34.500Q8,36 -3,31L-18,33.500Q-15,27 -6,25Q-7,10 -6.500,-4Z" fill="${far?'url(#skinF)':'url(#skin)'}"/>
+  ${far?'':`<path d="M3,8C9,20 34,26 62,30M0,10C5,23 24,29 46,32.500M-3,12C-2,24 6,31 24,33.500" stroke="#8c361d" stroke-width="1.300" fill="none" opacity=".6"/><path d="M5.500,0C8,12 18,20 38,23.500L60,27.500" stroke="#ffe3aa" stroke-width="1.800" fill="none" stroke-linecap="round" opacity=".9"/><path d="M65,28l7,4l-7,1ZM45,31l6,3l-7,1ZM-17,30l-6,4l6,0Z" fill="#3c2320"/>`}</g>`;
+const crank=(id,far)=>`<g id="${id}"><path d="M-9,-7Q0,-11 9,-7L${CR+2},-5Q${CR+8},0 ${CR+2},5L9,7Q0,11 -9,7Z" fill="${far?'#4a4859':'url(#chrome)'}" stroke="#2d2a38" stroke-width=".8"/></g>`;
+const pedal=(id,far)=>`<g id="${id}"><rect x="-21" y="-5" width="42" height="10" rx="3" fill="${far?'#26222e':'#37323e'}"/><path d="M-19,-4H19" stroke="${far?'#5d5663':'#ffe0b2'}" stroke-width="1.500"/><rect x="-18" y="-1.500" width="9" height="4.500" rx="1" fill="#f08a2c"/><rect x="9" y="-1.500" width="9" height="4.500" rx="1" fill="#f08a2c"/><circle r="4" fill="#a9a6b2"/></g>`;
+
+const backSvg=layer(hero,560,260,440,520,`${crank('cF',1)}${pedal('pF',1)}<g id="legF">${leg('lF',.62,1)}${foot('fF',1)}</g>
+  <g id="wingF"></g>`);
+{ let s='';for(let i=0;i<46;i++){const u=i/45,x=lerp(846,896,u)+rr(-9,9)*(1-u*.6),y=lerp(318,404,u);s+=`<path transform="translate(${f(x)},${f(y)})rotate(${f(rr(105,135)-u*20)})" d="${vane(rr(24,34),13)}" fill="${shade(.35,.25,.6,[1,.97,.95],rr(.74,.84))}"/>`}$('wingF').innerHTML=`<path d="M835,320L905,404L878,414L820,380Z" fill="#9b8c9d"/>`+s}
+
+/* ── wheels ── */
+const wheelBase=c=>`<g transform="translate(${c})"><circle r="112.500" fill="none" stroke="url(#tyre)" stroke-width="11"/><circle r="107.500" fill="none" stroke="url(#wall)" stroke-width="5"/><circle r="101" fill="none" stroke="url(#rim)" stroke-width="9"/><circle r="97" fill="none" stroke="#33303f" stroke-width="1" opacity=".7"/><circle r="104.800" fill="none" stroke="#33303f" stroke-width=".9" opacity=".7"/>
+  <path d="M30,-113A117,117 0 0 1 113,-28" fill="none" stroke="#ffe3b8" stroke-width="2.200" stroke-linecap="round" opacity=".75" filter="url(#b1)"/></g>`;
+layer(hero,470,520,630,260,wheelBase(Rw)+wheelBase(Fw));
+function spokes(c){let a='',b='';for(let i=0;i<32;i++){const t=i/32*TAU,o=(i%4<2?1:-1)*.62,x=cos(t+o)*11,y=sin(t+o)*11,X=cos(t)*97,Y=sin(t)*97;const p=`M${f(x)},${f(y)}L${f(X)},${f(Y)}`;if(i%2)a+=p;else b+=p}
+  let nip='';for(let i=0;i<32;i++){const t=i/32*TAU;nip+=`M${f(cos(t)*92)},${f(sin(t)*92)}L${f(cos(t)*97)},${f(sin(t)*97)}`}
+  let tr='';for(let i=0;i<90;i++){const t=i/90*TAU;tr+=`M${f(cos(t)*113)},${f(sin(t)*113)}L${f(cos(t+.018)*117.600)},${f(sin(t+.018)*117.600)}`}
+  return layer(hero,c[0]-120,c[1]-120,240,240,`<g transform="translate(${c})"><path d="${tr}" stroke="#0d0b12" stroke-width="1.600" opacity=".6"/><path d="${a}" stroke="#8d8b9c" stroke-width="1.250"/><path d="${b}" stroke="#eee3d8" stroke-width="1.250"/><path d="${nip}" stroke="#e6bd7c" stroke-width="2.200"/>
+   <path d="M95,-1.500h-12v3h12Z" fill="#2a2732"/><g transform="rotate(130)"><rect x="56" y="-7" width="24" height="14" rx="4" fill="#ff9a2e"/><rect x="58" y="-5" width="20" height="4" rx="2" fill="#ffe2a0"/></g></g>`,'mv')}
+const wheelR=spokes(Rw),wheelF=spokes(Fw);[wheelR,wheelF].forEach(w=>w.style.transformOrigin='50% 50%');
+
+/* ── frame, saddle, bars, basket ── */
+const tube=(d,w,c=['#06343b','#0f6f74','#2fa7a2','#d6fff0'])=>`<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="${c[0]}" stroke-width="${w}"/><path d="${d}" stroke="${c[1]}" stroke-width="${w*.74}" transform="translate(.5,-.8)"/><path d="${d}" stroke="${c[2]}" stroke-width="${w*.36}" transform="translate(${w*.1},${-w*.17})"/><path d="${d}" stroke="${c[3]}" stroke-width="${w*.11}" transform="translate(${w*.13},${-w*.27})" opacity=".9"/></g>`;
+const chr=['#3a3847','#9695a5','#e2dcdc','#ffffff'],crm=['#6d5650','#d9bf9f','#fbeacb','#ffffff'],lea=['#3b1b0f','#8d4a25','#c67c45','#ffd9a0'];
+const arc=(c,r,a,b)=>`M${f(c[0]+cos(a/D)*r)},${f(c[1]+sin(a/D)*r)}A${r},${r} 0 ${b-a>180?1:0} 1 ${f(c[0]+cos(b/D)*r)},${f(c[1]+sin(b/D)*r)}`;
+function basket(){let s='',R=9,C=15;const X=(u,v)=>lerp(lerp(930,1048,u),lerp(942,1036,u),v),Y=v=>lerp(436,508,v);
+  s+=`<path d="M930,436H1048L1036,509H942Z" fill="#4a2a1c"/>`;
+  for(let i=0;i<R;i++)for(let j=0;j<C;j++){const u=(j+.5)/C,v=(i+.5)/R,nx=u*2-1,over=(i+j)%2;const x=X(u,v),w=(X(1,v)-X(0,v))/C;
+    s+=`<rect x="${f(x-w*(over?.66:.4))}" y="${f(Y(v)-(over?4:3.2))}" width="${f(w*(over?1.32:.8))}" height="${over?8:6.4}" rx="3.600" fill="${shade(nx*.8,-.1+v*.35,sqrt(1-nx*nx*.64),over?[.93,.66,.4]:[.62,.4,.24],rr(.86,1.05)*(1-v*.12))}"/>`+(over?`<path d="M${f(x-w*.45)},${f(Y(v)-2)}h${f(w*.9)}" stroke="#ffe2ae" stroke-width=".9" opacity="${f(.25+.4*u)}"/>`:'')}
+  for(const [y,a,b] of [[434,926,1052],[509,940,1038]]){s+=tube(`M${a},${y}H${b}`,9,['#4b2a19','#9d683a','#d9a064','#ffe6b8']);for(let x=a+3;x<b;x+=7)s+=`<path d="M${x},${y+4}l5,-8" stroke="#5a3420" stroke-width="1.400" opacity=".7"/>`}
+  return s}
+const fishG=(x,y,a,k,tail)=>`<g transform="translate(${x},${y})rotate(${a})scale(${k})">${tail?`<path d="M-9,62C-15,30 -8,8 -3,-14Q-14,-24 -20,-42Q-6,-38 0,-27Q8,-38 21,-41Q14,-24 4,-13C10,8 15,30 9,62Z" fill="url(#fish)"/><path d="M-16,-38L-1,-16M16,-37L2,-16M-8,-33L0,-18M9,-33L1,-18" stroke="#3e5570" stroke-width=".9" opacity=".6"/><path d="M-9,14q4,5 9,0q4,5 9,0M-10,24q5,5 10,0q5,5 10,0M-11,34q5,5 11,0q5,5 11,0" stroke="#41607c" fill="none" stroke-width=".9" opacity=".55"/>`
+  :`<path d="M-15,62C-19,30 -17,2 -3,-19Q2,-24 6,-18C17,2 19,30 15,62Z" fill="url(#fish)"/><path d="M-14,20Q0,30 15,18" stroke="#33506d" stroke-width="1.400" fill="none" opacity=".7"/><circle cx="2" cy="2" r="4.600" fill="#fbe9b8"/><circle cx="2" cy="2" r="2.700" fill="#11131c"/><circle cx="3" cy="1" r=".9" fill="#fff"/><path d="M-1,-17Q3,-10 8,-11" stroke="#33485e" stroke-width="1.300" fill="none"/>`}</g>`;
+layer(hero,460,380,640,400,`
+  <path d="M968,652L946,512M968,652L1026,512" stroke="#4c4a5a" stroke-width="3.400"/><path d="M969,652L947,512M969,652L1027,512" stroke="#efe2d2" stroke-width="1.100"/>
+  ${tube(arc(Rw,127,182,322),9,crm)}${tube(arc(Fw,127,214,345),9,crm)}
+  <path d="M600,652L474,643M600,652L526,549M968,652L1090,620" stroke="#5b5868" stroke-width="2.400"/><path d="M600,651L474,642M600,651L526,548M968,651L1090,619" stroke="#fff3df" stroke-width=".9"/>
+  <g transform="translate(473,622)rotate(4)"><rect x="-8" y="-10" width="10" height="20" rx="3" fill="#8d1a1c"/><rect x="-7" y="-8" width="5" height="13" rx="2" fill="#ff6a4d"/><circle cx="-4" r="24" fill="#ff5a3a" opacity=".13"/></g>
+  ${tube('M600,652L697,522',8)}${tube('M600,652L748,672',9)}
+  ${tube('M700,528L687,488',9,chr)}
+  ${tube('M748,672L697,517',14)}${tube('M748,672L906,515',15)}${tube('M697,520L893,480',13)}
+  ${tube('M909,523C920,556 940,612 968,652',11)}
+  ${tube('M888,460L909,524',17)}
+  <path d="M884,466l11,-4M903,524l13,-4" stroke="#f1c988" stroke-width="4"/><path d="M691,526l14,-5M741,650l14,-4M724,515.500l3,11M868,487l3,10" stroke="#f1c988" stroke-width="2.200" opacity=".9"/>
+  <g transform="translate(900,495)rotate(71)"><rect x="-9" y="-5.500" width="18" height="11" rx="3" fill="#f3cf8d"/><path d="M-5,0q5,-6 10,0q-5,5 -10,0" fill="#0f5f66"/></g>
+  <text transform="translate(806,614)rotate(-44.800)" font-family="Georgia,serif" font-style="italic" font-size="13" letter-spacing="2.500" fill="#fbe8c2" text-anchor="middle" dy="4">Pelicano</text>
+  ${[Rw,Fw].map(c=>`<g transform="translate(${c})"><circle r="12" fill="url(#chrome)" stroke="#33303f"/><circle r="6" fill="#4b4959"/><circle r="3.200" cx=".6" cy="-.8" fill="#f8ead6"/></g>`).join('')}
+  <!-- saddle -->
+  <path d="M664,496q-6,8 2,10t10,-4M684,498L716,494" stroke="#8a8798" stroke-width="3" fill="none"/>
+  <path d="M632,474C636,464 664,466 690,470C712,473 738,474 744,480C746,486 730,488 712,488C694,490 682,503 658,502C638,501 629,486 632,474Z" fill="url(#leather)"/><path d="M637,472C654,466 672,470 690,473C710,476 730,476 740,480" stroke="#ffd4a0" stroke-width="2" fill="none" opacity=".75"/><path d="M640,494Q664,500 684,490T738,484" stroke="#e8a566" stroke-width="1" stroke-dasharray="3 2.500" fill="none" opacity=".8"/>
+  <!-- stem + bars -->
+  ${tube('M889,462L880,434Q880,427 888,427L905,427',8,chr)}
+  ${tube('M905,427C928,424 926,408 902,410',7,['#2f2d3b','#6f6d7e','#b0a7ac','#eee'])}
+  ${tube('M905,427C930,432 922,420 898,418L850,416',8,chr)}
+  ${tube('M893,418L842,416',13,lea)}
+  <g transform="translate(912,414)"><path d="M-9,4a9,9 0 0 1 18,0Z" fill="url(#chrome)" stroke="#4a4656" stroke-width=".7"/><circle cy="-6" r="2" fill="#ffe9c4"/></g>
+  <path d="M908,428C934,470 900,486 906,512" stroke="#23202b" stroke-width="2" fill="none"/>
+  <!-- catch of the day -->
+  ${fishG(962,424,-14,1,1)}${fishG(1015,418,17,.95,1)}${fishG(990,418,4,1.02,0)}
+  ${basket()}
+  <path d="M888,455L930,470" stroke="#6b6878" stroke-width="4"/>
+`);
+
+/* ── drivetrain (moves) ── */
+const chainD=(()=>{const dx=BB[0]-Rw[0],dy=BB[1]-Rw[1],d=hypot(dx,dy),p=atan2(dy,dx),a=acos((R1-R2)/d),pt=(c,r,t)=>f(c[0]+cos(t)*r)+','+f(c[1]+sin(t)*r);
+  return `M${pt(Rw,R1,p-a)}L${pt(BB,R2,p-a)}A${R2},${R2} 0 1 1 ${pt(BB,R2,p+a)}L${pt(Rw,R1,p+a)}A${R1},${R1} 0 0 1 ${pt(Rw,R1,p-a)}Z`})();
+const gear=(r,n)=>{let d='';for(let i=0;i<n;i++){const t=i/n*TAU,e=TAU/n;d+=(i?'L':'M')+[[-.3,r-2.5],[-.1,r+2],[.1,r+2],[.3,r-2.5]].map(([o,q])=>f(cos(t+o*e)*q)+','+f(sin(t+o*e)*q)).join('L')}return d+'Z'};
+let arms='';for(let i=0;i<5;i++)arms+=`<path transform="rotate(${i*72})" d="M7,-5L29,-3V3L7,5Z" fill="url(#chrome)"/>`;
+layer(hero,560,590,260,160,`<g transform="translate(${Rw})"><g id="cog"><path d="${gear(R1,14)}" fill="#77707a" stroke="#2b2834" stroke-width=".7"/><circle r="11" fill="none" stroke="#37333f" stroke-width="3" stroke-dasharray="5 4"/></g><circle r="7" fill="url(#chrome)"/></g>
+  <g transform="translate(${BB})"><g id="ring"><path d="${gear(R2,26)} M27,0A27,27 0 1 0 -27,0A27,27 0 1 0 27,0Z" fill-rule="evenodd" fill="#c9c2c4" stroke="#37333f" stroke-width=".8"/>${arms}</g></g>
+  <path d="${chainD}" fill="none" stroke="#2a2631" stroke-width="5"/><path id="chain" d="${chainD}" fill="none" stroke="#c7b7ac" stroke-width="3.200" stroke-dasharray="4.200 3.900"/>
+  ${crank('cN')}<circle cx="${BB[0]}" cy="${BB[1]}" r="6.500" fill="url(#chrome)" stroke="#37333f" stroke-width=".8"/>`);
+const pedSvg=layer(hero,660,580,180,180,pedal('pN'));
+
+/* ── pelican: body ── */
+const BODY=spline([[566,452,12],[622,432,45],[700,398,80],[775,362,88],[832,340,66],[866,334,30]]);
+{ let s='',fe=[];
+  for(let i=0;i<46;i++){const t=i/45,p=at(BODY,t),n=Math.round(6+p[2]/4.2);
+    for(let j=0;j<n;j++){const q=clamp((j+rr(.1,.9))/n*2-1,-1,1)*.98;fe.push([t+rr(-.012,.012),q])}}
+  fe.sort((a,b)=>a[0]-b[0]);
+  for(const [t,q] of fe){const p=at(BODY,t),[x,y]=side([p[0],p[1],p[2]*.95,p[3]],q),nzz=sqrt(1-q*q*.94);
+    const end=smooth(.82,1,t)*.7, nx=-sin(p[3])*q*.97+cos(p[3])*end,ny=cos(p[3])*q*.97+sin(p[3])*end,[a,b,c]=norm(nx,ny,nzz);
+    const L=lerp(50,28,t)*rr(.8,1.2),ang=p[3]*D+180+q*-13+rr(-5,5);
+    const yel=smooth(.7,1,t)*.05, ao=1-.18*smooth(.3,.9,q)*smooth(.1,.4,t);
+    s+=`<g transform="translate(${f(x)},${f(y)})rotate(${f(ang)})"><path d="${vane(L,L*.38)}" fill="#54466c" opacity=".085" transform="translate(1.500,0)scale(1.020)"/><path d="${vane(L,L*.36)}" fill="${shade(a,b,c,[1,.97-yel*.3,.93-yel*2],ao*rr(.975,1.02))}"/><path d="M${f(L*.45)},0H${f(L*.93)}" stroke="#fff8ea" stroke-width=".7" opacity=".3"/></g>`}
+  let hair='';for(let i=0;i<1500;i++){const t=rr(.02,.98),q=rr(-.97,.97),p=at(BODY,t),[x,y]=side(p,q*.97),a=p[3]+PI-q*.26+rr(-.16,.16),L=rr(7,17),n=norm(-sin(p[3])*q,cos(p[3])*q,sqrt(1-q*q*.94)),k=rnd()<.6;hair+=`<path d="M${f(x)},${f(y)}l${f(cos(a)*L)},${f(sin(a)*L)}" stroke="${shade(...n,[1,.97,.92],k?1.1:.9)}" opacity="${k?.5:.3}"/>`}
+  s+=`<g stroke-width=".9" stroke-linecap="round">${hair}</g>`;
+  window.bodySvg=layer(hero,500,200,440,320,`<g id="tail"></g><g filter="url(#plume)"><path d="${tubePath(BODY,.95)}" fill="${shade(0,.1,.9,[1,.96,.93],.9)}"/>${s}</g>
+   <path d="M600,452C660,470 760,462 850,425L858,380L740,400Z" fill="#33264d" opacity=".34" filter="url(#b8)"/>
+   <path d="M640,484C700,492 780,480 830,440" stroke="#2f2444" stroke-width="14" fill="none" opacity=".25" filter="url(#b8)"/>`,'mv');
+}
+const quillG=(L,w,fill,edge,o=.35)=>`<path d="${quill(L,w)}" fill="#1a1328" opacity=".28" transform="translate(-1,2.500)"/><path d="${quill(L,w)}" fill="${fill}"/><path d="${barbs(L,w)}" stroke="${edge}" stroke-width=".6" opacity=".22" fill="none"/><path d="M0,${f(-w*.12)}C${f(L*.15)},${f(-w*.5)} ${f(L*.8)},${f(-w*.55)} ${f(L)},${f(w*.08)}" stroke="${edge}" stroke-width="1" opacity="${o}" fill="none"/><path d="M0,0Q${f(L*.6)},${f(-w*.06)} ${f(L*.96)},0" stroke="${edge}" stroke-width="1.200" opacity=".65" fill="none"/>`;
+const flut=[];
+const addF=(g,x,y,a,html,amp,ph)=>{const e=document.createElementNS(NS,'g');e.innerHTML=html;g.appendChild(e);flut.push({e,x,y,a,amp,ph})};
+for(let i=0;i<9;i++){const u=i/8;addF($('tail'),lerp(584,592,u),lerp(462,440,u),lerp(150,178,u),quillG(lerp(92,108,sin(u*PI)),21,shade(-.2,-.3+.7*(1-u),.7,[1,.97,.95],lerp(.78,.98,u)),'#fff4e0',.5),1.5,i*.6)}
+
+const legSvg=layer(hero,560,380,400,400,`<g id="legN">${leg('lN',.97)}${foot('fN')}</g>`);
+
+/* ── neck + head ── */
+const N0=[[800,366,60],[846,316,54],[876,250,35],[862,188,26],[866,150,25]];
+const headHtml=`
+  <g id="crest"></g>
+  <path id="mouth" fill="#6e2a2a"/><path id="pouch" fill="url(#pouchG)"/><path id="pouchB" fill="url(#pouchGlow)"/><path id="pouchA" fill="url(#pouchSh)"/>
+  <path id="veins" fill="none" stroke="#a8481f" stroke-width="1.300" opacity=".26" filter="url(#b05)"/><path id="pouchRim" fill="none" stroke="#ffe9ac" stroke-width="1.500" opacity=".6" stroke-linecap="round"/>
+  <g id="jaw"><path d="M24,8C90,17 190,23 258,23Q262,26 256,28C190,30 90,27 20,18Z" fill="#cf7f55"/><path d="M30,13C100,22 190,26 256,25" stroke="#ffd9a2" stroke-width="1.300" fill="none" opacity=".75"/></g>
+  <path d="M-38,14C-42,-10 -24,-29 0,-29C18,-29 30,-20 42,-12C46,0 40,9 31,12C18,17 6,26 -6,37C-26,38 -36,26 -38,14Z" fill="url(#skull)"/>
+  <g id="fluff"></g>
+  <path d="M2,-9C8,-19 24,-17 44,-12C48,-2 44,8 34,12C20,14 8,10 2,2Q-2,-4 2,-9Z" fill="#f2b08a"/><path d="M2,-9C8,-19 24,-17 44,-12" stroke="#fff0d0" stroke-width="1.200" fill="none" opacity=".7"/><path d="M8,9C20,14 34,13 40,7" stroke="#a7503f" stroke-width="2.500" fill="none" opacity=".35" filter="url(#b1)"/>
+  <path d="M36,-14C70,-9 150,2 226,5C250,5 266,10 269,19C271,28 266,33 262,30C261,24 256,22 246,22C180,22 90,17 30,9C36,2 38,-6 36,-14Z" fill="url(#bill)"/>
+  <path d="M36,-14C70,-9 150,2 226,5C250,5 266,10 269,19C271,28 266,33 262,30C261,24 256,22 246,22C180,22 90,17 30,9C36,2 38,-6 36,-14Z" fill="url(#billSh)"/>
+  <path d="M44,-6C100,3 170,10 238,12" stroke="#a65a4c" stroke-width="1.400" fill="none" opacity=".6"/><path d="M40,-12C80,-6 150,4 226,7" stroke="#fffbe8" stroke-width="2.200" fill="none" opacity=".9" stroke-linecap="round"/>
+  <path d="M34,9C90,17 180,22 246,22" stroke="#7c3331" stroke-width="1.600" fill="none" opacity=".75"/>
+  <path d="M250,7C264,10 270,19 269,25C268,32 264,33 262,30C261,22 256,14 250,7Z" fill="#d9632f"/><path d="M256,10Q266,14 267,21" stroke="#ffe0b0" stroke-width="1.400" fill="none"/>
+  <path d="M54,-3q8,2 13,2" stroke="#6b2f30" stroke-width="1.500" fill="none" opacity=".7"/>
+  <g transform="translate(17,-4)"><ellipse rx="8.600" ry="8" fill="#b5594a" opacity=".55"/><circle r="6.700" fill="url(#iris)"/><circle r="3.700" fill="#0a0508"/><circle cx="2.200" cy="-2.500" r="1.900" fill="#fffaf0"/><circle cx="-2" cy="2.400" r=".9" fill="#ffcf9a" opacity=".7"/><path d="M-7.500,-1.500Q-1,-9 7.500,-2" stroke="#6b2b27" stroke-width="1.700" fill="none"/><path id="lid" d="M-8,-1Q0,-10 8,-1Q8,8 0,8T-8,-1Z" fill="#e59a7a"/></g>`;
+const neckSvg=layer(hero,740,60,440,420,`<defs><linearGradient id="nk" gradientUnits="userSpaceOnUse" x1="815" y1="0" x2="905" y2="0"><stop offset="0" stop-color="#c9bbc6"/><stop offset=".55" stop-color="#ecdcd0"/><stop offset="1" stop-color="#fff3df"/></linearGradient></defs>
+  <path id="neck" fill="url(#nk)"/><g id="nf"></g><clipPath id="ncp"><path id="neckClip"/></clipPath><g clip-path="url(#ncp)"><path id="nshade" fill="none" stroke="#3a2850" stroke-width="22" stroke-linecap="round" opacity=".2" filter="url(#b8)"/></g><path id="nrim" fill="none" stroke="#fff6de" stroke-width="4" opacity=".75" filter="url(#b1)" stroke-linecap="round"/><g id="head">${headHtml}</g>`);
+const neckF=[];
+{ const S=spline(N0),g=$('nf');
+  for(let i=0;i<520;i++){const m=11,t=clamp(floor(i/m)/47+rr(-.012,.012),0,1),q=clamp((((i*7)%m)+rr(0,1))/m*2-1,-1,1),p=at(S,t),bl=smooth(.05,.42,t);
+    const [nx,ny,nz]=norm(-sin(p[3])*q*lerp(.45,.95,bl),cos(p[3])*q*lerp(.6,.95,bl)-.15*(1-bl),sqrt(1-q*q*.9)),y=smooth(.45,0,t)*.13+smooth(.75,1,t)*.05;
+    const L=lerp(36,17,smooth(0,.7,t))*rr(.85,1.25),e=document.createElementNS(NS,'path');
+    e.setAttribute('d',vane(L,L*lerp(.36,.3,t)));e.setAttribute('fill',shade(nx,ny,nz,[1,.97-y*.35,.93-y*2.2],rr(.955,1.035)));e.setAttribute('stroke','#6b5a7c');e.setAttribute('stroke-width','.6');e.setAttribute('stroke-opacity','.13');
+    g.appendChild(e);neckF.push({e,t,q:q*.97,a:rr(-9,9)-q*9})}
+  let s='';for(let i=0;i<190;i++){const a=rr(0,TAU),r=sqrt(rnd()),x=-10+cos(a)*r*28,y=1+sin(a)*r*27;if(x>-1&&y>-16&&y<17)continue;const nx=(x+10)/30,ny=(y-1)/42,nz=sqrt(max(0,1-nx*nx-ny*ny));
+    const c=cos(.27),z=sin(.27);s+=`<path transform="translate(${f(x)},${f(y)})rotate(${f(170-y*1.3+rr(-14,14))})" d="${vane(rr(9,14),4.2)}" fill="${shade(nx*c-ny*z,nx*z+ny*c,nz,[1,.95,.87],rr(1.0,1.1))}"/>`}
+  $('fluff').innerHTML=s;
+}
+const crest=[];for(let i=0;i<17;i++){const p=document.createElementNS(NS,'path');p.setAttribute('fill',shade(-.1,-.6+i*.06,.6,[1,.94,.82],rr(.92,1.08)));$('crest').appendChild(p);crest.push({p,x:-24-rr(0,8),y:-17+i*1.9,w:rr(2.2,3.6),L:rr(34,62)*(1-abs(i-7)/15),a:lerp(186,128,i/16),ph:i*.45})}
+
+/* ── near wing: wrist on the grip, flight feathers trailing in the wind ── */
+const wingSvg=layer(hero,540,270,360,230,`<g id="wing"><g id="fl"></g></g>`), covSvg=layer(hero,560,260,340,220,`<g id="cov"></g>`,'mv');
+for(let i=0;i<10;i++){const u=i/9;addF($('fl'),lerp(834,800,u),lerp(422,398,u),lerp(173.5,164,u),quillG(lerp(232,262,sin(u*PI*.8)),19,'url(#prim)','#d9b796',.45),1.3,i*.42)}
+for(let i=0;i<14;i++){const u=i/13;addF($('fl'),lerp(832,752,u),lerp(414,318,pow(u,.9)),lerp(171,151,u),quillG(lerp(196,138,u),22,u<.42?'url(#sec)':shade(-.15,lerp(.25,-.5,u),.75,[1,.97,.95],lerp(.72,.95,u)),'#fff0da',.5),.8,2+i*.35)}
+{ let s='';
+  const row=(n,A,B,bow,a0,a1,l0,l1,w,ao)=>{for(let i=0;i<n;i++){const u=i/(n-1),x=lerp(A[0],B[0],u)+sin(u*PI)*bow+rr(-2,2),y=lerp(A[1],B[1],u)+rr(-1.5,1.5),L=lerp(l0,l1,u)*rr(.94,1.06),ny=lerp(.42,-.72,u);
+    const [a,b,c]=norm(lerp(.3,-.05,(866-x)/130),ny,.8);
+    s+=`<g transform="translate(${f(x)},${f(y)})rotate(${f(lerp(a0,a1,u)+rr(-3,3))})"><path d="${vane(L,w)}" fill="#33274a" opacity=".2" transform="translate(2.500,1.200)"/><path d="${vane(L,w)}" fill="${shade(a,b,c,[1,.97,.94],ao*rr(.95,1.03))}"/>${L>34?`<path d="${barbs(L,w*.9)}" stroke="#7b6a86" stroke-width=".5" opacity=".18" fill="none"/>`:''}<path d="M${f(L*.3)},0H${f(L*.95)}" stroke="#8c7a90" stroke-width=".8" opacity=".3"/><path d="M${f(L*.68)},${f(-w*.5)}Q${f(L*.9)},${f(-w*.35)} ${f(L*.98)},0" stroke="#fffaf0" stroke-width="1.100" opacity=".55" fill="none"/></g>`}};
+  row(16,[846,416],[768,312],8,171,149,122,96,21,.94);
+  row(17,[852,413],[784,303],11,170,147,88,70,19,.97);
+  row(18,[857,411],[798,297],14,169,146,62,50,17,1);
+  row(18,[861,409],[809,294],16,168,146,45,36,15,1.01);
+  row(18,[865,407],[818,294],18,166,146,33,27,13,1.02);
+  row(17,[869,406],[826,297],18,162,144,24,21,11,1.03);
+  s+=`<path d="M826,296C850,312 878,350 872,402" stroke="#fff6e0" stroke-width="3.500" fill="none" opacity=".55" filter="url(#b1)" stroke-linecap="round"/>`;
+  // alula feathers curled over the grip like fingers
+  for(let i=0;i<5;i++){const x=883-i*7.5;s+=`<path d="M${x-9},${402+i*.8}C${x+2},${398+i*.6} ${x+8},${408} ${x+3},${424}Q${x},${428} ${x-3},${423}C${x-1},${413} ${x-5},${410} ${x-13},${412}Z" fill="${shade(.35-i*.08,-.1+i*.05,.8,[1,.97,.94],1-i*.03)}" stroke="#6d5b78" stroke-width=".8" stroke-opacity=".5"/>`}
+  $('cov').innerHTML=s;
+}
+
+/* ───────────────────────── foreground, light, air ───────────────────────── */
+strip(790,120,2300,SPD(905),`<g filter="url(#dof)"><path d="${area(2300,x=>884+4*sin(TAU*3*x/2300),915)}" fill="#2b321f"/>`+grass(2300,x=>906,1500,26,66,['#37431f','#525a2a','#8d843e','#29331d','#c0a455','#46522a'],3.6)+flowers(2300,x=>888,12,8,34,2.700,['#d8482a','lav','dai'])+'</g>');
+{ let d='';for(let i=0;i<60;i++){const r=rr(.8,3);d+=`<circle cx="${f(rr(0,2200))}" cy="${f(rr(220,820))}" r="${f(r)}" fill="#fff0c4" opacity="${f(rr(.2,.75)/sqrt(r))}"/>`}
+  strip(200,660,2200,.5,d,20);strip(200,660,1900,.95,d.replace(/#fff0c4/g,'#ffe2a6'),30,700)}
+{ let r='';for(let i=0;i<13;i++){const a=rr(PI*.52,PI*1.32),w=rr(.012,.045),L=1500;r+=`<path d="M${SX},${SY}L${f(SX+cos(a-w)*L)},${f(SY+sin(a-w)*L)}L${f(SX+cos(a+w)*L)},${f(SY+sin(a+w)*L)}Z"/>`}
+  layer(clip,0,0,1600,900,`<defs><radialGradient id="rg" gradientUnits="userSpaceOnUse" cx="${SX}" cy="${SY}" r="1000"><stop offset="0" stop-color="#ffe0a0" stop-opacity=".3"/><stop offset="1" stop-color="#ffd08a" stop-opacity="0"/></radialGradient></defs><g fill="url(#rg)" filter="url(#b20)">${r}</g>`,'rays');
+  layer(clip,0,0,1600,900,`<circle cx="${SX}" cy="${SY}" r="720" fill="url(#bloom)"/><rect width="1600" height="900" fill="url(#vig)"/>`).style.willChange='transform'}
+
+/* ───────────────────────── animation ───────────────────────── */
+let S=1;
+function fit(){const W=innerWidth,H=innerHeight;S=min(max(W/1600,H/900),W/760,H/770);
+  stage.style.setProperty('--s',S+'px');stage.style.left=(W-1600*S)*.5+'px';const sh=900*S;stage.style.top=(H-sh)*(sh>H?.5:.62)+'px';
+  stage.className=sh<H-1?'tall':1600*S<W-1?'wide':'';
+  $('view').style.background=1600*S<W-1?'#12101c':`linear-gradient(#263f70,#35548a ${(H-sh)*.62}px,#2b321f ${(H-sh)*.62+sh/2}px,#2b321f ${(H-sh)*.62+sh}px,#171c12)`}
+addEventListener('resize',fit);fit();
+const tf=(e,v)=>e.setAttribute('transform',v), E=Object.fromEntries('sw0 sw1 sLeg sBody sNeck sHead cN cF pN pF lNT lNS lFT lFS fN fF cog ring chain neck nrim nshade head pouch pouchA pouchB pouchRim veins lid jaw mouth neckClip wing cov wingF'.split(' ').map(i=>[i,$(i)]));
+E.sBody.innerHTML=`<path d="${tubePath(BODY,1)}"/><path d="M600,430L520,470L600,470Z"/>`;
+const rot=(p,o,a)=>{const c=cos(a),s=sin(a),x=p[0]-o[0],y=p[1]-o[1];return[o[0]+x*c-y*s,o[1]+x*s+y*c]};
+let sag=0,sagV=0,sway=0,swayV=0,lastBy=0;
+
+function frame(t,dt){
+  const th=t*.64*TAU, wheel=th*R2/R1, dist=wheel*WR;           // one drive ratio links pedals, chain, wheels and road
+  for(const q of strips){const o=(((dist*q.speed+t*q.drift+q.start)%q.T)+q.T)%q.T;q.s.style.transform=`translate3d(${-o*S}px,0,0)`}
+  const sh=dist%RT+1200;
+  road.style.transform=`matrix3d(1,0,0,0,${RC*rk},${HORIZON*rk},0,${rk/S},0,0,1,0,${S*(RC*w0-sh)},${S*(HORIZON*w0+270)},0,${w0})`;
+  hero.style.transform=`translate3d(${S*(7*sin(t*.43)+4*sin(t*.71))}px,${S*(.55*sin(t*23)*sin(t*3.1)+.4*sin(t*31+1))}px,0)`;
+  wheelR.style.transform=wheelF.style.transform=`rotate(${wheel*D%360}deg)`;
+
+  // body: two gentle pushes per crank turn, plus breathing
+  const by=2.6*sin(th*2+.6)+.8*sin(t*1.7), br=(.9*sin(th+.4)+.5*sin(th*2)+.5*sin(t*.6))/D, B=p=>{const q=rot(p,SEAT,br);return[q[0],q[1]+by*.8]};
+  const bodyCss=(svg,x,y)=>{svg.style.transformOrigin=`${(SEAT[0]-x)*S}px ${(SEAT[1]-y)*S}px`;svg.style.transform=`translate3d(0,${by*.8*S}px,0) rotate(${br}rad)`};
+  bodyCss(bodySvg,500,200); tf(E.sBody,`translate(0,${f(by)})rotate(${f(br*D)},690,480)`);
+
+  // legs by inverse kinematics onto the pedals
+  let sl='';
+  for(const [n,o] of [['N',0],['F',PI]]){
+    const a=th+o,P=[BB[0]+cos(a)*CR,BB[1]+sin(a)*CR],hp=B(n=='N'?HIP:[HIP[0]+8,HIP[1]-2]),fa=(9+11*sin(a-.5))/D;
+    const k=rot([-19,-39],[0,0],fa),A=[P[0]+k[0],P[1]+k[1]],dx=A[0]-hp[0],dy=A[1]-hp[1],d=min(hypot(dx,dy),L1+L2-.5);
+    const t1=atan2(dy,dx)-acos((d*d+L1*L1-L2*L2)/(2*d*L1)),K=[hp[0]+cos(t1)*L1,hp[1]+sin(t1)*L1],t2=atan2(A[1]-K[1],A[0]-K[0]);
+    tf(E['c'+n],`translate(${BB})rotate(${f(a*D%360)})`);tf(E['p'+n],`translate(${f(P[0])},${f(P[1])})rotate(${f(fa*D)})`);
+    tf(E[`l${n}T`],`translate(${f(hp[0])},${f(hp[1])})rotate(${f(t1*D)})`);tf(E[`l${n}S`],`translate(${f(K[0])},${f(K[1])})rotate(${f(t2*D)})`);tf(E['f'+n],`translate(${f(A[0])},${f(A[1])})rotate(${f(fa*D)})`);
+    sl+=`M${f(hp[0])},${f(hp[1])}L${f(K[0])},${f(K[1])}L${f(A[0])},${f(A[1])}l50,26`;
+  }
+  E.sLeg.setAttribute('d',sl);
+  tf(E.ring,`rotate(${f(th*D%360)})`);tf(E.cog,`rotate(${f(wheel*D%360)})`);E.chain.setAttribute('stroke-dashoffset',f(-(th*R2)%8.1));
+  let sp='';for(let i=0;i<10;i++){const a=wheel+i/10*TAU;sp+=`l${f(cos(a)*106)},${f(sin(a)*106)}l${f(-cos(a)*106)},${f(-sin(a)*106)}`}
+  E.sw0.setAttribute('d','M'+Rw+sp);E.sw1.setAttribute('d','M'+Fw+sp);
+
+  // head: birds hold it steady while the body moves beneath; now and then it nods or looks around
+  const nod=pow(max(0,sin(t*.37)),12), look=smooth(-.2,.9,sin(t*.23+2));
+  const hx=880+3*sin(t*.8)+by*.25+look*7-nod*3, hy=147+by*.35+2.2*sin(t*1.1+1)+nod*9-look*5, ha=13.5+1.6*sin(th*2-.5)*.5+1.7*sin(t*.9)+nod*9-look*4;
+  const b0=B(N0[0]),b1=B(N0[1]),dhx=hx-880,dhy=hy-147;
+  const NP=spline([[b0[0],b0[1],60],[b1[0],b1[1],54],[N0[2][0]+dhx*.5+1.2*sin(th*2),N0[2][1]+dhy*.5+by*.3,35],[N0[3][0]+dhx*.85,N0[3][1]+dhy*.85,26],[N0[4][0]+dhx,N0[4][1]+dhy,25]]);
+  const nd=tubePath(NP,.96);E.neck.setAttribute('d',nd);E.sNeck.setAttribute('d',nd);E.neckClip.setAttribute('d',nd);
+  for(const q of neckF){const p=at(NP,q.t),s=side(p,q.q),w=2.6*sin(t*9+q.t*14+q.q*2)*(.4+abs(q.q));tf(q.e,`translate(${f(s[0])},${f(s[1])})rotate(${f(p[3]*D+180+q.a+w)})`)}
+  let rm='',ns='';for(let i=9;i<=46;i++){const s=side(NP[i],.9);rm+=(i>9?'L':'M')+f(s[0])+','+f(s[1])}for(let i=20;i<=44;i++){const s=side(NP[i],-.8);ns+=(i>20?'L':'M')+f(s[0])+','+f(s[1])}
+  E.nrim.setAttribute('d',rm);E.nshade.setAttribute('d',ns);
+  const ht=`translate(${f(hx)},${f(hy)})rotate(${f(ha)})`;tf(E.head,ht);tf(E.sHead,ht);
+
+  // throat pouch: a damped spring driven by the bobbing
+  const acc=(by-lastBy)/max(dt,.004);lastBy=by;sagV+=(-sag*130-sagV*5+acc*4.2)*dt;sag=clamp(sag+sagV*dt,-9,9);swayV+=(-sway*70-swayV*3.5+sin(t*2.3)*90+sin(t*5.1)*70)*dt;sway=clamp(sway+swayV*dt,-6,6);
+  const g=sag,w=sway,jw=.5+.7*sin(t*1.3)+nod*7;tf(E.jaw,`rotate(${f(jw)},26,10)`);
+  const ty=25+jw*4, pd=`M256,${f(ty)}C${f(224+w)},${f(42+g*.4+jw*3)} ${f(168+w)},${f(67+g)} ${f(112+w)},${f(76+g)}C${f(70+w*.6)},${f(83+g)} ${f(26+w*.3)},${f(74+g*.6)} -6,38`, pc=pd+`L22,8C90,17 190,${f(23+jw*2)} 256,${f(ty)}Z`;
+  E.pouch.setAttribute('d',pc);E.pouchA.setAttribute('d',pc);E.pouchB.setAttribute('d',pc);
+  E.mouth.setAttribute('d',`M30,0L240,14L256,${f(ty)}Q130,${f(26+jw*2)} 16,14Z`);E.pouchRim.setAttribute('d',`M250,${f(ty+4)}C${f(222+w)},${f(42+g*.4+jw*3)} ${f(168+w)},${f(65.5+g)} ${f(124+w)},${f(73+g)}`);
+  let vn='';for(let i=0;i<0;i++){const u=i/8,x0=34+u*190,y0=19+u*8,dp=(1-pow(u*1.05-.3,2)*1.5)*46;vn+=`M${f(x0)},${f(y0)}C${f(x0-4+w*.3)},${f(y0+dp*.4)} ${f(x0-14+w*.8)},${f(y0+dp*.7+g*.6)} ${f(x0-20+w)},${f(y0+max(4,dp*.92)+g*.8)}`}
+  vn+=`M10,46C${f(60+w)},${f(64+g)} ${f(140+w)},${f(58+g)} 220,${f(37+g*.4)}M14,34C${f(60+w)},${f(50+g*.7)} ${f(140+w)},${f(45+g*.7)} 226,${f(31+jw)}M18,24C${f(70+w)},${f(36+g*.4)} ${f(150+w)},${f(35+g*.4)} 236,${f(28+jw)}M12,58C${f(60+w)},${f(74+g)} ${f(120+w)},${f(68+g)} 190,${f(52+g*.7)}M60,${f(22)}q-6,14 -20,22M112,${f(26)}q-6,16 -22,27M160,${f(28)}q-6,12 -20,20`;E.veins.setAttribute('d',vn);
+  for(const c of crest){const a=(c.a+7*sin(t*7.5-c.ph)+4*sin(t*12.3+c.ph*2))/D,b=a+(.35*sin(t*9-c.ph-1)-.12),L=c.L,x=c.x+cos(a)*L*.5,y=c.y+sin(a)*L*.5;const nx=-sin(a)*c.w,ny=cos(a)*c.w,e=f(x+cos(b)*L*.55)+','+f(y+sin(b)*L*.55);c.p.setAttribute('d',`M${f(c.x+10-nx)},${f(c.y-ny)}Q${f(x-nx)},${f(y-ny)} ${e}Q${f(x+nx)},${f(y+ny)} ${f(c.x+10+nx)},${f(c.y+ny)}Z`)}
+  const bl=t%4.3,b2=(t+1.7)%11.9,lid=max(0,1-abs(bl-3.9)/.085,1-abs(b2-9)/.085);tf(E.lid,`translate(0,${f(-8*(1-min(1,lid*1.3)))})scale(1,${f(min(1,lid*1.3))})`);
+
+  // wing stays planted on the bar while the shoulder rides with the body
+  const s1=B(SH),va=atan2(SH[1]-WR0[1],SH[0]-WR0[0]),vb=atan2(s1[1]-WR0[1],s1[0]-WR0[0]),k=hypot(s1[0]-WR0[0],s1[1]-WR0[1])/hypot(SH[0]-WR0[0],SH[1]-WR0[1]),wr=vb-va;
+  tf(E.wing,`translate(${WR0})rotate(${f(wr*D*1.0)})scale(${k.toFixed(4)})translate(${-WR0[0]},${-WR0[1]})`);
+  covSvg.style.transformOrigin=`${(WR0[0]-560)*S}px ${(WR0[1]-260)*S}px`;covSvg.style.transform=`rotate(${wr}rad) scale(${k})`;
+  for(const q of flut)tf(q.e,`translate(${f(q.x)},${f(q.y)})rotate(${f(q.a+q.amp*(sin(t*8.5-q.ph)+.6*sin(t*13.7+q.ph*1.7)))})`);
+
+  for(const q of gulls){const x=((q.x+t*q.v)%1800)-100,y=q.y+7*sin(t*.5+q.ph),gl=smooth(-.3,.4,sin(t*.7+q.ph)),a=(.25+.65*sin(t*q.w+q.ph))*gl+.35*(1-gl),n=q.k;q.p.setAttribute('stroke-width',f(n*.17));
+    q.p.setAttribute('d',`M${f(x-n*1.9)},${f(y-n*a*.9+n*.25)}Q${f(x-n)},${f(y-n*a-n*.25)} ${f(x)},${f(y)}Q${f(x+n)},${f(y-n*a-n*.25)} ${f(x+n*1.9)},${f(y-n*a*.9+n*.25)}M${f(x-n*.12)},${f(y+n*.06)}l${f(n*.4)},${f(n*.05)}`)}
+}
+let last=0,T=0;
+const still=new URLSearchParams(location.search).get('t'); // ?t=3.2 freezes a moment
+if(still!==null){for(let i=90;i>=0;i--)frame(max(0,+still-i/60),1/60);$('veil').remove()}
+else{const loop=n=>{const dt=min(.05,(n-(last||n))/1000);last=n;T+=dt;frame(T,dt||.016);requestAnimationFrame(loop)};
+  requestAnimationFrame(n=>{loop(n);setTimeout(()=>$('veil').style.opacity=0,250)});setTimeout(()=>$('veil').remove(),2600)}
+</script>
+<a id="ps-back" href="/picks/blow-everyone-away">Back to Prompt Spellsmith</a>
+</body>
+</html>
