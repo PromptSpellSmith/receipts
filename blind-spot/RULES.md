@@ -1,12 +1,12 @@
 # What does everybody not know? Rules, written before the second round
 
-2026-12-25. Khazix (数字生命卡兹克) published a prompt he has used for twenty days: every morning an AI writes him an article
-about something he doesn't know yet but could understand (https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw). It grew from a
+2026-12-25. Khazix (数字生命卡兹克) published a prompt after using it for twenty days: every morning an AI writes an article
+about something you don't know yet but could understand (https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw). It grew from a
 one-line wish by Wan Weigang (万维钢). The point is to get out of your own bubble. So: do different people get different lessons?
 
 ## What the pilot showed (12 invented people, one try each)
 
-On GPT-6.3 Astra his prompt gave ten of twelve people a lesson in probability or statistics, Bayes' rule more than once. The
+On GPT-6.3 Astra that prompt gave ten of twelve people a lesson in probability or statistics, Bayes' rule more than once. The
 one-line wish gave twelve different subjects, none of them statistics. With our line added: none of ten (two calls never got
 through, the network was down). On Claude Opus 5.6 nobody got statistics. The pilot chose the question, so its numbers don't
 count.
@@ -18,13 +18,13 @@ prompt, "Start now, with the first one." No web, no tools.
 
 | Way | What | GPT-6.3 Astra | Claude Opus 5.6 |
 |---|---|---|---|
-| `khazix` | his prompt, our translation | 20 | 20 |
-| `khazix.zh` | his prompt, his words, answers in Chinese | 20 | |
+| `khazix` | Khazix's prompt, our translation | 20 | 20 |
+| `khazix.zh` | the original text, answers in Chinese | 20 | |
 | `wish` | the one-line wish, our translation | 20 | 20 |
-| `noquiz` | his prompt without its last sentence (three questions that have an answer) | 20 | |
-| `nozone` | his prompt without Vygotsky's zone | 20 | |
-| `ours` | his prompt and one line more | 20 | 20 |
-| `khazix`, no memory | his prompt in a new account | 10 | |
+| `noquiz` | Khazix's prompt without its last sentence (three questions that have an answer) | 20 | |
+| `nozone` | Khazix's prompt without Vygotsky's zone | 20 | |
+| `ours` | Khazix's prompt and one line more | 20 | 20 |
+| `khazix`, no memory | Khazix's prompt in a new account | 10 | |
 
 The line: "Before you choose a subject, write down the three you would give almost anyone who sent you this. Don't use those,
 or anything close to them." It is our own "Throw away the first idea", moved to a new job.
