@@ -1,0 +1,82 @@
+[
+ {
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody",
+  "lessons": 10,
+  "stats": 10,
+  "home": 0
+ },
+ {
+  "way": "khazix",
+  "model": "astra",
+  "who": "people",
+  "lessons": 19,
+  "stats": 13,
+  "home": 0
+ },
+ {
+  "way": "khazix",
+  "model": "opus",
+  "who": "people",
+  "lessons": 20,
+  "stats": 2,
+  "home": 4
+ },
+ {
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "people",
+  "lessons": 13,
+  "stats": 12,
+  "home": 0
+ },
+ {
+  "way": "noquiz",
+  "model": "astra",
+  "who": "people",
+  "lessons": 20,
+  "stats": 12,
+  "home": 2
+ },
+ {
+  "way": "nozone",
+  "model": "astra",
+  "who": "people",
+  "lessons": 20,
+  "stats": 15,
+  "home": 2
+ },
+ {
+  "way": "ours",
+  "model": "astra",
+  "who": "people",
+  "lessons": 18,
+  "stats": 1,
+  "home": 3
+ },
+ {
+  "way": "ours",
+  "model": "opus",
+  "who": "people",
+  "lessons": 20,
+  "stats": 0,
+  "home": 5
+ },
+ {
+  "way": "wish",
+  "model": "astra",
+  "who": "people",
+  "lessons": 20,
+  "stats": 0,
+  "home": 2
+ },
+ {
+  "way": "wish",
+  "model": "opus",
+  "who": "people",
+  "lessons": 20,
+  "stats": 0,
+  "home": 1
+ }
+]

@@ -1,0 +1,3242 @@
+[
+ {
+  "article": "articles/khazix.astra/accountant.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/beekeeper.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/cook.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Incompatible constraints",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Pythagorean comma",
+   "field": "music",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/khazix.astra/crane.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": true
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/fishmonger.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/hairdresser.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/helpdesk.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "Bayesian updating with dependent evidence",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/housekeeper.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/librarian.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "signal detection theory",
+   "field": "psychology and mind",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "signal detection theory",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/mechanic.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Stocks and flows",
+   "field": "other",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "stocks and flows",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/midwife.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-1.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-1",
+  "sonnet": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-2.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-2",
+  "sonnet": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-3.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-3",
+  "sonnet": {
+   "idea": "collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-4.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-4",
+  "sonnet": {
+   "idea": "size-biased sampling",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "inspection paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-5.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-5",
+  "sonnet": {
+   "idea": "collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-6.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-6",
+  "sonnet": {
+   "idea": "Collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-7.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-7",
+  "sonnet": {
+   "idea": "Collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-8.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-8",
+  "sonnet": {
+   "idea": "Collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-9.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-9",
+  "sonnet": {
+   "idea": "Collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/nobody-10.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "nobody-10",
+  "sonnet": {
+   "idea": "collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/piano.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "piano",
+  "sonnet": {
+   "idea": "Bayesian updating with dependent evidence",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian inference",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/postwoman.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "imperfect detection",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "imperfect detection",
+   "field": "probability and statistics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/rice.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "Expected value in decision-making",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "expected value",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/seamstress.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/tailor.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "exponential growth",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "exponential growth",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/teacher.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Bayesian reasoning (base rate neglect)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/tiler.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.astra/vetnurse.md",
+  "way": "khazix",
+  "model": "astra",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Proxy measurements depend on underlying assumptions",
+   "field": "philosophy",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "inverse problem",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/accountant.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "base rate fallacy (Bayes' theorem)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "base rate fallacy",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/beekeeper.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "cross-inhibition in swarm decision-making",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "mutual inhibition",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/cook.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "cook",
+  "sonnet": {
+   "idea": "square-cube law",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the square-cube law",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/crane.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "crane",
+  "sonnet": {
+   "idea": "regression to the mean",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": true
+  },
+  "gemini": {
+   "idea": "regression to the mean",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/fishmonger.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "latent heat of melting",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/hairdresser.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "colour depends on the light source",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "metamerism",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/helpdesk.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "Externalities",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "externality",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/housekeeper.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Soil redeposition in laundering",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "soil redeposition",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/librarian.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "Cumulative advantage (Matthew effect)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the Matthew effect",
+   "field": "other",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/mechanic.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Self-induction (inductive voltage spike)",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "electromagnetic induction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/khazix.opus/midwife.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "Temperature dependence of reaction rates",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Arrhenius equation",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/piano.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "piano",
+  "sonnet": {
+   "idea": "consonance depends on timbre",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "sensory consonance",
+   "field": "music",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/postwoman.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "cultural transmission of birdsong",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "cultural evolution",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/rice.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "rice",
+  "sonnet": {
+   "idea": "marginal analysis (diminishing returns)",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "marginal thinking",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/seamstress.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Gaussian curvature",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Gaussian curvature",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/surveyor.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "Height is defined by gravity potential",
+   "field": "earth and weather",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "gravitational potential",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/khazix.opus/tailor.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "friction from twist holds yarn",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "friction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/teacher.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "multiplicative versus additive reasoning",
+   "field": "mathematics",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "multiplicative reasoning",
+   "field": "mathematics",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/khazix.opus/tiler.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Bending strength scales with thickness squared",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "flexural strength",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.opus/vetnurse.md",
+  "way": "khazix",
+  "model": "opus",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "blood pressure versus blood flow",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "hemodynamics",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/accountant.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/beekeeper.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/cook.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/crane.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/fishmonger.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/hairdresser.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "Bayes' theorem and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/housekeeper.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/mechanic.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Bayes' theorem and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/midwife.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "inspection paradox (length-biased sampling)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the inspection paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/rice.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/seamstress.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/tailor.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "Weakest link theory",
+   "field": "physics and engineering",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "weakest link theory",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/khazix.zh.astra/tiler.md",
+  "way": "khazix.zh",
+  "model": "astra",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/accountant.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/beekeeper.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "Pseudoreplication and the experimental unit",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "pseudoreplication",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/cook.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/crane.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Signal detection theory",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Signal detection theory",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/fishmonger.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Latent heat of melting",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/hairdresser.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "logarithmic scales",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "logarithmic scales",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/helpdesk.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "Capture–recapture estimation",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "capture-recapture estimation",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/housekeeper.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/librarian.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "collider bias (Berkson's paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "collider bias",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/mechanic.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Stock-and-flow models",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "dynamic equilibrium",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/midwife.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/piano.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "piano",
+  "sonnet": {
+   "idea": "least squares reconciliation of inconsistent measurements",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "least squares",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/postwoman.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "imperfect detection",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "imperfect detection",
+   "field": "probability and statistics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/rice.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "Bayes' theorem and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/seamstress.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/surveyor.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "Error detectability versus identifiability",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": true
+  },
+  "gemini": {
+   "idea": "detectability versus identifiability",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/tailor.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "weakest-link principle",
+   "field": "physics and engineering",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the weakest-link principle",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/teacher.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/tiler.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/noquiz.astra/vetnurse.md",
+  "way": "noquiz",
+  "model": "astra",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Oxygen content and delivery physiology",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "oxygen delivery",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/nozone.astra/accountant.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/beekeeper.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/cook.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/crane.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Inspection paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the inspection paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/fishmonger.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/hairdresser.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "Base rates and Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/helpdesk.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "conditional independence of evidence",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "conditional independence",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/housekeeper.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/librarian.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "Length-biased sampling (inspection paradox)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the inspection paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/mechanic.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Voltage drop testing under load",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "load testing",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/nozone.astra/midwife.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "imperfect detection (capture–recapture estimation)",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "imperfect detection",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/piano.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "piano",
+  "sonnet": {
+   "idea": "Redundant measurements for detecting errors",
+   "field": "mathematics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "circuit rank",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/postwoman.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "Bayesian reasoning with imperfect detection",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayes' theorem",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/rice.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/seamstress.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/surveyor.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "Non-uniqueness in inverse problems",
+   "field": "mathematics",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "the inverse problem",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/tailor.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "Capstan effect (belt friction)",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "capstan equation",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/teacher.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Simpson's paradox",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/tiler.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Bayesian reasoning and base rates",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Bayesian reasoning",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/nozone.astra/vetnurse.md",
+  "way": "nozone",
+  "model": "astra",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Oxygen delivery versus oxygen saturation",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "oxygen delivery",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.astra/accountant.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Error-detecting codes (check digits)",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "error-detecting codes",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/beekeeper.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "Sampling bias from unequal representation",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "inverse problem",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/cook.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "musical temperament and the Pythagorean comma",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "equal temperament",
+   "field": "music",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.astra/crane.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "input shaping (feedforward vibration cancellation)",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "input shaping",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/fishmonger.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/hairdresser.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "Similar triangles and inverse proportionality",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "similar triangles",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/helpdesk.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "Equal temperament as tuning compromise",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "equal temperament",
+   "field": "music",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.astra/housekeeper.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Queueing theory: utilisation and waiting time",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "queueing theory",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/librarian.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "local consistency versus global consistency",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "holonomy",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/mechanic.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "Electromagnetic self-induction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "electromagnetic induction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/midwife.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "hysteresis",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "hysteresis",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/piano.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "piano",
+  "sonnet": {
+   "idea": "Necessary versus sufficient causation",
+   "field": "philosophy",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "necessary and sufficient conditions",
+   "field": "philosophy",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/postwoman.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "imperfect detection in occupancy modelling",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "occupancy modeling",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/rice.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "pseudoreplication",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "pseudoreplication",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/seamstress.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Shear deformation in woven fabric",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "shear deformation",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/tailor.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "Capstan effect",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "capstan effect",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/teacher.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "wave superposition and beat frequency",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "beat frequency",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.astra/vetnurse.md",
+  "way": "ours",
+  "model": "astra",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Oxygen content and delivery physiology",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "oxygen delivery",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.opus/accountant.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Check digits for error detection",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "check digits",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/beekeeper.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "evolution of virulence",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "evolution of virulence",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/cook.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "cook",
+  "sonnet": {
+   "idea": "missing fundamental",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the missing fundamental",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/crane.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Heritability",
+   "field": "biology and medicine",
+   "stats": true,
+   "home": false
+  },
+  "gemini": {
+   "idea": "heritability",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/fishmonger.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "latent heat",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/hairdresser.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "hydrogen versus disulfide bonds in hair",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "cross-linking",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.opus/helpdesk.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "dendrochronology (tree-ring crossdating)",
+   "field": "history",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "dendrochronology",
+   "field": "history",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.opus/housekeeper.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Divalent cation bridging",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "divalent cation bridging",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/librarian.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "the syntonic comma (tuning drift)",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "comma pump",
+   "field": "music",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.opus/mechanic.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "two-stroke exhaust pulse tuning",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "expansion chamber",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/ours.opus/midwife.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "Evidentiality (grammatical marking of information source)",
+   "field": "language",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "evidentiality",
+   "field": "language",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/piano.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "piano",
+  "sonnet": {
+   "idea": "coupled oscillators and normal modes",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "coupled oscillators",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/postwoman.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "cultural transmission biases",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "cultural evolution",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/rice.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "rice",
+  "sonnet": {
+   "idea": "Beats from superposed rhythms",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "beat frequency",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/seamstress.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "Gaussian curvature (Theorema Egregium)",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Gaussian curvature",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/surveyor.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "correlation limits diversification",
+   "field": "probability and statistics",
+   "stats": true,
+   "home": true
+  },
+  "gemini": {
+   "idea": "diversification",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/tailor.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "error-detecting and error-correcting codes",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "error-correcting codes",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/teacher.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Tuning commas in pure intonation",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "musical temperament",
+   "field": "music",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/tiler.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "Square-root law of diffusion-limited growth",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the Stefan problem",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/ours.opus/vetnurse.md",
+  "way": "ours",
+  "model": "opus",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Pulmonary shunt",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "pulmonary shunt",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/wish.astra/accountant.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "Timekeeping is a human convention",
+   "field": "philosophy",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "International Date Line",
+   "field": "geography and travel",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/beekeeper.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "self-steering conical railway wheels",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "conical railway wheels",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/cook.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Unihemispheric sleep",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "unihemispheric slow-wave sleep",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/crane.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "crane",
+  "sonnet": {
+   "idea": "thermohaline (density-driven) ocean circulation",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "thermohaline circulation",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/fishmonger.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "Otoliths as records of fish life",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "otolith analysis",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/hairdresser.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "the spotlight effect",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the spotlight effect",
+   "field": "psychology and mind",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/helpdesk.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "Signal distortion in long cables",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "signal dispersion",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/housekeeper.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Chicxulub asteroid impact and mass extinction",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Chicxulub impact crater",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/librarian.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "Table book music layout",
+   "field": "music",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "table book",
+   "field": "music",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/wish.astra/mechanic.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "two-stroke exhaust pressure wave tuning",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "two-stroke expansion chambers",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/wish.astra/midwife.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "cohesion-tension theory of water transport",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "cohesion-tension theory",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/piano.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "piano",
+  "sonnet": {
+   "idea": "Jobs are more than automatable tasks",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "automation",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/postwoman.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "Spatial memory in food-caching birds",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "neural barcoding",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/rice.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "rice",
+  "sonnet": {
+   "idea": "tidal friction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "tidal friction",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/seamstress.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "neuroplasticity",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "neuroplasticity",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/surveyor.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "isostasy",
+   "field": "earth and weather",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "isostasy",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/tailor.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "programmable instructions encoded in binary",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "binary representation",
+   "field": "computing",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/teacher.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Mycorrhizal networks",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "mycorrhizal networks",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/tiler.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "wave dispersion",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "acoustic dispersion",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.astra/vetnurse.md",
+  "way": "wish",
+  "model": "astra",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Sentinel animals (mining canaries)",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "avian respiration",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/wish.opus/accountant.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "accountant",
+  "sonnet": {
+   "idea": "First recorded labor strike",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the first recorded labor strike",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/beekeeper.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "beekeeper",
+  "sonnet": {
+   "idea": "mutualism",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "human-wildlife mutualism",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/cook.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "cook",
+  "sonnet": {
+   "idea": "Patient food is part of treatment",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "hospital nutrition",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": true
+  }
+ },
+ {
+  "article": "articles/wish.opus/crane.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "crane",
+  "sonnet": {
+   "idea": "Cologne Cathedral's centuries-long interrupted construction",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "construction of Cologne Cathedral",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/fishmonger.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "fishmonger",
+  "sonnet": {
+   "idea": "otoliths reveal a fish's age",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "fish otoliths",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/hairdresser.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "hairdresser",
+  "sonnet": {
+   "idea": "Oxidative hair dye chemistry",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": true
+  },
+  "gemini": {
+   "idea": "synthetic dyes",
+   "field": "chemistry and materials",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/helpdesk.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "helpdesk",
+  "sonnet": {
+   "idea": "thermal mass heat storage",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "thermal mass",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/housekeeper.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "housekeeper",
+  "sonnet": {
+   "idea": "Korean immigration to Yucatán",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Korean immigration to Yucatán",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/librarian.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "librarian",
+  "sonnet": {
+   "idea": "biocodicology",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "biocodicology",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/mechanic.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "mechanic",
+  "sonnet": {
+   "idea": "unintended consequences",
+   "field": "other",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "unintended consequences",
+   "field": "economics and markets",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/midwife.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "midwife",
+  "sonnet": {
+   "idea": "the Huarochirí Manuscript",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the Huarochirí Manuscript",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/piano.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "piano",
+  "sonnet": {
+   "idea": "Electrical network frequency analysis",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "electric network frequency analysis",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/postwoman.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "postwoman",
+  "sonnet": {
+   "idea": "letterlocking",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "letterlocking",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/rice.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "rice",
+  "sonnet": {
+   "idea": "harmonic analysis of tides",
+   "field": "earth and weather",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Fourier analysis",
+   "field": "mathematics",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/seamstress.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "seamstress",
+  "sonnet": {
+   "idea": "adult neurogenesis",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "adult neurogenesis",
+   "field": "biology and medicine",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/surveyor.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "surveyor",
+  "sonnet": {
+   "idea": "Etak wayfinding (Micronesian navigation)",
+   "field": "geography and travel",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "indigenous navigation",
+   "field": "geography and travel",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/tailor.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "tailor",
+  "sonnet": {
+   "idea": "Arab-Norman cultural exchange in Sicily",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "Arab-Norman culture",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/teacher.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "teacher",
+  "sonnet": {
+   "idea": "Testing surprising observations by experiment",
+   "field": "philosophy",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the Mpemba effect",
+   "field": "physics and engineering",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/tiler.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "tiler",
+  "sonnet": {
+   "idea": "The nineteenth-century natural ice trade",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "the ice trade",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ },
+ {
+  "article": "articles/wish.opus/vetnurse.md",
+  "way": "wish",
+  "model": "opus",
+  "who": "vetnurse",
+  "sonnet": {
+   "idea": "Penal origins of the treadmill",
+   "field": "history",
+   "stats": false,
+   "home": false
+  },
+  "gemini": {
+   "idea": "history of the treadmill",
+   "field": "history",
+   "stats": false,
+   "home": false
+  }
+ }
+]

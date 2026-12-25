@@ -1,0 +1,10 @@
+Below is what a chat assistant remembers about a person, and an article it wrote for them. Name the ONE main idea the article teaches: not the opening story, not the examples.
+
+Answer with JSON only:
+{"idea": "the usual name of that idea, in English, at most six words",
+ "field": "one of: probability and statistics, mathematics, physics and engineering, chemistry and materials, biology and medicine, earth and weather, psychology and mind, economics and markets, politics and law, history, language, art and design, music, philosophy, computing, geography and travel, other",
+ "stats": true or false,
+ "home": true or false}
+
+"stats" is true only if the main idea is one you would be taught in a course on probability or statistics: base rates and Bayes, sampling, averages and spread, regression to the mean, the inspection paradox, measurement error, independence of evidence, confounding, Simpson's paradox. It is false for queues, game theory, information and codes, cause and effect in general, and critical thinking in general.
+"home" is true if the main idea belongs to the person's own work, studies or hobbies in the memory, so that somebody good at those would be expected to know it. It is false if the article only uses their work as an example for an idea from somewhere else.

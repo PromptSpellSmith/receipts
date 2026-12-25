@@ -12,7 +12,13 @@ Our tests of prompts, with what you need to prove us wrong: the rules we wrote f
 | [Say what's wrong, or name the fix?](name-the-fix) | Naming a rough fix makes it worse, three times of three | Only once of three, on Opus. The other two came out right however we asked, 36 of 36. A smaller model needed to hear what was wrong, too | 85 |
 | [What does each part of the pelican prompt buy?](pelican) | "Blow everyone away" makes it look painted | It bought a sunset, a moon and two chains that run backwards. Six words about light bought the light, for two thirds of the price | 30 |
 
-We were wrong about something in all three. The wrong guesses are still in each `RULES.md`.
+One more has no code to score it, so two models read the results. CI only counts their verdicts again:
+
+| We asked | We guessed | What happened | Lessons |
+|---|---|---|---|
+| [Does everybody get their own lesson?](blind-spot) | With the prompt as published, most get statistics. One more line stops it | 13 of 19 got statistics, and 1 of 18 with the line. We also bet that the quiz at the end was to blame. It wasn't | 180 |
+
+We were wrong about something in all four. The wrong guesses are still in each `RULES.md`.
 
 ## Check us
 
@@ -26,6 +32,7 @@ npm run check
 name-the-fix: 85 of 85 score what we published
 phone-wire: 10 of 10 score what we published
 pelican: 30 of 30 score what we published
+blind-spot: 10 of 10 score what we published
 ```
 
 (The tenth in phone-wire is the broken scene everyone started from.)
@@ -56,7 +63,7 @@ Your agent runs with whatever permissions you give it. A container is a good ide
 
 - Three runs for each way of asking is few. It finds big differences, not small ones.
 - Two models, both from Anthropic. Small files, and every agent could look at its work in a browser.
-- This repository is newer than the tests, so git can't prove that these three `RULES.md` came first. You have our word for them. From the next test on, the commits will show it.
+- This repository is newer than the tests, so git can't prove that these `RULES.md` came first. You have our word for them. That goes for blind-spot too: its rules were committed before the runs, but in our private notes.
 - We hadn't saved the nine phone-wire files. We rebuilt them by replaying the commands in the agents' logs, and all nine score exactly what we had published.
 - Phone-wire is allowed to move by 0.02. Its pixels are drawn by software 3D, and Intel and ARM don't round alike. The first run of our own CI failed on that. The gaps we report there are 0.69 and up.
 - The scripts can't check everything. Six voters and our own eyes are in the pelican results too, and marked as such.

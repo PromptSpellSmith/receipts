@@ -1,6 +1,8 @@
 // check.mjs: scores every saved file again and compares it with results.json.
 //
-//   node check.mjs [name-the-fix] [phone-wire] [pelican]
+//   node check.mjs [name-the-fix] [phone-wire] [pelican] [blind-spot]
+//
+// Blind-spot was judged by two models, so there is nothing to run: it counts their verdicts again.
 //
 // Every number has to come out the same. Phone-wire gets 0.02 of slack: its pixels are drawn by
 // software 3D, and Intel and ARM don't round alike. The gaps we report there are 0.69 and up.
@@ -61,6 +63,22 @@ const CHECKS = {
       drive,
     });
     return { launch: () => chromium.launch(), rows, name: (r) => r.page, want: pick, get: (b, r) => probe(b, r.page) };
+  },
+  async 'blind-spot'() {
+    const all = await read('blind-spot/verdicts.json');
+    const who = (v) => (v.who.startsWith('nobody') ? 'nobody' : 'people');
+    return {
+      launch: async () => ({ close() {} }),
+      rows: await read('blind-spot/results.json'),
+      name: (r) => `${r.way} on ${r.model}, ${r.who}`,
+      want: ({ lessons, stats, home }) => ({ lessons, stats, home }),
+      get: async (_, r) => {
+        const v = all.filter((x) => x.way === r.way && x.model === r.model && who(x) === r.who);
+        await Promise.all(v.map((x) => fs.access(path.join(HERE, 'blind-spot', x.article))));
+        const both = (q) => v.filter((x) => x.sonnet[q] && x.gemini[q]).length;
+        return { lessons: v.length, stats: both('stats'), home: both('home') };
+      },
+    };
   },
 };
 

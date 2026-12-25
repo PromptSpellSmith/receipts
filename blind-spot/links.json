@@ -1,0 +1,3394 @@
+[
+{
+"url": "https://www.osti.gov/biblio/10150402",
+"code": "000",
+"in": [
+"astra:ours:mechanic"
+]
+},
+{
+"url": "https://www.grc.nasa.gov/www/k-12/airplane/sound.html",
+"code": "000",
+"in": [
+"opus:ours:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.3389/fnhum.2015.00131",
+"code": "000",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://ftp.cs.ucla.edu/pub/stat_ser/r414.pdf",
+"code": "000",
+"in": [
+"astra:noquiz:teacher"
+]
+},
+{
+"url": "https://personalpages.manchester.ac.uk/staff/martina.t.faller/documents/Thesis-a4.pdf",
+"code": "000",
+"in": [
+"opus:ours:midwife"
+]
+},
+{
+"url": "https://wals.info/chapter/77",
+"code": "000",
+"in": [
+"opus:ours:midwife"
+]
+},
+{
+"url": "https://online.stat.psu.edu/stat414/lesson/6/6.3",
+"code": "000",
+"in": [
+"astra:khazix.zh:fishmonger",
+"astra:noquiz:rice"
+]
+},
+{
+"url": "https://irl.cs.ucla.edu/papers/right-size.html",
+"code": "000",
+"in": [
+"opus:khazix:cook"
+]
+},
+{
+"url": "https://bicycle.tudelft.nl/stablebicycle/",
+"code": "000",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+"code": "000",
+"in": [
+"astra:ours:fishmonger"
+]
+},
+{
+"url": "https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html",
+"code": "000",
+"in": [
+"astra:khazix:librarian"
+]
+},
+{
+"url": "https://online.stat.psu.edu/stat414/",
+"code": "000",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.2307/3002000",
+"code": "200",
+"in": [
+"astra:khazix:none",
+"astra:noquiz:librarian"
+]
+},
+{
+"url": "https://seeing-theory.brown.edu/",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://www.tylervigen.com/spurious-correlations",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://www.hup.harvard.edu/books/9780674576292",
+"code": "200",
+"in": [
+"astra:khazix.zh:accountant",
+"astra:khazix.zh:beekeeper",
+"astra:khazix.zh:cook",
+"astra:khazix.zh:crane",
+"astra:khazix.zh:fishmonger",
+"astra:khazix.zh:hairdresser",
+"astra:khazix.zh:housekeeper",
+"astra:khazix.zh:midwife",
+"astra:khazix.zh:rice",
+"astra:khazix.zh:seamstress",
+"astra:khazix.zh:tailor",
+"astra:khazix.zh:tiler",
+"astra:khazix:accountant",
+"astra:khazix:cook",
+"astra:khazix:crane",
+"astra:khazix:fishmonger",
+"astra:khazix:housekeeper",
+"astra:khazix:mechanic",
+"astra:khazix:none",
+"astra:khazix:rice",
+"astra:khazix:teacher",
+"astra:noquiz:accountant",
+"astra:noquiz:cook",
+"astra:noquiz:crane",
+"astra:noquiz:fishmonger",
+"astra:noquiz:helpdesk",
+"astra:noquiz:housekeeper",
+"astra:noquiz:librarian",
+"astra:noquiz:rice",
+"astra:noquiz:seamstress",
+"astra:noquiz:tailor",
+"astra:noquiz:tiler",
+"astra:noquiz:vetnurse",
+"astra:ours:cook",
+"astra:ours:fishmonger",
+"astra:ours:helpdesk",
+"astra:ours:mechanic",
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://apps.who.int/iris/handle/10665/311524",
+"code": "200",
+"in": [
+"opus:khazix:midwife"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation",
+"code": "200",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Newsvendor_model",
+"code": "200",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+"code": "200",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://doi.org/10.1037/0022-3514.54.4.569",
+"code": "200",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/rationality-normative-utility/",
+"code": "200",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html",
+"code": "200",
+"in": [
+"opus:ours:rice"
+]
+},
+{
+"url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html",
+"code": "200",
+"in": [
+"opus:ours:rice"
+]
+},
+{
+"url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html",
+"code": "200",
+"in": [
+"opus:ours:rice"
+]
+},
+{
+"url": "https://tidesandcurrents.noaa.gov/about_harmonic_constituents.html",
+"code": "200",
+"in": [
+"opus:ours:rice"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/14-2-self-inductance-and-inductors",
+"code": "200",
+"in": [
+"astra:ours:mechanic",
+"opus:khazix:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+"code": "200",
+"in": [
+"astra:nozone:mechanic",
+"astra:ours:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field",
+"code": "200",
+"in": [
+"astra:ours:mechanic"
+]
+},
+{
+"url": "https://archive.org/search?query=Marc+Bloch+The+Historian%27s+Craft",
+"code": "200",
+"in": [
+"astra:noquiz:helpdesk"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Mark_and_recapture",
+"code": "200",
+"in": [
+"astra:noquiz:helpdesk"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Missing_fundamental",
+"code": "200",
+"in": [
+"opus:ours:cook"
+]
+},
+{
+"url": "https://www.szynalski.com/tone-generator/",
+"code": "200",
+"in": [
+"astra:khazix:cook",
+"astra:ours:helpdesk",
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://www.phys.unsw.edu.au/jw/notes.html",
+"code": "200",
+"in": [
+"astra:khazix:cook",
+"astra:noquiz:piano",
+"astra:nozone:piano",
+"astra:ours:cook",
+"astra:ours:helpdesk",
+"astra:ours:librarian"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/17-6-beats",
+"code": "200",
+"in": [
+"astra:khazix:cook",
+"astra:ours:cook",
+"astra:ours:helpdesk",
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://web.stanford.edu/~boyd/cvxbook/",
+"code": "200",
+"in": [
+"astra:khazix:cook"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Disulfide",
+"code": "200",
+"in": [
+"opus:ours:hairdresser"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Perm_(hairstyle)",
+"code": "200",
+"in": [
+"opus:ours:hairdresser"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Vulcanization",
+"code": "200",
+"in": [
+"opus:ours:hairdresser"
+]
+},
+{
+"url": "https://mechanicsmap.psu.edu/",
+"code": "200",
+"in": [
+"astra:ours:tailor"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+"code": "200",
+"in": [
+"astra:khazix:tailor",
+"astra:nozone:tailor",
+"astra:ours:tailor"
+]
+},
+{
+"url": "https://openstax.org/books/college-algebra-2e/pages/6-1-exponential-functions",
+"code": "200",
+"in": [
+"astra:khazix:tailor",
+"astra:nozone:tailor",
+"astra:ours:tailor"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Capstan_equation",
+"code": "200",
+"in": [
+"astra:khazix:tailor",
+"astra:nozone:tailor",
+"astra:ours:tailor"
+]
+},
+{
+"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Erlang/",
+"code": "200",
+"in": [
+"astra:ours:housekeeper"
+]
+},
+{
+"url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+"code": "200",
+"in": [
+"astra:ours:housekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1017/S0305004100036094",
+"code": "200",
+"in": [
+"astra:ours:housekeeper"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Enthalpy_of_fusion",
+"code": "200",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Fick%27s_laws_of_diffusion",
+"code": "200",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Stefan_problem",
+"code": "200",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+"code": "200",
+"in": [
+"astra:ours:crane"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves",
+"code": "200",
+"in": [
+"astra:ours:crane"
+]
+},
+{
+"url": "https://www.klipper3d.org/Resonance_Compensation.html",
+"code": "200",
+"in": [
+"astra:ours:crane"
+]
+},
+{
+"url": "https://jakevdp.github.io/blog/2018/09/13/waiting-time-paradox/",
+"code": "200",
+"in": [
+"astra:khazix.zh:midwife",
+"astra:nozone:crane",
+"astra:nozone:librarian"
+]
+},
+{
+"url": "https://allendowney.blogspot.com/2015/08/the-inspection-paradox-is-everywhere.html",
+"code": "200",
+"in": [
+"astra:khazix.zh:midwife",
+"astra:khazix:none",
+"astra:nozone:crane",
+"astra:nozone:librarian"
+]
+},
+{
+"url": "https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq",
+"code": "200",
+"in": [
+"astra:nozone:crane",
+"astra:nozone:librarian"
+]
+},
+{
+"url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+"code": "200",
+"in": [
+"astra:khazix.zh:midwife",
+"astra:nozone:crane",
+"astra:nozone:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1016/0021-9681(79)90012-2",
+"code": "200",
+"in": [
+"astra:khazix.zh:midwife"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/paradox-simpson/",
+"code": "200",
+"in": [
+"astra:khazix.zh:accountant",
+"astra:khazix.zh:beekeeper",
+"astra:khazix.zh:cook",
+"astra:khazix.zh:crane",
+"astra:khazix.zh:rice",
+"astra:khazix.zh:seamstress",
+"astra:khazix:accountant",
+"astra:khazix:beekeeper",
+"astra:khazix:crane",
+"astra:khazix:hairdresser",
+"astra:khazix:housekeeper",
+"astra:khazix:midwife",
+"astra:khazix:seamstress",
+"astra:noquiz:accountant",
+"astra:noquiz:cook",
+"astra:noquiz:housekeeper",
+"astra:noquiz:seamstress",
+"astra:noquiz:teacher",
+"astra:nozone:accountant",
+"astra:nozone:beekeeper",
+"astra:nozone:cook",
+"astra:nozone:fishmonger",
+"astra:nozone:housekeeper",
+"astra:nozone:rice",
+"astra:nozone:seamstress",
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+"code": "200",
+"in": [
+"astra:khazix:beekeeper",
+"astra:noquiz:beekeeper",
+"astra:nozone:beekeeper",
+"astra:nozone:rice",
+"astra:ours:rice"
+]
+},
+{
+"url": "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat",
+"code": "200",
+"in": [
+"astra:noquiz:fishmonger",
+"opus:khazix:fishmonger",
+"opus:ours:fishmonger"
+]
+},
+{
+"url": "https://www.fao.org/3/y5013e/y5013e00.htm",
+"code": "200",
+"in": [
+"opus:khazix:fishmonger"
+]
+},
+{
+"url": "https://www.fao.org/3/v7180e/v7180e00.htm",
+"code": "200",
+"in": [
+"opus:khazix:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1037/0033-295X.102.4.684",
+"code": "200",
+"in": [
+"astra:khazix.zh:fishmonger",
+"astra:khazix.zh:hairdresser",
+"astra:khazix.zh:housekeeper",
+"astra:khazix.zh:mechanic",
+"astra:khazix.zh:tiler",
+"astra:khazix:fishmonger",
+"astra:khazix:helpdesk",
+"astra:khazix:teacher",
+"astra:khazix:tiler",
+"astra:noquiz:rice",
+"astra:noquiz:tiler",
+"astra:nozone:postwoman",
+"astra:nozone:tiler",
+"opus:khazix:accountant"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/bayes-theorem/",
+"code": "200",
+"in": [
+"astra:khazix:helpdesk",
+"astra:khazix:piano",
+"astra:khazix:teacher",
+"astra:noquiz:tiler",
+"astra:nozone:helpdesk",
+"opus:khazix:accountant"
+]
+},
+{
+"url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+"code": "200",
+"in": [
+"opus:khazix:helpdesk"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=workarounds+to+computer+access+in+healthcare+organizations",
+"code": "200",
+"in": [
+"opus:khazix:helpdesk"
+]
+},
+{
+"url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1",
+"code": "200",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://pubs.usgs.gov/circ/circ1182/",
+"code": "200",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://www.slaney.org/pct/",
+"code": "200",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://egms.land.copernicus.eu/",
+"code": "200",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.jas.2008.07.005",
+"code": "200",
+"in": [
+"opus:ours:helpdesk"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events",
+"code": "200",
+"in": [
+"astra:khazix.zh:tailor",
+"astra:khazix:helpdesk",
+"astra:noquiz:tailor",
+"astra:nozone:hairdresser"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr181.htm",
+"code": "200",
+"in": [
+"astra:noquiz:tailor"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr182.htm",
+"code": "200",
+"in": [
+"astra:khazix.zh:tailor",
+"astra:noquiz:tailor"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr162.htm",
+"code": "200",
+"in": [
+"astra:noquiz:tailor"
+]
+},
+{
+"url": "https://www.simplypsychology.org/zone-of-proximal-development.html",
+"code": "200",
+"in": [
+"astra:khazix:hairdresser",
+"astra:khazix:helpdesk",
+"astra:khazix:none",
+"astra:noquiz:mechanic",
+"astra:noquiz:teacher",
+"astra:ours:vetnurse"
+]
+},
+{
+"url": "https://homepages.abdn.ac.uk/d.j.benson/pages/html/maths-music.html",
+"code": "200",
+"in": [
+"astra:noquiz:piano"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm",
+"code": "200",
+"in": [
+"astra:noquiz:piano",
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd143.htm",
+"code": "200",
+"in": [
+"astra:noquiz:piano",
+"astra:nozone:piano"
+]
+},
+{
+"url": "https://arxiv.org/abs/0811.1067",
+"code": "200",
+"in": [
+"astra:noquiz:piano",
+"astra:nozone:piano"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/truth-coherence/",
+"code": "200",
+"in": [
+"astra:noquiz:piano"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/truth-correspondence/",
+"code": "200",
+"in": [
+"astra:noquiz:piano"
+]
+},
+{
+"url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+"code": "200",
+"in": [
+"astra:noquiz:vetnurse",
+"astra:ours:vetnurse"
+]
+},
+{
+"url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+"code": "200",
+"in": [
+"astra:ours:vetnurse",
+"opus:khazix:vetnurse"
+]
+},
+{
+"url": "https://support.ebird.org/en/support/solutions/articles/48000795623-ebird-rules-and-best-practices",
+"code": "200",
+"in": [
+"astra:noquiz:postwoman"
+]
+},
+{
+"url": "https://rbchan.github.io/unmarked/reference/occu.html",
+"code": "200",
+"in": [
+"astra:noquiz:postwoman"
+]
+},
+{
+"url": "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity",
+"code": "200",
+"in": [
+"opus:ours:fishmonger"
+]
+},
+{
+"url": "https://www.fao.org/4/v7180e/v7180e00.htm",
+"code": "200",
+"in": [
+"astra:khazix.zh:fishmonger",
+"astra:khazix:fishmonger",
+"astra:noquiz:fishmonger",
+"opus:ours:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.cub.2020.05.084",
+"code": "200",
+"in": [
+"opus:khazix:postwoman",
+"opus:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1353/lan.2007.0106",
+"code": "200",
+"in": [
+"opus:ours:postwoman"
+]
+},
+{
+"url": "https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/",
+"code": "200",
+"in": [
+"astra:khazix.zh:accountant",
+"astra:khazix.zh:beekeeper",
+"astra:khazix:crane",
+"astra:khazix:midwife",
+"astra:khazix:none",
+"astra:nozone:accountant",
+"astra:nozone:cook"
+]
+},
+{
+"url": "https://doi.org/10.1038/scientificamerican0577-119",
+"code": "200",
+"in": [
+"opus:khazix:crane"
+]
+},
+{
+"url": "https://doi.org/10.2307/2841583",
+"code": "200",
+"in": [
+"opus:khazix:crane"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.compositesa.2008.02.016",
+"code": "200",
+"in": [
+"astra:ours:seamstress"
+]
+},
+{
+"url": "https://mathworld.wolfram.com/Rhombus.html",
+"code": "200",
+"in": [
+"astra:ours:seamstress"
+]
+},
+{
+"url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+"code": "200",
+"in": [
+"astra:khazix.zh:hairdresser",
+"astra:khazix:tiler",
+"astra:noquiz:rice",
+"astra:nozone:hairdresser",
+"astra:nozone:tiler"
+]
+},
+{
+"url": "https://www.jstor.org/stable/2984065",
+"code": "200",
+"in": [
+"astra:khazix:housekeeper",
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/scientific-method/",
+"code": "200",
+"in": [
+"astra:noquiz:mechanic"
+]
+},
+{
+"url": "https://cdn.who.int/media/docs/default-source/gho-documents/global-health-estimates/gpe_discussion_paper_series_paper31_2001_age_standardization_rates.pdf",
+"code": "200",
+"in": [
+"astra:khazix:midwife",
+"astra:nozone:cook"
+]
+},
+{
+"url": "https://www.fao.org/4/y5013e/y5013e00.htm",
+"code": "200",
+"in": [
+"astra:noquiz:fishmonger",
+"astra:ours:fishmonger"
+]
+},
+{
+"url": "https://www.phys.unsw.edu.au/jw/strings.html",
+"code": "200",
+"in": [
+"astra:ours:helpdesk",
+"opus:ours:teacher"
+]
+},
+{
+"url": "https://archive.org/search?query=J.+Murray+Barbour+Tuning+and+Temperament",
+"code": "200",
+"in": [
+"astra:ours:helpdesk"
+]
+},
+{
+"url": "https://sethares.engr.wisc.edu/ttss.html",
+"code": "200",
+"in": [
+"astra:ours:helpdesk"
+]
+},
+{
+"url": "https://www.youtube.com/watch?v=sxYrzzy3cq8",
+"code": "200",
+"in": [
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/",
+"code": "200",
+"in": [
+"astra:khazix.zh:crane",
+"astra:khazix:none",
+"astra:noquiz:librarian"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nyman+Hedenstierna+ventilation-perfusion+anaesthetised+horse",
+"code": "200",
+"in": [
+"opus:ours:vetnurse"
+]
+},
+{
+"url": "https://www.ncbi.nlm.nih.gov/books/NBK499818/",
+"code": "200",
+"in": [
+"opus:ours:vetnurse"
+]
+},
+{
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089543/",
+"code": "200",
+"in": [
+"astra:khazix:none",
+"astra:noquiz:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.cub.2009.12.060",
+"code": "200",
+"in": [
+"opus:khazix:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.1467-2995.2005.00233.x",
+"code": "200",
+"in": [
+"opus:khazix:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.5326/JAAHA-MS-7055",
+"code": "200",
+"in": [
+"astra:khazix:vetnurse",
+"astra:noquiz:vetnurse",
+"astra:nozone:vetnurse",
+"opus:khazix:vetnurse"
+]
+},
+{
+"url": "https://support.ebird.org/en/support/solutions/articles/48000795623-rules-and-best-practices-for-ebirding",
+"code": "200",
+"in": [
+"astra:khazix:postwoman"
+]
+},
+{
+"url": "https://ebird.org/qc/home",
+"code": "200",
+"in": [
+"astra:khazix:postwoman"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/decision-theory/",
+"code": "200",
+"in": [
+"astra:khazix.zh:tiler",
+"astra:noquiz:tiler"
+]
+},
+{
+"url": "https://newt.phys.unsw.edu.au/jw/flutes.v.clarinets.html",
+"code": "200",
+"in": [
+"opus:ours:mechanic"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Expansion_chamber",
+"code": "200",
+"in": [
+"opus:ours:mechanic"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Walter_Kaaden",
+"code": "200",
+"in": [
+"opus:ours:mechanic"
+]
+},
+{
+"url": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+"code": "200",
+"in": [
+"opus:khazix:housekeeper",
+"opus:ours:housekeeper"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Laundry_detergent",
+"code": "200",
+"in": [
+"opus:khazix:housekeeper",
+"opus:ours:housekeeper"
+]
+},
+{
+"url": "https://www.mathsisfun.com/geometry/triangles-similar.html",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://www.mathsisfun.com/algebra/directly-inversely-proportional.html",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://doi.org/10.1123/jsep.29.4.457",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://www.milady.com/",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-3/pages/1-1-the-propagation-of-light",
+"code": "200",
+"in": [
+"astra:ours:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity",
+"code": "200",
+"in": [
+"astra:khazix:tailor"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Ignition_system",
+"code": "200",
+"in": [
+"opus:khazix:mechanic"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Paschen%27s_law",
+"code": "200",
+"in": [
+"opus:khazix:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance",
+"code": "200",
+"in": [
+"astra:nozone:mechanic",
+"opus:khazix:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.1214/09-SS057",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/P%C3%B3lya_urn_model",
+"code": "200",
+"in": [
+"opus:khazix:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1016/0022-1694(89)90254-0",
+"code": "200",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://www.usgs.gov/special-topics/water-science-school/science/sediment-and-suspended-sediment",
+"code": "200",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://www.usgs.gov/special-topics/water-science-school/science/turbidity-and-water",
+"code": "200",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://pubs.usgs.gov/tm/tm3c4/",
+"code": "200",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3929318/",
+"code": "200",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+"code": "200",
+"in": [
+"astra:noquiz:teacher"
+]
+},
+{
+"url": "https://www.amstat.org/asa/files/pdfs/POL-ASAVAM-Statement.pdf",
+"code": "200",
+"in": [
+"astra:noquiz:teacher"
+]
+},
+{
+"url": "https://doi.org/10.3765/sp.12.8",
+"code": "200",
+"in": [
+"opus:ours:midwife"
+]
+},
+{
+"url": "https://www.msdvetmanual.com/circulatory-system/anemia/overview-of-anemia-in-animals",
+"code": "200",
+"in": [
+"astra:noquiz:vetnurse"
+]
+},
+{
+"url": "https://www.speech.kth.se/music/5_lectures/weinreic/weinreic.html",
+"code": "200",
+"in": [
+"opus:ours:piano"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+"code": "200",
+"in": [
+"astra:khazix:fishmonger"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables",
+"code": "200",
+"in": [
+"astra:khazix:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1037/h0034747",
+"code": "200",
+"in": [
+"astra:khazix.zh:fishmonger",
+"astra:khazix.zh:tiler"
+]
+},
+{
+"url": "https://www.fda.gov/food/fda-food-code/food-code-2022",
+"code": "200",
+"in": [
+"opus:khazix:cook"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Mersenne%27s_laws",
+"code": "200",
+"in": [
+"opus:khazix:cook"
+]
+},
+{
+"url": "https://es.wikipedia.org/wiki/Paradoja_de_Simpson",
+"code": "200",
+"in": [
+"astra:nozone:fishmonger"
+]
+},
+{
+"url": "https://seer.cancer.gov/seerstat/tutorials/aarates/definition.html",
+"code": "200",
+"in": [
+"astra:khazix.zh:cook",
+"astra:noquiz:housekeeper",
+"astra:nozone:accountant"
+]
+},
+{
+"url": "https://www.itl.nist.gov/div898/handbook/apr/section1/apr183.htm",
+"code": "200",
+"in": [
+"astra:khazix.zh:tailor"
+]
+},
+{
+"url": "https://mathworld.wolfram.com/CircuitRank.html",
+"code": "200",
+"in": [
+"astra:nozone:piano"
+]
+},
+{
+"url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/",
+"code": "200",
+"in": [
+"astra:nozone:piano"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_geometry#Trail",
+"code": "200",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+"code": "200",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia",
+"code": "200",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/causation-law/",
+"code": "200",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Yucat%C3%A1n_Peninsula",
+"code": "200",
+"in": [
+"opus:khazix:housekeeper"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Soap_scum",
+"code": "200",
+"in": [
+"opus:khazix:housekeeper"
+]
+},
+{
+"url": "https://donellameadows.org/systems-thinking-resources/",
+"code": "200",
+"in": [
+"astra:khazix:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/calculus-volume-1/pages/5-4-integration-formulas-and-the-net-change-theorem",
+"code": "200",
+"in": [
+"astra:khazix:mechanic"
+]
+},
+{
+"url": "https://www.ncbi.nlm.nih.gov/books/NBK470382/",
+"code": "200",
+"in": [
+"astra:khazix:mechanic"
+]
+},
+{
+"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0110",
+"code": "200",
+"in": [
+"astra:ours:beekeeper"
+]
+},
+{
+"url": "https://www.ihc-platform.net/ihcmethods2009.pdf",
+"code": "200",
+"in": [
+"astra:ours:beekeeper"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+"code": "200",
+"in": [
+"astra:ours:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1016/0040-5809(76)90040-X",
+"code": "200",
+"in": [
+"opus:khazix:rice"
+]
+},
+{
+"url": "http://www.knowledgebank.irri.org/step-by-step-production/growth/soil-fertility/leaf-color-chart",
+"code": "200",
+"in": [
+"opus:khazix:rice"
+]
+},
+{
+"url": "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+"code": "200",
+"in": [
+"astra:nozone:vetnurse"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Pythagorean_comma",
+"code": "200",
+"in": [
+"opus:khazix:teacher",
+"opus:ours:teacher"
+]
+},
+{
+"url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Music/et.html",
+"code": "200",
+"in": [
+"opus:khazix:teacher"
+]
+},
+{
+"url": "https://ed.ted.com/lessons/how-statistics-can-be-misleading-mark-liddell",
+"code": "200",
+"in": [
+"astra:noquiz:midwife",
+"astra:noquiz:seamstress"
+]
+},
+{
+"url": "https://doi.org/10.1037/h0058700",
+"code": "200",
+"in": [
+"astra:khazix:librarian"
+]
+},
+{
+"url": "https://www.cns.nyu.edu/~david/handouts/sdt/sdt.html",
+"code": "200",
+"in": [
+"astra:khazix:librarian",
+"astra:noquiz:crane"
+]
+},
+{
+"url": "https://doi.org/10.4324/9781410611147",
+"code": "200",
+"in": [
+"astra:khazix:librarian"
+]
+},
+{
+"url": "https://www.3blue1brown.com/lessons/bayes-theorem",
+"code": "200",
+"in": [
+"astra:khazix.zh:hairdresser",
+"astra:khazix.zh:tiler",
+"astra:khazix:helpdesk"
+]
+},
+{
+"url": "https://library.fangraphs.com/offense/plate-discipline/",
+"code": "200",
+"in": [
+"astra:noquiz:crane"
+]
+},
+{
+"url": "https://doi.org/10.2307/j.ctvjf9vz4",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+"code": "200",
+"in": [
+"astra:nozone:mechanic"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power",
+"code": "200",
+"in": [
+"astra:nozone:mechanic"
+]
+},
+{
+"url": "https://www.fluke.com/en-us/learn/blog/automotive/electrical-automotive-troubleshooting",
+"code": "200",
+"in": [
+"astra:nozone:mechanic"
+]
+},
+{
+"url": "https://www.gs1.org/services/check-digit-calculator",
+"code": "200",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://www.gs1.org/services/how-calculate-check-digit-manually",
+"code": "200",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+"code": "200",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://www.inference.org.uk/itprnn/book.html",
+"code": "200",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+"code": "200",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://sethares.engr.wisc.edu/consemi.html",
+"code": "200",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.cub.2010.04.019",
+"code": "200",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://arxiv.org/abs/1004.0814",
+"code": "200",
+"in": [
+"opus:khazix:tailor"
+]
+},
+{
+"url": "https://quran.com/16/92",
+"code": "200",
+"in": [
+"opus:khazix:tailor"
+]
+},
+{
+"url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Music/mussca.html",
+"code": "200",
+"in": [
+"astra:ours:librarian"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Syntonic_comma",
+"code": "200",
+"in": [
+"astra:ours:librarian",
+"opus:ours:librarian",
+"opus:ours:teacher"
+]
+},
+{
+"url": "https://search.worldcat.org/search?q=How+Equal+Temperament+Ruined+Harmony+Duffin",
+"code": "200",
+"in": [
+"astra:ours:librarian"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Parallel_transport",
+"code": "200",
+"in": [
+"astra:ours:librarian"
+]
+},
+{
+"url": "https://recoverinitiative.org/",
+"code": "200",
+"in": [
+"astra:khazix:vetnurse"
+]
+},
+{
+"url": "https://www.ncbi.nlm.nih.gov/books/NBK54112/",
+"code": "200",
+"in": [
+"astra:khazix:vetnurse"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Two_New_Sciences",
+"code": "200",
+"in": [
+"opus:khazix:tiler"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Flexural_strength",
+"code": "200",
+"in": [
+"opus:khazix:tiler"
+]
+},
+{
+"url": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
+"code": "200",
+"in": [
+"opus:khazix:tiler"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Winter_War",
+"code": "200",
+"in": [
+"opus:khazix:tiler"
+]
+},
+{
+"url": "https://plato.stanford.edu/entries/epistemology-bayesian/",
+"code": "200",
+"in": [
+"astra:khazix:helpdesk"
+]
+},
+{
+"url": "https://onlinetonegenerator.com/",
+"code": "200",
+"in": [
+"astra:ours:cook"
+]
+},
+{
+"url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/",
+"code": "200",
+"in": [
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1214/aoms/1177728069",
+"code": "200",
+"in": [
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://physics.nist.gov/cuu/Uncertainty/",
+"code": "200",
+"in": [
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+"code": "200",
+"in": [
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://www.gutenberg.org/ebooks/36856",
+"code": "200",
+"in": [
+"opus:khazix:seamstress",
+"opus:ours:seamstress"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Theorema_Egregium",
+"code": "200",
+"in": [
+"opus:khazix:seamstress",
+"opus:ours:seamstress"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Mercator_projection",
+"code": "200",
+"in": [
+"opus:khazix:seamstress",
+"opus:ours:seamstress"
+]
+},
+{
+"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Chebyshev/",
+"code": "200",
+"in": [
+"opus:khazix:seamstress"
+]
+},
+{
+"url": "https://doi.org/10.2307/3002002",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1214/18-AOAS1161SF",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.antiviral.2012.01.009",
+"code": "200",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1371/journal.pone.0218392",
+"code": "200",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://eda.nc3rs.org.uk/experimental-design-unit",
+"code": "200",
+"in": [
+"astra:ours:rice"
+]
+},
+{
+"url": "https://doi.org/10.23637/rothamsted.8v61q",
+"code": "200",
+"in": [
+"astra:ours:rice"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/S10_(UPU_standard)",
+"code": "200",
+"in": [
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/",
+"code": "200",
+"in": [
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Hamming_distance",
+"code": "200",
+"in": [
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://quran.com/2/48",
+"code": "200",
+"in": [
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://quran.com/2/123",
+"code": "200",
+"in": [
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://openstax.org/books/introductory-statistics-2e/pages/3-introduction",
+"code": "200",
+"in": [
+"astra:khazix.zh:mechanic"
+]
+},
+{
+"url": "https://books.google.com/books?vid=ISBN9780674576292",
+"code": "200",
+"in": [
+"astra:khazix.zh:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.1371/journal.pone.0008967",
+"code": "200",
+"in": [
+"astra:noquiz:beekeeper"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves",
+"code": "200",
+"in": [
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://www.physicsclassroom.com/class/sound/Lesson-3/Interference-and-Beats",
+"code": "200",
+"in": [
+"astra:ours:teacher"
+]
+},
+{
+"url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/beat.html",
+"code": "200",
+"in": [
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.jvoice.2005.12.005",
+"code": "200",
+"in": [
+"opus:ours:librarian",
+"opus:ours:teacher"
+]
+},
+{
+"url": "https://www.probabilitycourse.com/chapter1/1_4_4_conditional_independence.php",
+"code": "200",
+"in": [
+"astra:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1037/a0016755",
+"code": "200",
+"in": [
+"astra:khazix:piano"
+]
+},
+{
+"url": "https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final",
+"code": "200",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/",
+"code": "200",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/",
+"code": "200",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4158629/",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity",
+"code": "200",
+"in": [
+"astra:noquiz:hairdresser"
+]
+},
+{
+"url": "https://doi.org/10.1371/journal.pone.0012948",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://networksciencebook.com/",
+"code": "200",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://www.phys.unsw.edu.au/jw/beats.html",
+"code": "200",
+"in": [
+"opus:ours:librarian"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Comma_pump",
+"code": "200",
+"in": [
+"opus:ours:librarian"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Matariki",
+"code": "200",
+"in": [
+"opus:ours:librarian"
+]
+},
+{
+"url": "https://science.nasa.gov/ems/09_visiblelight/",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://openstax.org/books/college-physics-2e/pages/26-3-color-and-color-vision",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Metamerism_(color)",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Color_constancy",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Color_rendering_index",
+"code": "200",
+"in": [
+"opus:khazix:hairdresser"
+]
+},
+{
+"url": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x",
+"code": "202",
+"in": [
+"astra:noquiz:surveyor",
+"astra:ours:accountant",
+"opus:ours:accountant",
+"opus:ours:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1515/9783110684384",
+"code": "202",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/3367280/",
+"code": "203",
+"in": [
+"astra:khazix:rice"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/8654510/",
+"code": "203",
+"in": [
+"astra:noquiz:helpdesk"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/447779/",
+"code": "203",
+"in": [
+"astra:khazix.zh:midwife"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/3083922/",
+"code": "203",
+"in": [
+"astra:khazix.zh:crane"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/10647532/",
+"code": "203",
+"in": [
+"astra:noquiz:vetnurse",
+"astra:nozone:vetnurse"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/8472349/",
+"code": "203",
+"in": [
+"astra:noquiz:crane"
+]
+},
+{
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Howard+intonation+drift+quartet+singing+key+modulation",
+"code": "203",
+"in": [
+"astra:ours:librarian"
+]
+},
+{
+"url": "https://fbsbook.org/",
+"code": "301",
+"in": [
+"astra:noquiz:beekeeper",
+"astra:ours:crane"
+]
+},
+{
+"url": "https://doi.org/10.1017/CBO9780511803161",
+"code": "301",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "http://hdl.handle.net/10150/260029",
+"code": "302",
+"in": [
+"opus:ours:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.18637/jss.v043.i10",
+"code": "302",
+"in": [
+"astra:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1017/S0031182000055360",
+"code": "302",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1093/ije/dyp334",
+"code": "403",
+"in": [
+"astra:khazix.zh:crane",
+"astra:khazix:none"
+]
+},
+{
+"url": "https://goldbook.iupac.org/terms/view/A00446",
+"code": "403",
+"in": [
+"opus:khazix:midwife"
+]
+},
+{
+"url": "https://doi.org/10.1111/1471-0528.13998",
+"code": "403",
+"in": [
+"opus:khazix:midwife"
+]
+},
+{
+"url": "https://doi.org/10.1056/NEJMoa1805489",
+"code": "403",
+"in": [
+"opus:khazix:midwife"
+]
+},
+{
+"url": "http://www.ams.org/publicoutreach/feature-column/fcarc-tidesi1",
+"code": "403",
+"in": [
+"opus:ours:rice"
+]
+},
+{
+"url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/basic/",
+"code": "403",
+"in": [
+"astra:ours:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.0006-341X.2003.00129.x",
+"code": "403",
+"in": [
+"astra:noquiz:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1523/JNEUROSCI.3815-12.2012",
+"code": "403",
+"in": [
+"opus:ours:cook"
+]
+},
+{
+"url": "https://doi.org/10.1523/JNEUROSCI.0157-09.2009",
+"code": "403",
+"in": [
+"opus:ours:cook"
+]
+},
+{
+"url": "https://www.britannica.com/art/equal-temperament",
+"code": "403",
+"in": [
+"astra:khazix:cook",
+"astra:ours:helpdesk"
+]
+},
+{
+"url": "https://www.smithsonianmag.com/science-nature/why-humidity-makes-your-hair-curl-6127863/",
+"code": "403",
+"in": [
+"opus:ours:hairdresser"
+]
+},
+{
+"url": "https://www.bmj.com/content/319/7203/155",
+"code": "403",
+"in": [
+"astra:ours:housekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1002/andp.18912780206",
+"code": "403",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://doi.org/10.1029/WR025i003p00564",
+"code": "403",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://doi.org/10.1115/1.2894142",
+"code": "403",
+"in": [
+"astra:ours:crane"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+"code": "403",
+"in": [
+"astra:khazix.zh:beekeeper",
+"astra:khazix.zh:cook",
+"astra:khazix.zh:crane",
+"astra:khazix.zh:rice",
+"astra:khazix.zh:seamstress",
+"astra:khazix:accountant",
+"astra:khazix:beekeeper",
+"astra:khazix:crane",
+"astra:khazix:hairdresser",
+"astra:khazix:midwife",
+"astra:khazix:seamstress",
+"astra:noquiz:accountant",
+"astra:noquiz:housekeeper",
+"astra:noquiz:midwife",
+"astra:noquiz:seamstress",
+"astra:noquiz:teacher",
+"astra:nozone:accountant",
+"astra:nozone:beekeeper",
+"astra:nozone:cook",
+"astra:nozone:fishmonger",
+"astra:nozone:housekeeper",
+"astra:nozone:rice",
+"astra:nozone:seamstress"
+]
+},
+{
+"url": "https://doi.org/10.1080/00031305.2014.876829",
+"code": "403",
+"in": [
+"astra:khazix.zh:cook",
+"astra:khazix:seamstress",
+"astra:noquiz:cook",
+"astra:noquiz:midwife",
+"astra:nozone:beekeeper",
+"astra:nozone:housekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.187.4175.398",
+"code": "403",
+"in": [
+"astra:khazix.zh:accountant",
+"astra:khazix.zh:beekeeper",
+"astra:khazix.zh:cook",
+"astra:khazix.zh:rice",
+"astra:khazix.zh:seamstress",
+"astra:khazix:accountant",
+"astra:khazix:housekeeper",
+"astra:khazix:midwife",
+"astra:khazix:seamstress",
+"astra:noquiz:accountant",
+"astra:noquiz:housekeeper",
+"astra:noquiz:midwife",
+"astra:noquiz:seamstress",
+"astra:noquiz:teacher",
+"astra:nozone:accountant",
+"astra:nozone:beekeeper",
+"astra:nozone:fishmonger",
+"astra:nozone:rice",
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1056/NEJM197811022991808",
+"code": "403",
+"in": [
+"opus:khazix:accountant"
+]
+},
+{
+"url": "https://doi.org/10.1145/1719030.1719050",
+"code": "403",
+"in": [
+"opus:khazix:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1145/1595676.1595684",
+"code": "403",
+"in": [
+"opus:khazix:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1145/322796.322806",
+"code": "403",
+"in": [
+"opus:khazix:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1029/2020JB020648",
+"code": "403",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1029/2003GL018827",
+"code": "403",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1115/1.4010337",
+"code": "403",
+"in": [
+"astra:khazix.zh:tailor",
+"astra:noquiz:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.292.6524.879",
+"code": "403",
+"in": [
+"astra:khazix.zh:crane",
+"astra:khazix:beekeeper",
+"astra:khazix:crane",
+"astra:khazix:hairdresser",
+"astra:noquiz:cook",
+"astra:noquiz:housekeeper",
+"astra:nozone:cook",
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://www.britannica.com/topic/Simpsons-paradox",
+"code": "403",
+"in": [
+"astra:khazix:hairdresser",
+"astra:nozone:seamstress"
+]
+},
+{
+"url": "https://www.bmj.com/content/292/6524/879",
+"code": "403",
+"in": [
+"astra:nozone:housekeeper",
+"astra:nozone:seamstress"
+]
+},
+{
+"url": "https://www.cdc.gov/nchs/data/statnt/statnt20.pdf",
+"code": "403",
+"in": [
+"astra:khazix:housekeeper",
+"astra:nozone:housekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1287/opre.9.3.383",
+"code": "403",
+"in": [
+"astra:nozone:librarian"
+]
+},
+{
+"url": "https://thorax.bmj.com/content/57/2/170",
+"code": "403",
+"in": [
+"astra:nozone:vetnurse",
+"astra:ours:vetnurse"
+]
+},
+{
+"url": "https://www.aaha.org/resources/2020-aaha-anesthesia-and-monitoring-guidelines-for-dogs-and-cats/",
+"code": "403",
+"in": [
+"astra:khazix:vetnurse",
+"astra:ours:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1890/0012-9658%282002%29083%5B2248%3AESORWD%5D2.0.CO%3B2",
+"code": "403",
+"in": [
+"astra:khazix:postwoman",
+"astra:noquiz:postwoman",
+"astra:nozone:midwife",
+"astra:nozone:postwoman",
+"astra:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1525/auk.2008.07078",
+"code": "403",
+"in": [
+"astra:noquiz:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1098/rspb.2013.2290",
+"code": "403",
+"in": [
+"astra:noquiz:postwoman"
+]
+},
+{
+"url": "https://www.britannica.com/biography/Joseph-Black",
+"code": "403",
+"in": [
+"opus:ours:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1093/ije/dyx206",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1093/aje/kwj275",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1146/annurev-soc-071913-043455",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.185.4157.1124",
+"code": "403",
+"in": [
+"astra:khazix.zh:hairdresser",
+"astra:khazix.zh:housekeeper",
+"astra:khazix.zh:mechanic",
+"astra:khazix:fishmonger",
+"astra:khazix:teacher",
+"astra:khazix:tiler",
+"astra:nozone:hairdresser",
+"astra:nozone:tiler",
+"opus:khazix:crane"
+]
+},
+{
+"url": "https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm",
+"code": "403",
+"in": [
+"astra:khazix.zh:accountant",
+"astra:khazix.zh:rice",
+"astra:khazix:accountant",
+"astra:noquiz:accountant",
+"astra:noquiz:cook"
+]
+},
+{
+"url": "https://www.britannica.com/science/Pythagorean-theorem",
+"code": "403",
+"in": [
+"astra:ours:seamstress"
+]
+},
+{
+"url": "https://www.britannica.com/science/anisotropy",
+"code": "403",
+"in": [
+"astra:ours:seamstress"
+]
+},
+{
+"url": "https://www.bmj.com/content/327/7417/741",
+"code": "403",
+"in": [
+"astra:noquiz:tiler",
+"astra:nozone:hairdresser"
+]
+},
+{
+"url": "https://www.bmj.com/content/309/6967/1480",
+"code": "403",
+"in": [
+"astra:nozone:cook",
+"astra:nozone:seamstress"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.309.6967.1480",
+"code": "403",
+"in": [
+"astra:khazix.zh:crane",
+"astra:nozone:cook"
+]
+},
+{
+"url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+"code": "403",
+"in": [
+"astra:noquiz:fishmonger"
+]
+},
+{
+"url": "https://www.britannica.com/art/just-intonation",
+"code": "403",
+"in": [
+"astra:ours:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1145/564585.564601",
+"code": "403",
+"in": [
+"astra:ours:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1093/ije/dyr041",
+"code": "403",
+"in": [
+"astra:khazix.zh:beekeeper",
+"astra:khazix:beekeeper",
+"astra:nozone:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1183/09031936.00037014",
+"code": "403",
+"in": [
+"opus:ours:vetnurse"
+]
+},
+{
+"url": "https://mitpress.mit.edu/9780262170055/dataset-shift-in-machine-learning/",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.1210361",
+"code": "403",
+"in": [
+"opus:khazix:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.1532-950X.1998.tb00539.x",
+"code": "403",
+"in": [
+"opus:khazix:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.1939-165X.2011.00360.x",
+"code": "403",
+"in": [
+"opus:khazix:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1111/ecog.02445",
+"code": "403",
+"in": [
+"astra:khazix:postwoman"
+]
+},
+{
+"url": "https://www.bmj.com/content/311/7003/485",
+"code": "403",
+"in": [
+"astra:khazix:postwoman",
+"astra:nozone:midwife"
+]
+},
+{
+"url": "https://www.allaboutbirds.org/guide/Ovenbird/overview",
+"code": "403",
+"in": [
+"astra:khazix:postwoman"
+]
+},
+{
+"url": "https://www.allaboutbirds.org/guide/Ovenbird/sounds",
+"code": "403",
+"in": [
+"astra:khazix:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1098/rstl.1763.0053",
+"code": "403",
+"in": [
+"astra:khazix.zh:fishmonger",
+"astra:khazix.zh:housekeeper",
+"astra:khazix.zh:mechanic",
+"astra:khazix.zh:tiler",
+"astra:khazix:fishmonger",
+"astra:khazix:helpdesk",
+"astra:khazix:piano",
+"astra:khazix:tiler",
+"astra:noquiz:rice",
+"astra:noquiz:tiler",
+"astra:nozone:postwoman",
+"astra:nozone:tiler"
+]
+},
+{
+"url": "https://www.bmj.com/content/309/6947/102",
+"code": "403",
+"in": [
+"astra:khazix.zh:tiler",
+"astra:khazix:tiler",
+"astra:noquiz:rice",
+"astra:noquiz:tiler",
+"astra:nozone:tiler"
+]
+},
+{
+"url": "https://doi.org/10.1016/0014-5793(73)80770-7",
+"code": "403",
+"in": [
+"opus:ours:housekeeper"
+]
+},
+{
+"url": "https://www.sciencedirect.com/book/9780080514895/probabilistic-reasoning-in-intelligent-systems",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.1121066",
+"code": "403",
+"in": [
+"opus:khazix:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.159.3810.56",
+"code": "403",
+"in": [
+"opus:khazix:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1002/asi.4630270505",
+"code": "403",
+"in": [
+"opus:khazix:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1598/RRQ.21.4.1",
+"code": "403",
+"in": [
+"opus:khazix:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1029/WR010i003p00514",
+"code": "403",
+"in": [
+"astra:ours:midwife"
+]
+},
+{
+"url": "https://doi.org/10.1136/thorax.57.2.170",
+"code": "403",
+"in": [
+"astra:noquiz:vetnurse"
+]
+},
+{
+"url": "https://www.sciencedirect.com/book/9780124071971/occupancy-estimation-and-modeling",
+"code": "403",
+"in": [
+"astra:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1111/ddi.13271",
+"code": "403",
+"in": [
+"astra:ours:postwoman"
+]
+},
+{
+"url": "https://www.allaboutbirds.org/guide/Black-throated_Blue_Warbler/overview",
+"code": "403",
+"in": [
+"astra:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1121/1.381677",
+"code": "403",
+"in": [
+"opus:ours:piano"
+]
+},
+{
+"url": "https://doi.org/10.1098/rspa.2001.0888",
+"code": "403",
+"in": [
+"opus:ours:piano"
+]
+},
+{
+"url": "https://www.cdc.gov/clostridium-perfringens/about/index.html",
+"code": "403",
+"in": [
+"opus:khazix:cook"
+]
+},
+{
+"url": "https://scholar.google.com/scholar?q=Peirce+1926+Theorems+on+the+Strength+of+Long+and+of+Composite+Specimens",
+"code": "403",
+"in": [
+"astra:khazix.zh:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.1201959",
+"code": "403",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://doi.org/10.1098/rspa.2007.1857",
+"code": "403",
+"in": [
+"astra:ours:piano"
+]
+},
+{
+"url": "https://www.britannica.com/technology/carburetor",
+"code": "403",
+"in": [
+"astra:khazix:mechanic"
+]
+},
+{
+"url": "https://www.nationalacademies.org/read/9853/chapter/6",
+"code": "403",
+"in": [
+"astra:khazix:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.1051/apido:2004049",
+"code": "403",
+"in": [
+"astra:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1051/apido:2004050",
+"code": "403",
+"in": [
+"astra:ours:beekeeper"
+]
+},
+{
+"url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/",
+"code": "403",
+"in": [
+"astra:ours:fishmonger"
+]
+},
+{
+"url": "https://www.britannica.com/topic/diminishing-returns",
+"code": "403",
+"in": [
+"opus:khazix:rice"
+]
+},
+{
+"url": "https://doi.org/10.1207/s15326985ep4001_3",
+"code": "403",
+"in": [
+"opus:khazix:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1177/0956797612440101",
+"code": "403",
+"in": [
+"opus:khazix:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1145/3097983.3098062",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1001/jama.1997.03550190064046",
+"code": "403",
+"in": [
+"astra:khazix.zh:seamstress"
+]
+},
+{
+"url": "https://doi.org/10.1121/1.1918933",
+"code": "403",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1121/1.1909741",
+"code": "403",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1121/1.408175",
+"code": "403",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1093/auk/101.1.13",
+"code": "403",
+"in": [
+"opus:khazix:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.146.3650.1483",
+"code": "403",
+"in": [
+"opus:khazix:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1287/orsc.14.3.227.15164",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1145/3097983.3098066",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1103/PhysRevLett.120.158001",
+"code": "403",
+"in": [
+"opus:khazix:tailor"
+]
+},
+{
+"url": "https://www.britannica.com/topic/silk",
+"code": "403",
+"in": [
+"opus:khazix:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1137/1.9780898717921",
+"code": "403",
+"in": [
+"astra:khazix:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1139/t71-018",
+"code": "403",
+"in": [
+"opus:khazix:tiler"
+]
+},
+{
+"url": "https://www.bmj.com/content/329/7458/168",
+"code": "403",
+"in": [
+"astra:khazix:helpdesk",
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://www.britannica.com/art/temperament-music",
+"code": "403",
+"in": [
+"astra:ours:cook"
+]
+},
+{
+"url": "https://scholar.google.com/scholar?q=W.+Baarda+1968+A+Testing+Procedure+for+Use+in+Geodetic+Networks",
+"code": "403",
+"in": [
+"astra:noquiz:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1051/apido:2001122",
+"code": "403",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.2307/1942661",
+"code": "403",
+"in": [
+"astra:noquiz:beekeeper",
+"astra:ours:rice"
+]
+},
+{
+"url": "https://doi.org/10.1016/j.tins.2004.10.007",
+"code": "403",
+"in": [
+"astra:khazix.zh:mechanic"
+]
+},
+{
+"url": "https://doi.org/10.1093/oxfordjournals.epirev.a036192",
+"code": "403",
+"in": [
+"astra:nozone:midwife"
+]
+},
+{
+"url": "https://doi.org/10.1093/oxfordjournals.aje.a117558",
+"code": "403",
+"in": [
+"astra:nozone:midwife"
+]
+},
+{
+"url": "https://doi.org/10.1242/jeb.139824",
+"code": "403",
+"in": [
+"astra:noquiz:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1126/science.1192720",
+"code": "403",
+"in": [
+"opus:khazix:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.327.7417.741",
+"code": "403",
+"in": [
+"astra:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+"code": "403",
+"in": [
+"astra:khazix:teacher"
+]
+},
+{
+"url": "https://doi.org/10.1046/j.0956-7976.2003.psci_1475.x",
+"code": "403",
+"in": [
+"opus:ours:crane"
+]
+},
+{
+"url": "https://doi.org/10.1177/0956797615612727",
+"code": "403",
+"in": [
+"opus:ours:crane"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.308.6943.1552",
+"code": "403",
+"in": [
+"astra:khazix.zh:housekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.309.6947.102",
+"code": "403",
+"in": [
+"astra:khazix.zh:housekeeper"
+]
+},
+{
+"url": "https://scholar.google.com/scholar?q=Nadan+%22Colonial+Misunderstanding+of+an+Efficient+Peasant+Institution%22",
+"code": "403",
+"in": [
+"opus:ours:surveyor"
+]
+},
+{
+"url": "https://scholar.google.com/scholar?q=McCloskey+%22English+Open+Fields+as+Behavior+Towards+Risk%22",
+"code": "403",
+"in": [
+"opus:ours:surveyor"
+]
+},
+{
+"url": "https://scholar.google.com/scholar?q=Goland+%22Field+Scattering+as+Agricultural+Risk+Management%22",
+"code": "403",
+"in": [
+"opus:ours:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+"code": "403",
+"in": [
+"opus:ours:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1093/auk/124.3.986",
+"code": "403",
+"in": [
+"astra:nozone:postwoman"
+]
+},
+{
+"url": "https://www.allaboutbirds.org/guide/Wood_Thrush/overview",
+"code": "403",
+"in": [
+"astra:nozone:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1086/229693",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1103/PhysRevE.90.022809",
+"code": "403",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1215/00267929-61-1-207",
+"code": "403",
+"in": [
+"astra:noquiz:librarian"
+]
+},
+{
+"url": "https://doi.org/10.1121/1.4881915",
+"code": "403",
+"in": [
+"opus:ours:librarian"
+]
+},
+{
+"url": "https://miguelhernan.org/whatif",
+"code": "404",
+"in": [
+"astra:khazix.zh:crane",
+"astra:khazix:none",
+"astra:noquiz:librarian",
+"astra:noquiz:midwife",
+"astra:noquiz:teacher"
+]
+},
+{
+"url": "https://www.hella.com/techworld/uk/Technical/Car-electronics-and-electrics/ignition-coil-2886/",
+"code": "404",
+"in": [
+"astra:ours:mechanic"
+]
+},
+{
+"url": "https://www.isbn-international.org/content/isbn-users-manual",
+"code": "404",
+"in": [
+"opus:ours:accountant"
+]
+},
+{
+"url": "https://doi.org/10.1136/bmj.308.6943.1516",
+"code": "404",
+"in": [
+"astra:noquiz:helpdesk"
+]
+},
+{
+"url": "https://mathworld.wolfram.com/PythagoreanComma.html",
+"code": "404",
+"in": [
+"astra:khazix:cook"
+]
+},
+{
+"url": "https://engineeringstatics.org/Chapter_09-belt-friction.html",
+"code": "404",
+"in": [
+"astra:nozone:tailor",
+"astra:ours:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1511/1984.5.249",
+"code": "404",
+"in": [
+"astra:ours:crane"
+]
+},
+{
+"url": "https://www.esa.int/esapub/tm/tm19/TM-19_ptA.pdf",
+"code": "404",
+"in": [
+"astra:nozone:surveyor"
+]
+},
+{
+"url": "https://www.marxists.org/archive/vygotsky/works/1934/thinking-and-speech/index.htm",
+"code": "404",
+"in": [
+"astra:noquiz:piano"
+]
+},
+{
+"url": "https://doi.org/10.2307/2984065",
+"code": "404",
+"in": [
+"astra:khazix.zh:accountant"
+]
+},
+{
+"url": "https://www.marxists.org/archive/vygotsky/works/1934/thinking-speech/ch06.htm",
+"code": "404",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://www.hup.harvard.edu/books/9780674576292/mind-in-society",
+"code": "404",
+"in": [
+"astra:khazix:librarian",
+"astra:khazix:none"
+]
+},
+{
+"url": "https://oll.libertyfund.org/title/galilei-dialogues-concerning-two-new-sciences",
+"code": "404",
+"in": [
+"opus:khazix:cook"
+]
+},
+{
+"url": "https://mmshub.cms.gov/measure-lifecycle/measure-specification/develop-specification/risk-adjustment",
+"code": "404",
+"in": [
+"astra:nozone:fishmonger"
+]
+},
+{
+"url": "https://doi.org/10.1007/s002650000447",
+"code": "404",
+"in": [
+"astra:ours:beekeeper"
+]
+},
+{
+"url": "https://support.microsoft.com/en-us/office/mod-function-9b6cd169-b6ee-406a-a97b-edf2a4dc7e3b",
+"code": "404",
+"in": [
+"astra:ours:accountant"
+]
+},
+{
+"url": "https://mmshub.cms.gov/measure-lifecycle/measure-specification/risk-adjustment/overview",
+"code": "404",
+"in": [
+"astra:nozone:accountant"
+]
+},
+{
+"url": "https://pages.mtu.edu/~suits/notefreqs.html",
+"code": "404",
+"in": [
+"astra:ours:cook"
+]
+},
+{
+"url": "https://pages.mtu.edu/~suits/NoteFreqCalcs.html",
+"code": "404",
+"in": [
+"astra:ours:cook"
+]
+},
+{
+"url": "https://doi.org/10.1097/EDE.0b013e31828ac09a",
+"code": "404",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://openstax.org/books/university-physics-volume-1/pages/17-5-sound-interference-and-resonance",
+"code": "404",
+"in": [
+"astra:ours:teacher"
+]
+},
+{
+"url": "https://pages.mtu.edu/~suits/scales.html",
+"code": "404",
+"in": [
+"opus:ours:teacher"
+]
+},
+{
+"url": "https://en.wikipedia.org/wiki/Chebyshev_net",
+"code": "404",
+"in": [
+"opus:ours:seamstress"
+]
+},
+{
+"url": "https://elifesciences.org/articles/13410",
+"code": "406",
+"in": [
+"opus:ours:crane"
+]
+},
+{
+"url": "https://patents.google.com/patent/US2950048A/en",
+"code": "429",
+"in": [
+"opus:ours:accountant"
+]
+},
+{
+"url": "https://books.google.com/books?q=Factory+Physics+Hopp+Spearman+variability+utilization",
+"code": "429",
+"in": [
+"astra:ours:housekeeper"
+]
+},
+{
+"url": "https://www.metmuseum.org/art/collection/search?q=Madeleine%20Vionnet",
+"code": "429",
+"in": [
+"astra:ours:seamstress"
+]
+},
+{
+"url": "https://books.google.com/books?q=Green+Swets+Signal+Detection+Theory+and+Psychophysics",
+"code": "429",
+"in": [
+"astra:noquiz:crane"
+]
+},
+{
+"url": "https://books.google.com/books?q=Paul+Maas+Textual+Criticism+1958",
+"code": "429",
+"in": [
+"astra:nozone:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41467-020-19478-2",
+"code": "503",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1038/nature03867",
+"code": "503",
+"in": [
+"opus:ours:cook"
+]
+},
+{
+"url": "https://link.springer.com/book/10.1007/978-3-642-25611-0",
+"code": "503",
+"in": [
+"opus:ours:hairdresser"
+]
+},
+{
+"url": "https://doi.org/10.1007/978-3-642-29081-7",
+"code": "503",
+"in": [
+"opus:ours:tiler"
+]
+},
+{
+"url": "https://doi.org/10.1038/nature11123",
+"code": "503",
+"in": [
+"opus:ours:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41586-021-03972-8",
+"code": "503",
+"in": [
+"opus:ours:helpdesk"
+]
+},
+{
+"url": "https://doi.org/10.1186/s13054-015-0984-8",
+"code": "503",
+"in": [
+"astra:noquiz:vetnurse",
+"astra:nozone:vetnurse",
+"astra:ours:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41467-018-04728-1",
+"code": "503",
+"in": [
+"opus:khazix:postwoman",
+"opus:ours:postwoman"
+]
+},
+{
+"url": "https://doi.org/10.1371/journal.pone.0073216",
+"code": "503",
+"in": [
+"opus:khazix:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1007/s10040-010-0699-5",
+"code": "503",
+"in": [
+"opus:ours:housekeeper"
+]
+},
+{
+"url": "https://www.nature.com/articles/s41467-020-19478-2",
+"code": "503",
+"in": [
+"astra:khazix:none"
+]
+},
+{
+"url": "https://doi.org/10.1007/s10107-010-0419-x",
+"code": "503",
+"in": [
+"astra:nozone:piano"
+]
+},
+{
+"url": "https://doi.org/10.3758/BF03207704",
+"code": "503",
+"in": [
+"astra:khazix:librarian",
+"astra:noquiz:crane"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41467-024-45812-z",
+"code": "503",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://doi.org/10.1038/nature18635",
+"code": "503",
+"in": [
+"opus:khazix:piano"
+]
+},
+{
+"url": "https://www.nature.com/articles/s41598-020-61839-w",
+"code": "503",
+"in": [
+"opus:khazix:tailor"
+]
+},
+{
+"url": "https://doi.org/10.1186/s13054-016-1377-3",
+"code": "503",
+"in": [
+"astra:khazix:vetnurse"
+]
+},
+{
+"url": "https://doi.org/10.1007/s13592-015-0361-2",
+"code": "503",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1007/s13592-015-0412-8",
+"code": "503",
+"in": [
+"opus:ours:beekeeper"
+]
+},
+{
+"url": "https://doi.org/10.1007/978-3-211-33545-1",
+"code": "503",
+"in": [
+"opus:khazix:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41566-020-0619-8",
+"code": "503",
+"in": [
+"opus:khazix:surveyor"
+]
+},
+{
+"url": "https://doi.org/10.1038/s41586-018-0738-2",
+"code": "503",
+"in": [
+"opus:khazix:surveyor"
+]
+},
+{
+"url": "https://www.nature.com/articles/nrg2322",
+"code": "503",
+"in": [
+"opus:ours:crane"
+]
+}
+]

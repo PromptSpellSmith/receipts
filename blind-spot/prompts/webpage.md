@@ -1,0 +1,1 @@
+Present this as a dynamic web page. Depending on what the knowledge is like, design visuals, moving demonstrations and things to interact with, so that I can explore it myself and understand it more directly and more deeply.

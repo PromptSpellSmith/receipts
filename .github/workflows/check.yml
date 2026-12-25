@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        test: [name-the-fix, phone-wire, pelican]
+        test: [name-the-fix, phone-wire, pelican, blind-spot]
     name: ${{ matrix.test }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
